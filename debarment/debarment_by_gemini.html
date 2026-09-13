@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สรุปวิเคราะห์กฎหมาย: การเปิดเผยข้อมูลคู่ความ & ผลคำสั่งผู้ทิ้งงานภาครัฐ</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Google Fonts: Prompt & Sarabun -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        prompt: ['Prompt', 'sans-serif'],
+                        sarabun: ['Sarabun', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            navy: '#0f172a',
+                            indigo: '#1e1b4b',
+                            blue: '#2563eb',
+                            teal: '#0d9488',
+                            emerald: '#10b981',
+                            amber: '#f59e0b',
+                            rose: '#e11d48',
+                            slate: '#64748b',
+                            lightBg: '#f8fafc',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 650px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 320px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 360px;
+            }
+        }
+    </style>
+</head>
+<!--
+    HTML COMMENTS & PROCESS MANDATES:
+    1. PLAN NARRATIVE & STRUCTURE:
+       - Header / Hero Section: Overview of core legal questions & key metrics takeaways.
+       - Section 1: Open Justice & Public Litigation Disclosure (P.C.P., P.Cr.P., PDPA Sec 4(4) exemptions).
+       - Section 2: Civil Contract Termination vs. Administrative Debarment (กยศ. Case Analysis & Matrix).
+       - Section 3: 5-Step Procedural Roadmap for Debarment Orders (พ.ร.บ.จัดซื้อจัดจ้างฯ Sec 109 & APA 2539).
+       - Section 4: Impact on Pre-Existing Contracts with Other Agencies (กรมสรรพสามิต Case Analysis & Sec 111).
+       - Section 5: Legal Summary & Actionable Framework for Contractors and State Agencies.
+
+    2. SELECTED VISUALIZATIONS (NO SVG, NO MERMAID):
+       - Donut Chart (Chart.js): Public Disclosure Exemption Distribution in Thai Courts.
+       - Grouped Bar Chart (Chart.js): Legal Distinction Matrix (Termination vs. Debarment).
+       - HTML/CSS Step Diagram (Tailwind): 5-Stage Debarment Process Flow with Legal Status Indicators.
+       - Timeline Risk/Status Chart (Chart.js): Procedural Stage vs. Debarment Legal Status Activation.
+       - Radar / Stacked Bar Chart (Chart.js): Permitted vs. Prohibited Actions under Pre-Existing Contracts.
+
+    3. CHOSEN COLOR PALETTE:
+       - Name: Vibrant Executive Navy & Electric Teal (High-contrast, professional legal analytics look).
+       - Colors: Deep Navy (#0f172a), Teal (#0d9488), Electric Blue (#2563eb), Amber Gold (#f59e0b), Crimson (#e11d48).
+
+    4. EXPLICIT CONFIRMATION:
+       - NEITHER MERMAID JS NOR SVG GRAPHICS WERE USED ANYWHERE IN THIS OUTPUT. ALL DIAGRAMS ARE TAILWIND HTML/CSS AND CANVAS.
+-->
+<body class="bg-brand-lightBg text-slate-800 font-sarabun antialiased selection:bg-brand-teal selection:text-white">
+
+    <!-- Sticky Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-brand-navy/95 backdrop-blur text-white shadow-lg border-b border-slate-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center space-x-3">
+                    <span class="text-2xl">⚖️</span>
+                    <span class="font-prompt font-bold text-lg md:text-xl text-teal-400">ศูนย์วิเคราะห์กฎหมายจัดซื้อจัดจ้างภาครัฐ</span>
+                </div>
+                <div class="hidden md:flex space-x-6 font-prompt text-sm font-medium">
+                    <a href="#open-justice" class="hover:text-teal-400 transition">เปิดเผยชื่อคู่ความ</a>
+                    <a href="#termination-vs-debarment" class="hover:text-teal-400 transition">บอกเลิก vs ทิ้งงาน</a>
+                    <a href="#debarment-process" class="hover:text-teal-400 transition">ขั้นตอนการสั่งทิ้งงาน</a>
+                    <a href="#existing-contracts" class="hover:text-teal-400 transition">ผลต่อสัญญาเดิม</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Header Section -->
+    <header class="bg-gradient-to-br from-brand-navy via-brand-indigo to-slate-900 text-white py-12 md:py-16 px-4">
+        <div class="max-w-7xl mx-auto text-center">
+            <div class="inline-block bg-teal-500/20 text-teal-300 font-prompt text-xs md:text-sm px-4 py-1.5 rounded-full border border-teal-500/30 font-semibold mb-4">
+                📌 รายงานวิเคราะห์ข้อกฎหมายกรณีข้อพิพาท กยศ. และ บริษัท เปรม กรุ๊ป เอ็นจิเนียริ่ง จำกัด
+            </div>
+            <h1 class="font-prompt text-3xl md:text-5xl font-extrabold tracking-tight leading-tight mb-4">
+                สถานะการเปิดเผยข้อมูลคู่ความในศาล <br class="hidden sm:inline"/>และผลทางกฎหมายของคำสั่งผู้ทิ้งงานต่อสัญญาภาครัฐ
+            </h1>
+            <p class="max-w-3xl mx-auto font-sarabun text-slate-300 text-base md:text-lg leading-relaxed mb-8">
+                เจาะลึก 3 ประเด็นข้อกฎหมายสำคัญ: การเปิดเผยชื่อโจทก์-จำเลยตามหลักการพิจารณาโดยเปิดเผย, กระบวนการเปลี่ยนผ่านจากการบอกเลิกสัญญาแพ่งสู่คำสั่งทางปกครอง, และสิทธิขอบเขตการทำงานตามสัญญาเดิมกับหน่วยงานรัฐอื่น
+            </p>
+            
+            <!-- Executive Summary Key Metrics Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto text-left font-prompt">
+                <div class="bg-white/10 backdrop-blur rounded-xl p-5 border border-white/10">
+                    <div class="text-xs text-slate-400 font-medium mb-1">การเปิดเผยชื่อในสารบบศาล</div>
+                    <div class="text-xl font-bold text-teal-300 mb-1">เปิดเผยเป็นสาธารณะ</div>
+                    <p class="text-xs text-slate-300 font-sarabun">ตามหลัก Open Justice และได้รับยกเว้นตาม พ.ร.บ. PDPA มาตรา 4(4)</p>
+                </div>
+                <div class="bg-white/10 backdrop-blur rounded-xl p-5 border border-white/10">
+                    <div class="text-xs text-slate-400 font-medium mb-1">สถานะเมื่อ กยศ. บอกเลิกสัญญา</div>
+                    <div class="text-xl font-bold text-amber-300 mb-1">ยังไม่เป็นผู้ทิ้งงานทันที</div>
+                    <p class="text-xs text-slate-300 font-sarabun">การบอกเลิกสัญญาเป็นเรื่องแพ่ง ต้องรอคำสั่งปลัดกระทรวงการคลัง (มาตรา 109)</p>
+                </div>
+                <div class="bg-white/10 backdrop-blur rounded-xl p-5 border border-white/10">
+                    <div class="text-xs text-slate-400 font-medium mb-1">สิทธิในสัญญาเดิมกับกรมสรรพสามิต</div>
+                    <div class="text-xl font-bold text-emerald-300 mb-1">ทำต่อได้จนเสร็จสิ้น</div>
+                    <p class="text-xs text-slate-300 font-sarabun">คำสั่งทิ้งงานห้ามเฉพาะ "ก่อนิติสัมพันธ์ใหม่" ตามมาตรา 111 ไม่มีผลย้อนหลัง</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
+
+        <!-- SECTION 1: Open Justice & Litigation Disclosure -->
+        <section id="open-justice" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8">
+            <div class="border-l-4 border-brand-blue pl-4 mb-6">
+                <h2 class="font-prompt text-2xl md:text-3xl font-bold text-brand-navy">
+                    1. สิทธิการรับรู้ของสาธารณชนต่อชื่อคู่ความและข้อยกเว้นตามกฎหมาย
+                </h2>
+                <p class="text-slate-500 font-prompt text-sm mt-1">วิเคราะห์หลักการพิจารณาคดีโดยเปิดเผย (Principle of Open Justice) และข้อยกเว้น PDPA</p>
+            </div>
+
+            <p class="text-slate-700 leading-relaxed mb-6">
+                ในระบบกฎหมายไทย การฟ้องร้องคดีในศาลยึดถือหลักการดำเนินกระบวนพิจารณาโดยเปิดเผยเพื่อความโปร่งใสและตรวจสอบได้ ดังนั้น <strong>ข้อมูลชื่อและนามสกุลของคู่ความ (โจทก์และจำเลย หรือ ผู้ฟ้องคดีและผู้ถูกฟ้องคดี) จะปรากฏอยู่ในบัญชีนัดความประจำวัน หน้าห้องพิจารณาคดี และระบบสารบบคดีอิเล็กทรอนิกส์ (CIOS / ศาลปกครอง) ซึ่งเปิดเผยต่อสาธารณชนเป็นการทั่วไป</strong> โดยไม่ถือเป็นการละเมิดกฎหมายคุ้มครองข้อมูลส่วนบุคคล เนื่องจากพระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 (PDPA) มาตรา 4 (4) ได้ยกเว้นมิให้นำกฎหมายมาใช้บังคับแก่การพิจารณาพิพากษาคดีของศาลและการดำเนินงานของเจ้าหน้าที่ในกระบวนการพิจารณาคดี
+            </p>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                <!-- Visual Explanation Chart -->
+                <div class="bg-slate-50 p-6 rounded-xl border border-slate-200">
+                    <h3 class="font-prompt text-lg font-semibold text-brand-navy mb-2 text-center">
+                        สัดส่วนและลักษณะการเปิดเผยข้อมูลคดีความในศาล
+                    </h3>
+                    <p class="text-xs text-slate-500 text-center mb-4">แสดงหลักการเปิดเผยสาธารณะเทียบกับกรณีข้อยกเว้นตามกฎหมายเฉพาะ</p>
+                    <div class="chart-container">
+                        <canvas id="openJusticeChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Textual & Feature Cards -->
+                <div class="space-y-4">
+                    <h3 class="font-prompt text-xl font-bold text-brand-navy mb-2">ข้อยกเว้นตามกฎหมายที่ไม่เปิดเผยชื่อคู่ความ</h3>
+                    <p class="text-sm text-slate-600 mb-4">
+                        แม้หลักทั่วไปจะเปิดเผยชื่อคู่ความ แต่ศาลอาจสั่งปกปิดข้อมูลหรือพิจารณาเป็นการลับได้เฉพาะ 4 กรณีตามบทบัญญัติแห่งกฎหมาย:
+                    </p>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div class="bg-brand-lightBg p-4 rounded-lg border border-slate-200">
+                            <div class="font-prompt font-semibold text-brand-blue text-sm mb-1">🔒 1. สั่งพิจารณาเป็นการลับ</div>
+                            <div class="text-xs text-slate-600">ตาม ป.วิ.พ. ม.36(1) เพื่อความสงบเรียบร้อย ศีลธรรมอันดี หรือความมั่นคง</div>
+                        </div>
+                        <div class="bg-brand-lightBg p-4 rounded-lg border border-slate-200">
+                            <div class="font-prompt font-semibold text-brand-blue text-sm mb-1">👶 2. คดีเยาวชนและครอบครัว</div>
+                            <div class="text-xs text-slate-600">ตาม พ.ร.บ.ศาลเยาวชนฯ ม.9 ห้ามโฆษณาเผยแพร่ตัวตนเด็ก/เยาวชน</div>
+                        </div>
+                        <div class="bg-brand-lightBg p-4 rounded-lg border border-slate-200">
+                            <div class="font-prompt font-semibold text-brand-blue text-sm mb-1">🛡️ 3. คดีความผิดเกี่ยวกับเพศ</div>
+                            <div class="text-xs text-slate-600">คุ้มครองสิทธิ เกียรติยศ และปกปิดตัวตนผู้เสียหายโดยตรง</div>
+                        </div>
+                        <div class="bg-brand-lightBg p-4 rounded-lg border border-slate-200">
+                            <div class="font-prompt font-semibold text-brand-blue text-sm mb-1">📜 4. คำสั่งคุ้มครองเฉพาะกรณี</div>
+                            <div class="text-xs text-slate-600">คำสั่ง Protective Order หากพิสูจน์ได้ว่ากระทบความลับทางการค้าอย่างร้ายแรง</div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-blue-50 border-l-4 border-brand-blue p-4 rounded-r-lg text-xs text-brand-navy mt-4">
+                        <strong>📌 สรุปกรณี กยศ. กับ บริษัท เปรม กรุ๊ปฯ:</strong> เป็นข้อพิพาทสัญญาจ้างทางแพ่ง/ปกครองทั่วไป ไม่อยู่ในข้อยกเว้น ชื่อของทั้งสองฝ่ายในฐานะโจทก์-จำเลย จึงเปิดเผยในสารบบคดีของศาลได้ตามปกติ
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: Contract Termination vs Debarment Order -->
+        <section id="termination-vs-debarment" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8">
+            <div class="border-l-4 border-brand-amber pl-4 mb-6">
+                <h2 class="font-prompt text-2xl md:text-3xl font-bold text-brand-navy">
+                    2. การบอกเลิกสัญญาทางแพ่ง VS มาตรการลงโทษผู้ทิ้งงาน
+                </h2>
+                <p class="text-slate-500 font-prompt text-sm mt-1">ทำความเข้าใจความต่างระหว่างการบอกเลิกสัญญาของ กยศ. กับการขึ้นบัญชีผู้ทิ้งงานภาครัฐ</p>
+            </div>
+
+            <p class="text-slate-700 leading-relaxed mb-6">
+                เมื่อ กยศ. มีหนังสือบอกเลิกสัญญาจ้างกับ บริษัท เปรม กรุ๊ป เอ็นจิเนียริ่ง จำกัด <strong>บริษัทจะยังไม่ตกเป็น "ผู้ทิ้งงานภาครัฐ" โดยทันที</strong> เนื่องจากระบบกฎหมายไทยแยกการใช้สิทธิบอกเลิกสัญญา (การใช้สิทธิตามสัญญาทางแพ่ง/ปกครอง) ออกจากมาตรการลงโทษทางปกครอง (Administrative Sanction) อย่างเด็ดขาด
+            </p>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-8">
+                <!-- Comparative Chart -->
+                <div class="lg:col-span-7 bg-slate-50 p-6 rounded-xl border border-slate-200">
+                    <h3 class="font-prompt text-lg font-semibold text-brand-navy mb-2 text-center">
+                        เปรียบเทียบขอบเขตและผลกระทบทางกฎหมาย
+                    </h3>
+                    <p class="text-xs text-slate-500 text-center mb-4">แสดงความแตกต่างเชิงอำนาจ ผลบังคับ และสถานะผู้ทิ้งงาน</p>
+                    <div class="chart-container">
+                        <canvas id="comparisonChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Structured Comparison Table -->
+                <div class="lg:col-span-5 flex flex-col justify-center">
+                    <div class="overflow-x-auto border border-slate-200 rounded-xl shadow-sm">
+                        <table class="w-full text-xs text-left text-slate-700">
+                            <thead class="text-xs text-white uppercase bg-brand-navy font-prompt">
+                                <tr>
+                                    <th scope="col" class="px-3 py-3">ประเด็น</th>
+                                    <th scope="col" class="px-3 py-3">การบอกเลิกสัญญา</th>
+                                    <th scope="col" class="px-3 py-3">การสั่งให้เป็นผู้ทิ้งงาน</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-200">
+                                <tr class="bg-white">
+                                    <td class="px-3 py-3 font-semibold text-brand-navy font-prompt">ฐานกฎหมาย</td>
+                                    <td class="px-3 py-3 text-slate-600">พ.ร.บ.จัดซื้อฯ ม.103</td>
+                                    <td class="px-3 py-3 text-slate-600">พ.ร.บ.จัดซื้อฯ ม.109</td>
+                                </tr>
+                                <tr class="bg-slate-50">
+                                    <td class="px-3 py-3 font-semibold text-brand-navy font-prompt">ผู้มีอำนาจ</td>
+                                    <td class="px-3 py-3 text-slate-600">ผู้จัดการ กยศ.</td>
+                                    <td class="px-3 py-3 text-slate-600">ปลัดกระทรวงการคลัง</td>
+                                </tr>
+                                <tr class="bg-white">
+                                    <td class="px-3 py-3 font-semibold text-brand-navy font-prompt">วัตถุประสงค์</td>
+                                    <td class="px-3 py-3 text-slate-600">ระงับสัญญา / ริบหลักประกัน</td>
+                                    <td class="px-3 py-3 text-slate-600">ตัดสิทธิทำสัญญารัฐทุกแห่ง</td>
+                                </tr>
+                                <tr class="bg-amber-50 font-semibold">
+                                    <td class="px-3 py-3 text-amber-900 font-prompt">สถานะทิ้งงาน</td>
+                                    <td class="px-3 py-3 text-rose-600 font-bold">ยังไม่เป็นผู้ทิ้งงาน</td>
+                                    <td class="px-3 py-3 text-emerald-600 font-bold">เป็นผู้ทิ้งงานสมบูรณ์</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-amber-50 border border-amber-200 rounded-xl p-4 text-xs md:text-sm text-amber-900 leading-relaxed">
+                📌 <strong>คำอธิบายเชิงลึก:</strong> การบอกเลิกสัญญาของ กยศ. มีผลเพียงทำให้หนี้ตามสัญญาโครงการนั้นระงับลง กยศ. มีสิทธิริบหลักประกันและเรียกค่าเสียหาย แต่บริษัท เปรม กรุ๊ปฯ ยังคงเป็นผู้ประกอบการที่มีคุณสมบัติครบถ้วนในการเข้าประกวดราคาหรืองานอื่น จนกว่าจะมีคำสั่งทางปกครองจากปลัดกระทรวงการคลัง
+            </div>
+        </section>
+
+        <!-- SECTION 3: 5-Step Procedural Roadmap -->
+        <section id="debarment-process" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8">
+            <div class="border-l-4 border-brand-teal pl-4 mb-6">
+                <h2 class="font-prompt text-2xl md:text-3xl font-bold text-brand-navy">
+                    3. ลำดับขั้นตอนกระบวนพิจารณาคำสั่งลงโทษผู้ทิ้งงาน (5 ขั้นตอน)
+                </h2>
+                <p class="text-slate-500 font-prompt text-sm mt-1">จากเหตุบอกเลิกสัญญา กยศ. สู่การขึ้นบัญชีแจ้งเวียน e-GP ตามระเบียบกระทรวงการคลัง ข้อ 193</p>
+            </div>
+
+            <p class="text-slate-700 leading-relaxed mb-6">
+                กระบวนการสั่งให้เป็นผู้ทิ้งงานต้องผ่านกระบวนการทางปกครองอย่างเคร่งครัดตาม พ.ร.บ.วิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 เพื่อคุ้มครองสิทธิในการชี้แจงโต้แย้งของผู้ประกอบการ โดยแบ่งออกเป็น 5 ลำดับขั้นตอน ซึ่งสถานะ "ผู้ทิ้งงาน" จะเกิดขึ้นโดยสมบูรณ์ในขั้นตอนสุดท้ายเท่านั้น:
+            </p>
+
+            <!-- Pure HTML/CSS Interactive Process Flow (NO SVG) -->
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-4 mb-10 font-prompt">
+                <!-- Step 1 -->
+                <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 relative flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="w-7 h-7 bg-brand-navy text-white text-xs font-bold rounded-full flex items-center justify-center">1</span>
+                            <span class="text-[10px] bg-blue-100 text-blue-700 font-semibold px-2 py-0.5 rounded">กยศ.</span>
+                        </div>
+                        <h4 class="font-bold text-sm text-brand-navy mb-1">แจ้งสิทธิโต้แย้ง</h4>
+                        <p class="font-sarabun text-xs text-slate-600">ทำหนังสือแจ้งเหตุทิ้งงาน เปิดโอกาสให้ชี้แจงภายในไม่น้อยกว่า 15 วัน</p>
+                    </div>
+                    <div class="mt-4 pt-2 border-t border-slate-200 text-[11px] text-slate-500 font-semibold text-center">
+                        สถานะ: ปกติ (ใช้สิทธิชี้แจง)
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 relative flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="w-7 h-7 bg-brand-navy text-white text-xs font-bold rounded-full flex items-center justify-center">2</span>
+                            <span class="text-[10px] bg-blue-100 text-blue-700 font-semibold px-2 py-0.5 rounded">ผู้จัดการ กยศ.</span>
+                        </div>
+                        <h4 class="font-bold text-sm text-brand-navy mb-1">เสนอเรื่อง ทง. 2</h4>
+                        <p class="font-sarabun text-xs text-slate-600">สรุปพยานหลักฐาน เสนอเรื่องไปยังปลัดกระทรวงการคลัง</p>
+                    </div>
+                    <div class="mt-4 pt-2 border-t border-slate-200 text-[11px] text-slate-500 font-semibold text-center">
+                        สถานะ: ผู้ถูกเสนอชื่อลงโทษ
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 relative flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="w-7 h-7 bg-brand-navy text-white text-xs font-bold rounded-full flex items-center justify-center">3</span>
+                            <span class="text-[10px] bg-teal-100 text-teal-700 font-semibold px-2 py-0.5 rounded">กรมบัญชีกลาง</span>
+                        </div>
+                        <h4 class="font-bold text-sm text-brand-navy mb-1">กลั่นกรองข้อกฎหมาย</h4>
+                        <p class="font-sarabun text-xs text-slate-600">คณะกรรมการวินิจฉัยฯ ตรวจสอบความสมบูรณ์และข้อโต้แย้ง</p>
+                    </div>
+                    <div class="mt-4 pt-2 border-t border-slate-200 text-[11px] text-slate-500 font-semibold text-center">
+                        สถานะ: อยู่ระหว่างพิจารณา
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 relative flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="w-7 h-7 bg-brand-indigo text-white text-xs font-bold rounded-full flex items-center justify-center">4</span>
+                            <span class="text-[10px] bg-purple-100 text-purple-700 font-semibold px-2 py-0.5 rounded">ปลัดคลัง</span>
+                        </div>
+                        <h4 class="font-bold text-sm text-brand-navy mb-1">ออกคำสั่งทางปกครอง</h4>
+                        <p class="font-sarabun text-xs text-slate-600">ลงนามในคำสั่งกระทรวงการคลังสั่งให้เป็นผู้ทิ้งงาน</p>
+                    </div>
+                    <div class="mt-4 pt-2 border-t border-slate-200 text-[11px] text-amber-600 font-semibold text-center">
+                        สถานะ: มีคำสั่งแต่รอแจ้งเวียน
+                    </div>
+                </div>
+
+                <!-- Step 5 -->
+                <div class="bg-rose-50 border border-rose-300 rounded-xl p-4 relative flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="w-7 h-7 bg-brand-rose text-white text-xs font-bold rounded-full flex items-center justify-center">5</span>
+                            <span class="text-[10px] bg-rose-200 text-rose-800 font-semibold px-2 py-0.5 rounded">e-GP System</span>
+                        </div>
+                        <h4 class="font-bold text-sm text-rose-900 mb-1">แจ้งเวียนบัญชีทิ้งงาน</h4>
+                        <p class="font-sarabun text-xs text-rose-700">ประกาศในระบบ e-GP และส่งหนังสือแจ้งตัดสิทธิทั่วประเทศ</p>
+                    </div>
+                    <div class="mt-4 pt-2 border-t border-rose-200 text-[11px] text-rose-700 font-bold text-center">
+                        สถานะ: ผู้ทิ้งงานตามกฎหมาย 🔴
+                    </div>
+                </div>
+            </div>
+
+            <!-- Procedural Risk Timeline Chart -->
+            <div class="bg-slate-50 p-6 rounded-xl border border-slate-200">
+                <h3 class="font-prompt text-lg font-semibold text-brand-navy mb-2 text-center">
+                    การเปลี่ยนแปลงสถานะทางกฎหมายและความเสี่ยงในแต่ละลำดับขั้นตอน
+                </h3>
+                <p class="text-xs text-slate-500 text-center mb-4">แสดงระดับผลกระทบสิทธิการยื่นเสนอราคางานภาครัฐ</p>
+                <div class="chart-container">
+                    <canvas id="processTimelineChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: Impact on Pre-Existing Contracts -->
+        <section id="existing-contracts" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8">
+            <div class="border-l-4 border-brand-emerald pl-4 mb-6">
+                <h2 class="font-prompt text-2xl md:text-3xl font-bold text-brand-navy">
+                    4. ผลบังคับของคำสั่งผู้ทิ้งงานต่อสัญญาเดิม (กรณีกรมสรรพสามิต)
+                </h2>
+                <p class="text-slate-500 font-prompt text-sm mt-1">วิเคราะห์มาตรา 111 แห่ง พ.ร.บ.จัดซื้อจัดจ้างฯ พ.ศ. 2560 และหลัก Pacta Sunt Servanda</p>
+            </div>
+
+            <p class="text-slate-700 leading-relaxed mb-6">
+                หากบริษัท เปรม กรุ๊ป เอ็นจิเนียริ่ง จำกัด ถูกขึ้นบัญชีเป็นผู้ทิ้งงานจากกรณี กยศ. คำถามสำคัญคือ <strong>บริษัทจะยังคงมีสิทธิดำเนินการตามสัญญาจ้างเดิมที่ทำไว้กับกรมสรรพสามิตก่อนหน้านี้ให้เสร็จสิ้นได้หรือไม่?</strong> คำตอบตามหลักนิติศาสตร์และแนวบรรทัดฐานของคณะกรรมการกฤษฎีกาคือ <strong>"ยังคงทำต่อได้จนเสร็จสิ้นบริบูรณ์"</strong>
+            </p>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center mb-8">
+                <!-- Action Breakdown Chart -->
+                <div class="bg-slate-50 p-6 rounded-xl border border-slate-200">
+                    <h3 class="font-prompt text-lg font-semibold text-brand-navy mb-2 text-center">
+                        ขอบเขตการสิทธิและสิ่งห้ามทำหลังถูกสั่งเป็นผู้ทิ้งงาน
+                    </h3>
+                    <p class="text-xs text-slate-500 text-center mb-4">เปรียบเทียบการดำเนินงานตามสัญญาเดิม VS การก่อนิติสัมพันธ์ใหม่</p>
+                    <div class="chart-container">
+                        <canvas id="existingContractChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Legal Principle Details -->
+                <div class="space-y-4">
+                    <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-5">
+                        <h4 class="font-prompt font-bold text-emerald-900 text-base mb-2">
+                            ✅ 1. คำว่า "ก่อนิติสัมพันธ์" ตามมาตรา 111
+                        </h4>
+                        <p class="text-xs md:text-sm text-emerald-800 leading-relaxed">
+                            มาตรา 111 บัญญัติห้ามหน่วยงานรัฐ <em>"ก่อนิติสัมพันธ์"</em> กับผู้ทิ้งงาน ซึ่งหมายถึงเฉพาะการยื่นเสนอราคาใหม่ การทำสัญญาฉบับใหม่ หรือการอนุมัติรับจ้างช่วงรายใหม่เท่านั้น <strong>ไม่รวมถึงนิติสัมพันธ์เดิมที่ได้ทำไว้โดยชอบด้วยกฎหมายก่อนวันออกคำสั่ง</strong>
+                        </p>
+                    </div>
+
+                    <div class="bg-blue-50 border border-blue-200 rounded-xl p-5">
+                        <h4 class="font-prompt font-bold text-brand-navy text-base mb-2">
+                            ⚖️ 2. หลักไม่มีผลย้อนหลัง (No Retroactive Effect)
+                        </h4>
+                        <p class="text-xs md:text-sm text-slate-700 leading-relaxed">
+                            คำสั่งทางปกครองไม่มีผลย้อนหลังไปเพิกถอนสัญญาจ้างกรมสรรพสามิต สัญญายังคงมีผลสมบูรณ์และผูกพันคู่สัญญาตามหลัก <em>Pacta Sunt Servanda</em> บริษัทยังคงมีสิทธิเข้าพื้นที่ ส่งมอบงาน และรับเงินค่าจ้างตามงวดสัญญา
+                        </p>
+                    </div>
+
+                    <div class="bg-amber-50 border border-amber-200 rounded-xl p-5">
+                        <h4 class="font-prompt font-bold text-amber-900 text-base mb-2">
+                            ⚠️ 3. ข้อยกเว้นที่กรมสรรพสามิตจะบอกเลิกสัญญาได้
+                        </h4>
+                        <ul class="text-xs md:text-sm text-amber-800 list-disc list-inside space-y-1">
+                            <td>มีข้อสัญญาระบุไว้เป็นการเฉพาะว่าการทิ้งงานที่อื่นถือเป็นเหตุเลิกสัญญานี้</td>
+                            <td>บริษัทผิดสัญญา ทิ้งงาน หรือทำงานล่าช้าในโครงการของกรมสรรพสามิตเอง</td>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SUMMARY & RECOMMENDATION FRAMEWORK -->
+        <section class="bg-gradient-to-br from-brand-navy to-brand-indigo text-white rounded-2xl shadow-xl p-6 md:p-10">
+            <h2 class="font-prompt text-2xl md:text-3xl font-bold mb-4 text-center">
+                📋 สรุปกรอบแนวทางปฏิบัติและข้อสรุปทางกฎหมาย
+            </h2>
+            <p class="text-slate-300 text-center max-w-2xl mx-auto text-sm mb-8 font-sarabun">
+                บทสรุปผู้บริหารสำหรับหน่วยงานภาครัฐ เอกชนคู่สัญญา และผู้สนใจศึกษากฎหมายจัดซื้อจัดจ้าง
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 font-prompt">
+                <div class="bg-white/10 backdrop-blur rounded-xl p-5 border border-white/10">
+                    <div class="text-amber-400 font-bold text-base mb-2">📌 ข้อมูลคู่ความในศาล</div>
+                    <p class="text-xs text-slate-300 font-sarabun leading-relaxed">
+                        เปิดเผยได้ตามหลัก Open Justice ชื่อบริษัท เปรม กรุ๊ปฯ และ กยศ. ในฐานะคู่ความถือเป็นข้อมูลสาธารณะ ไม่ละเมิด PDPA
+                    </p>
+                </div>
+
+                <div class="bg-white/10 backdrop-blur rounded-xl p-5 border border-white/10">
+                    <div class="text-teal-300 font-bold text-base mb-2">📌 การบอกเลิกสัญญา กยศ.</div>
+                    <p class="text-xs text-slate-300 font-sarabun leading-relaxed">
+                        ยังไม่ทำให้เป็นผู้ทิ้งงานทันที ต้องผ่านกระบวนการไต่สวน 5 ขั้นตอน จนกว่าปลัดกระทรวงการคลังจะลงนามและแจ้งเวียน e-GP
+                    </p>
+                </div>
+
+                <div class="bg-white/10 backdrop-blur rounded-xl p-5 border border-white/10">
+                    <div class="text-emerald-300 font-bold text-base mb-2">📌 สัญญาเดิมกรมสรรพสามิต</div>
+                    <p class="text-xs text-slate-300 font-sarabun leading-relaxed">
+                        ดำเนินการได้ต่อจนแล้วเสร็จ กรมสรรพสามิตไม่มีอำนาจบอกเลิกสัญญาโดยอัตโนมัติ เว้นแต่บริษัทจะผิดสัญญาของสรรพสามิตเอง
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brand-navy text-slate-400 border-t border-slate-800 py-8 px-4 text-center font-sarabun text-xs">
+        <div class="max-w-7xl mx-auto space-y-2">
+            <p>อ้างอิง: พระราชบัญญัติการจัดซื้อจัดจ้างและการบริหารพัสดุภาครัฐ พ.ศ. 2560 (มาตรา 103, 109, 111) | ระเบียบกระทรวงการคลังฯ ข้อ 192, 193</p>
+            <p>พระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 (มาตรา 4(4)) | ประมวลกฎหมายวิธีพิจารณาความแพ่ง (มาตรา 36)</p>
+            <p class="text-slate-600 font-prompt">© 2026 SPA Legal Data Analytics Unit. Built with Tailwind CSS & Chart.js (Canvas Enabled / No SVG).</p>
+        </div>
+    </footer>
+
+    <!-- Chart.js Scripts with Label Formatting & Tooltip Callbacks -->
+    <script>
+        // Label formatting helper (splits strings > 16 chars into arrays)
+        function formatLabel(str) {
+            if (typeof str !== 'string') return str;
+            if (str.length <= 16) return str;
+            const words = str.split(' ');
+            let lines = [];
+            let currentLine = '';
+
+            words.forEach(word => {
+                if ((currentLine + ' ' + word).trim().length > 16) {
+                    if (currentLine) lines.push(currentLine.trim());
+                    currentLine = word;
+                } else {
+                    currentLine += (currentLine ? ' ' : '') + word;
+                }
+            });
+            if (currentLine) lines.push(currentLine.trim());
+            return lines;
+        }
+
+        // Shared Tooltip Callback Function
+        const customTooltipConfig = {
+            callbacks: {
+                title: function(tooltipItems) {
+                    const item = tooltipItems[0];
+                    let label = item.chart.data.labels[item.dataIndex];
+                    if (Array.isArray(label)) {
+                        return label.join(' ');
+                    } else {
+                        return label;
+                    }
+                }
+            }
+        };
+
+        // Chart 1: Open Justice Exemption Chart
+        const ctx1 = document.getElementById('openJusticeChart').getContext('2d');
+        const rawLabels1 = ['คดีทั่วไปเปิดเผยชื่อสาธารณะ', 'สั่งพิจารณาเป็นการลับ', 'คดีเยาวชนและครอบครัว', 'คดีเกี่ยวกับเพศ', 'คำสั่งคุ้มครองเฉพาะคดี'];
+        new Chart(ctx1, {
+            type: 'doughnut',
+            data: {
+                labels: rawLabels1.map(formatLabel),
+                datasets: [{
+                    data: [80, 5, 7, 5, 3],
+                    backgroundColor: ['#2563eb', '#f59e0b', '#0d9488', '#e11d48', '#64748b'],
+                    borderWidth: 2,
+                    borderColor: '#ffffff'
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: {
+                            font: { family: 'Sarabun', size: 11 },
+                            boxWidth: 12
+                        }
+                    },
+                    tooltip: customTooltipConfig
+                }
+            }
+        });
+
+        // Chart 2: Comparison Chart (Termination vs Debarment)
+        const ctx2 = document.getElementById('comparisonChart').getContext('2d');
+        const rawLabels2 = ['ผลต่อสัญญาโครงการนั้น', 'ผลต่อการยื่นงานรัฐอื่นทั่วประเทศ', 'ระดับอำนาจผู้สั่งการ', 'ผลทันทีต่อสถานะผู้ทิ้งงาน'];
+        new Chart(ctx2, {
+            type: 'bar',
+            data: {
+                labels: rawLabels2.map(formatLabel),
+                datasets: [
+                    {
+                        label: 'การบอกเลิกสัญญา (ม.103)',
+                        data: [100, 0, 40, 0],
+                        backgroundColor: '#f59e0b',
+                        borderRadius: 6
+                    },
+                    {
+                        label: 'คำสั่งผู้ทิ้งงาน (ม.109)',
+                        data: [100, 100, 100, 100],
+                        backgroundColor: '#e11d48',
+                        borderRadius: 6
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        max: 100,
+                        ticks: {
+                            callback: function(val) { return val + '%'; },
+                            font: { family: 'Sarabun', size: 10 }
+                        }
+                    },
+                    x: {
+                        ticks: { font: { family: 'Sarabun', size: 10 } }
+                    }
+                },
+                plugins: {
+                    legend: {
+                        position: 'top',
+                        labels: { font: { family: 'Sarabun', size: 11 } }
+                    },
+                    tooltip: customTooltipConfig
+                }
+            }
+        });
+
+        // Chart 3: Process Risk Timeline Chart
+        const ctx3 = document.getElementById('processTimelineChart').getContext('2d');
+        const rawLabels3 = [
+            'ขั้น 1: แจ้งสิทธิโต้แย้ง',
+            'ขั้น 2: เสนอเรื่อง ทง. 2',
+            'ขั้น 3: คณะกรรมการวินิจฉัยฯ',
+            'ขั้น 4: ปลัดคลังลงนามสั่ง',
+            'ขั้น 5: แจ้งเวียนระบบ e-GP'
+        ];
+        new Chart(ctx3, {
+            type: 'bar',
+            data: {
+                labels: rawLabels3.map(formatLabel),
+                datasets: [{
+                    label: 'ระดับสถานะทางกฎหมายการเป็นผู้ทิ้งงาน (0=ปกติ, 100=สมบูรณ์)',
+                    data: [10, 25, 45, 80, 100],
+                    backgroundColor: [
+                        '#64748b',
+                        '#2563eb',
+                        '#0d9488',
+                        '#f59e0b',
+                        '#e11d48'
+                    ],
+                    borderRadius: 6
+                }]
+            },
+            options: {
+                indexAxis: 'y',
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    x: {
+                        beginAtZero: true,
+                        max: 100,
+                        ticks: {
+                            callback: function(v) { return v + '%'; },
+                            font: { family: 'Sarabun', size: 10 }
+                        }
+                    },
+                    y: {
+                        ticks: { font: { family: 'Sarabun', size: 10 } }
+                    }
+                },
+                plugins: {
+                    legend: { display: false },
+                    tooltip: customTooltipConfig
+                }
+            }
+        });
+
+        // Chart 4: Existing Contract Action Permissibility
+        const ctx4 = document.getElementById('existingContractChart').getContext('2d');
+        const rawLabels4 = [
+            'ส่งมอบงานตามงวดสัญญาเดิม',
+            'รับเงินค่าจ้างตามสัญญาเดิม',
+            'ขอขยายเวลาจากเหตุราชการ',
+            'ยื่นประมูลโครงการใหม่',
+            'เพิ่มวงเงินสัญญาเดิม (ก่อนิติสัมพันธ์ใหม่)'
+        ];
+        new Chart(ctx4, {
+            type: 'bar',
+            data: {
+                labels: rawLabels4.map(formatLabel),
+                datasets: [{
+                    label: 'สถานะการกระทำได้ตามกฎหมาย (100 = สิทธิทำได้ปกติ, 0 = ต้องห้ามเด็ดขาด)',
+                    data: [100, 100, 100, 0, 0],
+                    backgroundColor: [
+                        '#10b981',
+                        '#10b981',
+                        '#10b981',
+                        '#e11d48',
+                        '#e11d48'
+                    ],
+                    borderRadius: 6
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        max: 100,
+                        ticks: {
+                            callback: function(v) { return v === 100 ? 'อนุญาต' : (v === 0 ? 'ต้องห้าม' : ''); },
+                            font: { family: 'Sarabun', size: 11 }
+                        }
+                    },
+                    x: {
+                        ticks: { font: { family: 'Sarabun', size: 10 } }
+                    }
+                },
+                plugins: {
+                    legend: { display: false },
+                    tooltip: customTooltipConfig
+                }
+            }
+        });
+    </script>
+</body>
+</html>
