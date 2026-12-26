@@ -1,34 +1,49 @@
 # PGE · Public procurement records
 
-[Open the bilingual report](https://probing.you/PGE/) · [Current release v15.4](./v15.4/) · [Project-level evidence](./v15.4/benchmark.csv)
+[Open the bilingual report](https://probing.you/PGE/) · [Current release v15.5](./v15.5/) · [Project-level evidence](./v15.5/benchmark.csv)
 
-[![Bidder-list coverage by fiscal year, including the six holds](./coverage.svg)](https://probing.you/PGE/v15.4/)
+[![Bidder-list coverage by fiscal year, with six former holds resolved](./coverage.svg)](https://probing.you/PGE/v15.5/)
 
-## What is documented
+## What changed
 
-There are 695 distinct projects in the comparison. Of the 421 projects with usable bidder lists, 31 name both focal suppliers. The remaining 274 have no usable list in the reviewed sources. Six of those projects have conflicting records. The overlap alone does not establish coordination.
+Of 274 projects without a usable list in v15.4, **57 now have matched e-GP filing records**. They contain 193 submissions. Of these, 187 passed evaluation. The other 6 still count as submissions. We left displayed dashes as unknown prices in 2 projects.
 
-| Evidence available | Projects | Both listed | Still unresolved |
-|---|---:|---:|---:|
-| [v15.0](./v15.0/) | 323 | 29 | 372 |
-| [v15.1](./v15.1/) | 406 | 31 | 289 |
-| [v15.2](./v15.2/) | 421 | 31 | 274 |
-| [v15.3](./v15.3/) | 421 | 31 | 274 |
-| [v15.4](./v15.4/) | 421 | 31 | 274 |
+| Measure | v15.4 | v15.5 |
+|---|---:|---:|
+| Different project IDs | 695 | 695 |
+| Usable bidder lists | 421 | 478 |
+| Lists showing both focal labels | 31 | 45 |
+| Among available lists | 7.36% | 9.41% |
+| Still missing | 274 | 217 |
+| Six prior holds without a dated list | 6 | 0 |
 
-Each row uses the same set of project IDs. The changes measure how much evidence was located. They cannot establish a trend in supplier behavior.
+The search started with links and disputed records, then prioritized awards to the focal suppliers. We recovered **29 of 29** such gaps and **28 of 245** gaps where another supplier won. A change in the ratio can reflect that search order. Observing both names cannot establish coordination. A supplier label is neither a verified corporate identity nor a finding about conduct.
 
-## Reading the chart
+The 97 projects recorded as awards to PGE or B all have lists, and every remaining gap concerns a different recorded awardee. The 97 were selected by award outcome. Their overlap fraction cannot stand in for the 695-project fraction.
 
-Choose a procedure, then select a year to open its exact project set. The cross-year project is counted once in a separate row. On small screens the lengths of the segments represent the number of projects in each group. The label on the right shows usable lists divided by all projects in the row. In fiscal year 2563 only 26 of 103 have lists. In 2569 the corresponding count is 82 of 84. Comparisons of bidder overlap need to account for that difference in coverage.
+In the 45 joint appearances, the recorded awardee was PGE in 27 cases and B in 18. The initial supplier selection was retrospective. The files do not support estimating a general win probability.
 
-## Checking a project
+## Recheck a submission
 
-Select a project ID in the report to inspect its source. Keep the announcement, offer, agreed contract amount and payment evidence separate. A winner notice alone cannot establish the number of competitors. The [six held cases](./v15.4/conflicts.csv) and [missing records](./v15.4/gaps.csv) identify what would help resolve each question.
+1. Find the [project in the new register index](./v15.5/registers.csv). The two year columns keep the DGA budget period and e-GP procurement year separate.
+2. Use [e-GP advanced search](https://process5.gprocurement.go.th/egp-agpc01-web/announcement) with the project ID and procurement year. Open the issuing agency’s project, then compare the dated submission list with the results tab. A document purchase, invitation or market inquiry by itself is insufficient.
+3. Compare the [coded filing rows](./v15.5/bids.csv) and [recovery decisions](./v15.5/recovery.csv). Rejected filings stay in the submission count. A joint venture is one submitting party. In two cases e-GP shows a full award while the DGA figure matches one member component. Count the joint venture as the filer, even when one focal supplier belongs to it. Adding those amounts would double count. Neither amount is proof of payment.
 
-The [price sources and comparison notices](./v15.4/context.csv) explain the six decisions. The six price forms lack project numbers. Their matches rely on the buyer, scope, period and reference amount. Price inquiries and award notices cannot replace opening registers. The [snapshot verifier](./v15.4/check_snapshot.py) checks the seven CSV files with Python 3.10 or later. Run it from a local copy of the [release folder](./v15.4/) and compare the files with the [hash list](./v15.4/SHA256SUMS.txt).
+The [six source conflicts](./v15.5/conflicts.csv) retain historical descriptions. The filing questions for these IDs are resolved. The original monthly discrepancies persist. The [highlighted selection project](https://probing.you/PGE/v15.5/#conflicts) has three dated filings including both focal labels. The project with duplicated supplier cells has two. The [price research references](./v15.5/context.csv) remain separate from this evidence.
+
+One additional filing register had eight names with dates, while the outcome table showed seven offers. The agreement identified the remaining party. The project remains in the gap file under PARTIAL_EGP. For one fully matched four-offer register, the e-GP amount is from the contract tab despite no winner marking in the offer table. Its difference from DGA remains unresolved.
+
+## Files and verification
+
+[Unresolved projects](./v15.5/gaps.csv) · [695-project comparison](./v15.5/benchmark.csv) · [157-project detail file](./v15.5/verified.csv) · [Checksums](./v15.5/SHA256SUMS.txt)
+
+Run [check_snapshot.py](./v15.5/check_snapshot.py) beside the eight CSVs using Python 3.10 or later. It checks file integrity, relationships and reported counts. The evidence digest in registers.csv identifies a retained source capture or a minimized transcription of the visible tables. A digest alone cannot authenticate the source. The portal may fail temporarily. An error is never recorded as zero bids. Government pages can change.
 
 ## Revision log
+
+**2026-12-26 · v15.5.** The bilingual report includes 57 new official list comparisons, a filing and evaluation breakdown and a recovery comparison by award group. Use the timeline to inspect the unchanged project cohort.
+
+[15.0](./v15.0/) · [15.1](./v15.1/) · [15.2](./v15.2/) · [15.3](./v15.3/) · [15.4](./v15.4/)
 
 **2026-12-26 · v15.4.** The bilingual report adds a fiscal-year chart with project-level navigation, eight contextual references, a coverage graphic and expanded verification. The six lists remain on hold within the 274 gaps. Earlier editions are preserved.
 
@@ -40,6 +55,6 @@ The [price sources and comparison notices](./v15.4/context.csv) explain the six 
 
 **2026-12-26 · Print correction.** A print stylesheet obscured the marks in the new chart. Printed reports now give exact counts for each fiscal year, evidence status and selected procedure. The interactive chart and underlying data are unchanged.
 
-**2026-12-26 · Register review in progress.** The figures above describe the frozen 15.4 release. Direct [government procurement records](https://process5.gprocurement.go.th/egp-agpc01-web/announcement) have since identified additional dated submissions. The review compares the names on receipt registers with the priced offers in each results table. A failed evaluation can follow a valid submission. A joint venture can submit one offer even when contract details show multiple members. Updated totals will follow reconciliation.
+**2026-12-26 · Initial register review.** We began with the frozen 15.4 release. Direct [government procurement records](https://process5.gprocurement.go.th/egp-agpc01-web/announcement) have since identified additional dated submissions. The review compares the names on receipt registers with the priced offers in each results table. A failed evaluation can follow a valid submission. A joint venture can submit one offer even when contract details show multiple members.
 
-**2026-12-26 · Six-case reconciliation.** Dated lists are now available for all six former holds. In project 67099422829 three filings correspond to three offer amounts. The preliminary inquiry alone could not support that conclusion. In two other projects, the filings match evaluation records while the offer price cells show dashes. Monetary and spreadsheet discrepancies remain separate. Later searches prioritized awards to the focal labels. The updated report will show how that affected coverage.
+**2026-12-26 · Six-case reconciliation.** Dated lists are now available for all six former holds. In the highlighted project, three filings correspond to three offer amounts. The preliminary inquiry alone could not support that conclusion. In two other projects, the filings match evaluation records while the offer price cells show dashes. Monetary and spreadsheet discrepancies remain separate. Later searches prioritized awards to the focal labels. The updated report will show how that affected coverage.
