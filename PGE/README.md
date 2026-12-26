@@ -39,3 +39,5 @@ The [price sources and comparison notices](./v15.4/context.csv) explain the six 
 **2026-12-26 · Display review.** The new chart separates fiscal-year coverage from supplier overlap. Narrow screens use proportional bars. The report distinguishes the share of PGE contract value from the share of its project count. These presentation changes leave the project data unchanged.
 
 **2026-12-26 · Print correction.** A print stylesheet obscured the marks in the new chart. Printed reports now give exact counts for each fiscal year, evidence status and selected procedure. The interactive chart and underlying data are unchanged.
+
+**2026-12-26 · Register review in progress.** The figures above describe the frozen 15.4 release. Direct [government procurement records](https://process5.gprocurement.go.th/egp-agpc01-web/announcement) have since identified additional dated submissions. The review compares the names on receipt registers with the priced offers in each results table. A failed evaluation can follow a valid submission. A joint venture can submit one offer even when contract details show multiple members. Updated totals will follow reconciliation.
