@@ -52,6 +52,8 @@ Save the nine CSVs with [the verifier](./v15.6/check_snapshot.py) and run `pytho
 
 ## Revision log
 
+**2026-12-27 · Display check.** The completed project frame now uses a three-row sensitivity table in place of the missing-list slider. Open **Inspect both projects** to read the two evidence trails. The data and counts are unchanged.
+
 **2026-12-27 · v15.6.** Reconciled the eight-row case, added the year and procedure explorer, and verified 217 additional filing lists. [Previous release and original six disputes](./v15.5/).
 
 [15.0](./v15.0/) · [15.1](./v15.1/) · [15.2](./v15.2/) · [15.3](./v15.3/) · [15.4](./v15.4/) · [15.5](./v15.5/)

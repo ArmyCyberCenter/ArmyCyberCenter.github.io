@@ -873,7 +873,7 @@ function updateScenario(){
 }
 function bounds(){
  const min=pair.length,max=min+G.length;
- if(!G.length&&R.filter(x=>priceKey(x.id)==='cross_document').length===2)return '<details id="bounds"><summary>'+tr('หากตัดสองโครงการที่ต้องเทียบข้ามเอกสารออก','What happens if we exclude the two reconstructions?')+'</summary><input id="scenario" type="range" hidden disabled min="0" max="0" value="0">'+
+ if(!G.length&&R.filter(x=>priceKey(x.id)==='cross_document').length===2)return '<details id="bounds"><summary>'+tr('หากตัดสองโครงการที่ต้องเทียบข้ามเอกสารออก','What happens if we exclude the two reconstructions?')+'</summary>'+
  '<p>'+tr('โครงการที่ต้องใช้เอกสารประกอบหลายฉบับมีสองโครงการ ทั้งคู่ไม่มีชื่อเป้าหมายร่วมกัน ผลต่อจำนวนโครงการที่พบทั้งคู่มีดังนี้','Two lists use separate documents to establish who submitted offers. Neither contains both labels. The comparison holds all other project labels fixed.')+'</p>'+
  gridTable([tr('เกณฑ์','Evidence rule'),tr('พบทั้งคู่ / โครงการ','Both / projects'),tr('สัดส่วน','Share')],[[tr('รวมทั้งสองโครงการ','Include both'), '45 / 695',share(45,695)],[tr('ตัดทั้งสองโครงการ','Exclude both'),'45 / 693',share(45,693)],[tr('ยังไม่ตัดสินทั้งสองโครงการ','Treat both as unknown'),'45–47 / 695',share(45,695)+' – '+share(47,695)]])+
  '<p class="note">'+tr('เป็นการทดสอบสมมติฐาน ไม่ใช่ช่วงความเชื่อมั่น การมีรายชื่อทุกโครงการไม่ยืนยันว่าทุกช่องถูกต้อง','The range allows any joint status for two projects. It is a sensitivity analysis. Project coverage cannot certify every source field.')+'</p>'+go('crosscheck',tr('ดูทั้งสองโครงการ','Inspect both projects'))+'</details>';
