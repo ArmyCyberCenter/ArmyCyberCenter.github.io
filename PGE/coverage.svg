@@ -1,43 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="608" viewBox="0 0 1344 608" role="img" aria-labelledby="title desc"><title id="title">Twenty agreement checks</title><desc id="desc">Fourteen contract matches, four member allocations and two unresolved contract differences. Each mark represents a single project.</desc><rect width="100%" height="100%" fill="#102e39"/>
-<text x="54" y="58" font-family="Arial,sans-serif" font-size="18" fill="#85e4c1" font-weight="700" text-anchor="start">PGE   /   PROCUREMENT REVIEW</text>
-<text x="1289" y="58" font-family="Arial,sans-serif" font-size="18" fill="#aec8ce" font-weight="700" text-anchor="end">27 DEC 2026     /     v15.7</text>
-<path d="M54 88 L1290 88" stroke="#45616b"/>
-<text x="52" y="192" font-family="Georgia,serif" font-size="70" fill="#fffaf0" font-weight="400" text-anchor="start">One project,</text>
-<text x="52" y="268" font-family="Georgia,serif" font-size="70" fill="#fffaf0" font-weight="400" text-anchor="start">different figures</text>
-<text x="55" y="341" font-family="Arial,sans-serif" font-size="24" fill="#fffaf0" font-weight="400" text-anchor="start">20 projects examined across 29 contract rows.</text>
-<text x="55" y="387" font-family="Arial,sans-serif" font-size="24" fill="#aec8ce" font-weight="400" text-anchor="start">Adding a venture total to its member shares</text>
-<text x="55" y="421" font-family="Arial,sans-serif" font-size="24" fill="#aec8ce" font-weight="400" text-anchor="start">would count the same amount twice.</text>
-<text x="687" y="134" font-family="Arial,sans-serif" font-size="16" fill="#aec8ce" font-weight="700" text-anchor="start">ONE MARK PER PROJECT</text>
-<rect x="687" y="158" width="23" height="62" rx="3" fill="#85e4c1"/>
-<rect x="717" y="158" width="23" height="62" rx="3" fill="#85e4c1"/>
-<rect x="747" y="158" width="23" height="62" rx="3" fill="#85e4c1"/>
-<rect x="777" y="158" width="23" height="62" rx="3" fill="#85e4c1"/>
-<rect x="807" y="158" width="23" height="62" rx="3" fill="#85e4c1"/>
-<rect x="837" y="158" width="23" height="62" rx="3" fill="#85e4c1"/>
-<rect x="867" y="158" width="23" height="62" rx="3" fill="#85e4c1"/>
-<rect x="897" y="158" width="23" height="62" rx="3" fill="#85e4c1"/>
-<rect x="927" y="158" width="23" height="62" rx="3" fill="#85e4c1"/>
-<rect x="957" y="158" width="23" height="62" rx="3" fill="#85e4c1"/>
-<rect x="987" y="158" width="23" height="62" rx="3" fill="#85e4c1"/>
-<rect x="1017" y="158" width="23" height="62" rx="3" fill="#85e4c1"/>
-<rect x="1047" y="158" width="23" height="62" rx="3" fill="#85e4c1"/>
-<rect x="1077" y="158" width="23" height="62" rx="3" fill="#85e4c1"/>
-<rect x="1107" y="158" width="23" height="62" rx="3" fill="#94bcff"/>
-<rect x="1137" y="158" width="23" height="62" rx="3" fill="#94bcff"/>
-<rect x="1167" y="158" width="23" height="62" rx="3" fill="#94bcff"/>
-<rect x="1197" y="158" width="23" height="62" rx="3" fill="#94bcff"/>
-<rect x="1227" y="158" width="23" height="62" rx="3" fill="#ffaa87"/>
-<rect x="1257" y="158" width="23" height="62" rx="3" fill="#ffaa87"/>
-<text x="686" y="292" font-family="Arial,sans-serif" font-size="43" fill="#85e4c1" font-weight="700" text-anchor="start">14</text>
-<text x="765" y="286" font-family="Arial,sans-serif" font-size="25" fill="#fffaf0" font-weight="400" text-anchor="start">DGA matches the contract</text>
-<path d="M687 309 L1280 309" stroke="#45616b"/>
-<text x="686" y="366" font-family="Arial,sans-serif" font-size="43" fill="#94bcff" font-weight="700" text-anchor="start">4</text>
-<text x="765" y="360" font-family="Arial,sans-serif" font-size="25" fill="#fffaf0" font-weight="400" text-anchor="start">DGA matches a member’s share</text>
-<path d="M687 383 L1280 383" stroke="#45616b"/>
-<text x="686" y="440" font-family="Arial,sans-serif" font-size="43" fill="#ffaa87" font-weight="700" text-anchor="start">2</text>
-<text x="765" y="434" font-family="Arial,sans-serif" font-size="25" fill="#fffaf0" font-weight="400" text-anchor="start">Contract figures still differ</text>
-<path d="M687 457 L1280 457" stroke="#45616b"/>
-<path d="M54 506 L1290 506" stroke="#45616b"/>
-<text x="54" y="560" font-family="Arial,sans-serif" font-size="21" fill="#85e4c1" font-weight="700" text-anchor="start">695 projects     /     45 shared appearances</text>
-<text x="1290" y="560" font-family="Arial,sans-serif" font-size="20" fill="#aec8ce" font-weight="400" text-anchor="end">The comparison does not establish payments or loss.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="628" viewBox="0 0 1344 628" role="img" aria-labelledby="h d"><title id="h">Two open contract differences</title><desc id="d">A budget calculation reproduces one e-GP figure. Neither DGA difference has a documented amendment history.</desc><rect width="1344" height="628" fill="#102e39"/>
+<text x="52" y="56" fill="#83dfbd" font-weight="700" font-family="Arial,sans-serif" font-size="18" text-anchor="start">PGE   /   PUBLIC PROCUREMENT REVIEW</text>
+<text x="1290" y="56" fill="#b8d2d5" font-weight="700" font-family="Arial,sans-serif" font-size="18" text-anchor="end">27 DEC 2026     /     v15.8</text>
+<path d="M52 87L1292 87" stroke="#516a74"/>
+<text x="52" y="190" fill="#fffaf1" font-weight="400" font-family="Georgia,serif" font-size="67" text-anchor="start">Two contracts,</text>
+<text x="52" y="268" fill="#fffaf1" font-weight="400" font-family="Georgia,serif" font-size="67" text-anchor="start">two open gaps</text>
+<text x="54" y="337" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="25" text-anchor="start">One budget calculation reproduces</text>
+<text x="54" y="375" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="25" text-anchor="start">the Ban Phue contract figure.</text>
+<text x="54" y="434" fill="#b8d2d5" font-weight="400" font-family="Arial,sans-serif" font-size="22" text-anchor="start">Both projects need a dated record</text>
+<text x="54" y="468" fill="#b8d2d5" font-weight="400" font-family="Arial,sans-serif" font-size="22" text-anchor="start">of the contract and any revisions.</text>
+<text x="678" y="139" fill="#b8d2d5" font-weight="700" font-family="Arial,sans-serif" font-size="16" text-anchor="start">DGA LESS E-GP CONTRACT VALUE</text>
+<text x="1288" y="139" fill="#b8d2d5" font-weight="700" font-family="Arial,sans-serif" font-size="16" text-anchor="end">THB</text>
+<text x="678" y="206" fill="#fffaf1" font-weight="600" font-family="Arial,sans-serif" font-size="25" text-anchor="start">Ban Phue</text>
+<text x="1290" y="206" fill="#ffcc96" font-weight="600" font-family="Arial,sans-serif" font-size="37" text-anchor="end">574,613.72</text>
+<rect x="679" y="231" width="609" height="18" fill="#31505c"/><rect x="679" y="231" width="583.2329" height="18" fill="#84dfbd"/>
+<text x="678" y="282" fill="#b8d2d5" font-weight="400" font-family="Arial,sans-serif" font-size="19" text-anchor="start">14,165,499.65  −  13,590,885.93</text>
+<text x="678" y="356" fill="#fffaf1" font-weight="600" font-family="Arial,sans-serif" font-size="25" text-anchor="start">Bua Yai</text>
+<text x="1290" y="356" fill="#ffcc96" font-weight="600" font-family="Arial,sans-serif" font-size="37" text-anchor="end">85,926.83</text>
+<rect x="679" y="381" width="609" height="18" fill="#31505c"/><rect x="679" y="381" width="87.2157" height="18" fill="#84dfbd"/>
+<text x="678" y="432" fill="#b8d2d5" font-weight="400" font-family="Arial,sans-serif" font-size="19" text-anchor="start">9,881,330.00  −  9,795,403.17</text>
+<path d="M52 521L1292 521" stroke="#516a74"/>
+<text x="52" y="577" fill="#83dfbd" font-weight="700" font-family="Arial,sans-serif" font-size="22" text-anchor="start">328 projects    /    336 contract rows checked</text>
+<text x="1292" y="577" fill="#b8d2d5" font-weight="400" font-family="Arial,sans-serif" font-size="20" text-anchor="end">Contract records cannot establish payments or loss.</text>
 </svg>

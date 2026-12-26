@@ -1,45 +1,50 @@
 # PGE · Public procurement records
 
-[Open the bilingual report](https://probing.you/PGE/v15.7/) · [Compare agreements](https://probing.you/PGE/v15.7/#agreements) · [Download the comparison](./v15.7/agreements.csv)
+[Open the bilingual report](https://probing.you/PGE/v15.8/) · [Trace the differences](https://probing.you/PGE/v15.8/#traces) · [Four case records](./v15.8/followup.csv)
 
-[![Twenty award comparisons. Fourteen contract matches, four venture member matches and two unresolved differences.](./coverage.svg)](https://probing.you/PGE/v15.7/#agreements)
+[![Bua Yai and Ban Phue. DGA exceeds the corresponding e-GP contract figures for both projects.](./coverage.svg)](https://probing.you/PGE/v15.8/#traces)
 
 ## What changed on 27 December 2026
 
-Version 15.7 checks the 20 award differences flagged among the 217 lists added in [v15.6](./v15.6/). The comparison uses 29 contract rows. It preserves all nine earlier data tables byte for byte. The 20 are a defined follow-up set. Three unequal comparisons from earlier releases fall outside this set.
+The [previous review](./v15.7/) found fourteen contract matches, four venture allocations and two unresolved differences. Version 15.8 follows the two open balances and two blank receipt names. It adds an archive comparison across four fiscal years. The ten earlier tables remain byte-identical.
 
-| What the records show | Projects | Interpretation |
-|---|---:|---|
-| Contract matches DGA | 14 | The earlier outcome differs from the contract value. The reason remains open. |
-| One venture member matches DGA | 4 | Two component rows sum to the umbrella award. Adding the umbrella again doubles the total. |
-| Contract and DGA differ | 2 | The project key, contract reference and date match. Both amounts remain visible. |
+| Case | New evidence | What remains open |
+|---|---|---|
+| Ban Phue construction | The annual appropriation less a reported branch reduction equals the e-GP figure exactly. | The note has no project key. The DGA figure still differs. |
+| Bua Yai construction | The archive confirms the DGA figure. A nearby appropriation is for Phimai. | The dates match, but no signed change links the differing amounts. |
+| Sa Kaeo housing | The archives preserve the awardee label. The tender specifies a system quotation. | The filing view has seven names on eight dated rows. |
+| Toner procurement | The archive preserves the corporate awardee. The tender also specifies an electronic quotation. | One name is visible on two dated rows. Their order differs across panels. |
 
-Start with **Unresolved** in the [comparison](https://probing.you/PGE/v15.7/#agreements). For the construction project with a replacement notice, the earlier and later awards show the same amount. A branch-level reduction note does not account for the difference. Neither record establishes a payment, loss or improper conduct.
+## How to read the two balances
 
-## Interpreting the columns
+The [FY 2563 budget, PDF p. 112](https://www.bb.go.th/download.php?id=19724#page=112) and [FY 2564 budget, PDF p. 111](https://www.bb.go.th/download.php?id=22109#page=111) identify the Ban Phue office, site and two-year budget. The [2022 Excise report, PDF p. 159](https://webdev.excise.go.th/annual-reports/2022/files/extfile/DownloadURL.pdf#page=159) identifies a branch-level reduction. Later reports repeat that note. Count it once.
 
-Use the project number and procurement year at [e-GP](https://process5.gprocurement.go.th/egp-agpc01-web/announcement). The contract document number is in `doc`. `root_rows` counts displayed contract lines before grouping. Compare each reference and date with the corresponding [Government Spending](https://govspending.data.go.th/search) contract. The refreshed DGA values for these 20 projects and the two receipt cases agreed with the saved contract fields.
+The arithmetic reproduces one figure. The sources do not establish a payment, loss, transfer of a specific appropriation or the effective dates of contract changes. A signed schedule and dated change history would permit a stronger conclusion. For Bua Yai, the [provincial comparison, PDF p. 92](https://www.bb.go.th/download.php?id=9851#page=92) names another branch. The difference remains unexplained.
 
-- `notice_satang` records the public notice. Sixteen values come from buyer documents linked by context and four from portal notices under the project key. Nineteen agree with the e-GP outcome. [One buyer notice](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/ndcx/~edisp/uatucm471993.pdf) differs. Its annual and monthly records also differ from the contract. The four figures are preserved.
-- `award_satang` is the v15.6 outcome value. `contract_satang` counts each contract once at project scope. `dga_satang` preserves the original DGA value. For ventures, the remaining member is shown in `other_member_satang`.
-- The annual and monthly reports provide additional checks. Their column definitions and dates vary. Empty cells mean no usable value was established. The capture digest identifies a minimized transcription. It cannot authenticate the original record.
+## Archive check
 
-## Two blank filings
+The [project checks](./v15.8/field_audit.csv) cover the 328 distinct projects with at least one of the four fiscal labels in the fixed 695-project frame. These years were chosen because of the four open cases. The first CSV part in each catalogue supplied all 328 keys. The detail comparisons use 168 retained responses, 156 newly obtained responses and four refreshed records. The archive and DGA detail service share a publication lineage.
 
-The Sa Kaeo register has eight dated entries and seven visible names. The [award](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/mzyx/~edisp/uatucm361057.pdf) supplies independent evidence for an eighth offer. Seven names match the 32 document recipients by name and collection date. That leaves 25 unmatched recipients.
+| Fiscal label | Projects | Contract rows | Exact references | Month-like strings | Leading zero lost | Multiple rows |
+|---|---:|---:|---:|---:|---:|---:|
+| [2561](https://data.go.th/dataset/cgd-contract-2561) | 71 | 72 | 47 | 23 | 0 | 1 |
+| [2562](https://data.go.th/dataset/cgd-contract-2562) | 93 | 99 | 63 | 28 | 0 | 2 |
+| [2564](https://data.go.th/dataset/cdg-contract-2564) | 95 | 95 | 68 | 26 | 1 | 0 |
+| [2566](https://data.go.th/dataset/cdg-contract-2566) | 69 | 70 | 53 | 15 | 0 | 1 |
+| **Total** | **328** | **336** | **231** | **92** | **1** | **4** |
 
-The [toner procurement](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/ndk3/~edisp/uatucm497367.pdf) has two dated entries. One matches the nine recipients, leaving eight unmatched. The [issuer disclosure, page 303](https://hub.optiwise.io/storage/138/prospectus/2024/spreme-filing-th.pdf#page=303) dates a corporate conversion two days after bidding. It helps explain the distinct company labels.
+Contract date and amount pairs agree within each project, retaining multiplicity. Among the 324 single-row projects, 93 references differ as text. Two pairs of distinct reference strings collapse to the same displayed month. No attempt was made to infer identity by reversing that representation. One cross-year project has a different project total. Its [FY 2563 contracts](https://data.go.th/dataset/cgd-contract-2563) and the FY 2564 line sum to the full amount.
 
-Neither blank carries the collection date. Document recipients are not necessarily bidders. Neither identity has been assigned. A receipt-level key or an authenticated correction would be needed. The [earlier correction and source trail](https://probing.you/PGE/v15.6/#coverage) remain available.
+## What would identify a receipt?
 
-## Scope and reproduction
+The [Sa Kaeo terms](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/mzyw/~edisp/uatucm360317.pdf#page=4) and [toner terms](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/ndky/~edisp/uatucm492335.pdf#page=4) distinguish electronic quotation from document collection. A later blank display is insufficient to determine what was entered in the original form. The most useful evidence would be an authenticated system record or the [committee’s comparison report](https://audit.ops.moc.go.th/file/get/26.20210730e76953b8941d0956b5ee03c1984095854.pdf#page=19) with a reference to the specific filing. Neither blank has been assigned.
 
-The two tracked labels occur together on **45 of 695 lists** (6.47%). Excluding the two cross-document cases gives 45 of 693 (6.49%). These are descriptive counts in a fixed project frame. They cannot establish coordination.
+The count remains 45 joint appearances among 695 projects, or 45 of 693 excluding the two reconstructions. Co-occurrence alone cannot establish coordination.
 
-[Benchmark](./v15.7/benchmark.csv) · [Details](./v15.7/verified.csv) · [Decisions](./v15.7/recovery.csv) · [Coded filings](./v15.7/bids.csv) · [Historical disputes](./v15.7/conflicts.csv) · [Price sources](./v15.7/context.csv) · [Open lists](./v15.7/gaps.csv) · [e-GP register](./v15.7/registers.csv) · [Annual comparison](./v15.7/annual.csv) · [Agreements](./v15.7/agreements.csv)
+## Verification and earlier versions
 
-Save the ten CSV files with [check_snapshot.py](./v15.7/check_snapshot.py) in one folder and run `python3 check_snapshot.py` with Python 3.10 or later. The [checksums](./v15.7/SHA256SUMS.txt) cover the report, tables and verifier. All `_satang` fields use integer satang. Divide by 100 for baht.
+[Project frame](./v15.8/benchmark.csv) · [Details](./v15.8/verified.csv) · [Decisions](./v15.8/recovery.csv) · [Filings](./v15.8/bids.csv) · [Previous disputes](./v15.8/conflicts.csv) · [Context](./v15.8/context.csv) · [List gaps](./v15.8/gaps.csv) · [Register](./v15.8/registers.csv) · [Annual check](./v15.8/annual.csv) · [Agreements](./v15.8/agreements.csv) · [Four cases](./v15.8/followup.csv) · [Field audit](./v15.8/field_audit.csv)
 
-## Versions
+Save all twelve CSV files together with [check_snapshot.py](./v15.8/check_snapshot.py). Run `python3 check_snapshot.py` with Python 3.10 or later. The [checksums](./v15.8/SHA256SUMS.txt) identify the released files. Fields ending in `_satang` are integer satang. Empty cells mean unavailable or inapplicable. The verifier checks the released transcriptions and arithmetic. It cannot authenticate live records.
 
-[15.0](./v15.0/) · [15.1](./v15.1/) · [15.2](./v15.2/) · [15.3](./v15.3/) · [15.4](./v15.4/) · [15.5](./v15.5/) · [15.6](./v15.6/) · [15.7](./v15.7/)
+[15.0](./v15.0/) · [15.1](./v15.1/) · [15.2](./v15.2/) · [15.3](./v15.3/) · [15.4](./v15.4/) · [15.5](./v15.5/) · [15.6](./v15.6/) · [15.7](./v15.7/) · [15.8](./v15.8/)
