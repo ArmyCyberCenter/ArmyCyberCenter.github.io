@@ -31,7 +31,9 @@ In the 45 joint appearances, the recorded awardee was PGE in 27 cases and B in 1
 
 The [six source conflicts](./v15.5/conflicts.csv) retain historical descriptions. The filing questions for these IDs are resolved. The original monthly discrepancies persist. The [highlighted selection project](https://probing.you/PGE/v15.5/#conflicts) has three dated filings including both focal labels. The project with duplicated supplier cells has two. The [price research references](./v15.5/context.csv) remain separate from this evidence.
 
-One additional filing register had eight names with dates, while the outcome table showed seven offers. The agreement identified the remaining party. The project remains in the gap file under PARTIAL_EGP. For one fully matched four-offer register, the e-GP amount is from the contract tab despite no winner marking in the offer table. Its difference from DGA remains unresolved.
+**Correction · 2026-12-27.** An earlier note described eight named filings and said that the contract identified the remaining name. The register has eight dates and only seven visible names. The earlier check accepted an empty string as a match. We withdraw that match. The original bid summary confirms eight bidders. Seven prices are visible in the results table. The exclusion in v15.5 is unchanged. The new investigation is checking separate offer, evaluation and contract records.
+
+For one fully matched four-offer register, the e-GP amount is from the contract tab despite no winner marking in the offer table. Its difference from DGA remains unresolved.
 
 ## Files and verification
 
@@ -40,6 +42,8 @@ One additional filing register had eight names with dates, while the outcome tab
 Run [check_snapshot.py](./v15.5/check_snapshot.py) beside the eight CSVs using Python 3.10 or later. It checks file integrity, relationships and reported counts. The evidence digest in registers.csv identifies a retained source capture or a minimized transcription of the visible tables. A digest alone cannot authenticate the source. The portal may fail temporarily. An error is never recorded as zero bids. Government pages can change.
 
 ## Revision log
+
+**2026-12-27 · Register correction.** The guide corrects an empty-name comparison. The 217 unresolved projects are under review.
 
 **2026-12-26 · v15.5.** The bilingual report includes 57 new official list comparisons, a filing and evaluation breakdown and a recovery comparison by award group. Use the timeline to inspect the unchanged project cohort.
 
