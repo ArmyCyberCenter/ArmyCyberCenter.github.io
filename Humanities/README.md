@@ -1,13 +1,17 @@
 # Humanities
 
-## Reading the record
+## Two letters, one number
 
-How much can a citation establish? A document may be easy to find while its relationship to a historical claim remains uncertain.
+A partial transcription mentions dispatch 42. Two letters carry that number. Hide one, consult the saved index, then compare the original note.
 
-Start with three checks.
+[**Try the four-step exhibit**](https://probing.you/Humanities/)
 
-1. **Identity.** Compare the sender, date, direction and reference number.
-2. **Context.** Distinguish what the writer observed from what the writer inferred.
-3. **Alternatives.** Ask which missing records would change the conclusion.
+[![Illustrated letters numbered 42, one sent to West Light and the other to East Harbour](guide.svg)](https://probing.you/Humanities/)
 
-This collection explores documentary reasoning through public sources and illustrative examples.
+### Reading the record
+
+1. **Identity.** Compare the sender, destination, date and reference number.
+2. **Coverage.** Check the surviving results against the register. An incomplete copy can make a choice look unique.
+3. **Interpretation.** Read the cited passage before deciding what it supports.
+
+The letters and places are fictional. The exhibit includes keyboard controls, reduced motion and a text explanation. It runs locally in the browser without tracking scripts, external fonts or form submissions. The illustrations and teaching example were created with AI assistance.
