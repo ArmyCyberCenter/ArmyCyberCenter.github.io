@@ -22,3 +22,5 @@ Select a project ID in the report to inspect its source. Keep the announcement, 
 ## Revision log
 
 **2026-12-26 · Documentation review.** The guide now links to public sources and versioned files only. A new review is checking the 274 gaps, the six conflicting records and the presentation of missing evidence. The v15.3 counts are unchanged pending verification.
+
+**2026-12-26 · Document review.** We checked the five annual extracts again and screened all 423 pages with sparse text, including 371 new OCR passes. Regional award notices provided context for 19 cases. Six price worksheets list firms consulted before bidding. None establishes a new submission. One disputed amount in [the December workbook](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/njuz/~edisp/uatucm653056.xlsx) agrees with [an award for different work](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/ntyy/~edisp/uatucm562851.pdf). The cause is unknown. All six lists remain on hold.
