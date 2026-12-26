@@ -89,6 +89,27 @@ html[lang=th] .hero h1{font-size:clamp(28px,3.36vw,49px);line-height:1.39;letter
 .mr span:first-child{white-space:nowrap}.mr[data-scope="2563|2564"] span:first-child{font-size:12px;letter-spacing:-.03em}
 @media(min-width:1181px){.mr{min-height:34px}}
 @media(max-width:600px){.mr[data-scope="2563|2564"] span:first-child{font-size:11px}}
+.printMatrix{display:none}
+@media print{
+ .hero .matrix{padding:0;margin-top:12px;border:none}
+ .hero #mplot>*:not(.printMatrix){display:none!important}
+ .hero #mplot .printMatrix{display:block!important;color:black!important;font-size:10pt}
+ .hero .printMatrix table{width:100%;border-collapse:collapse;margin-top:5px;color:black!important;table-layout:auto;font-size:9pt}
+ .hero .printMatrix th,.hero .printMatrix td{padding:2px 3px;text-align:right;border-bottom:1px solid #ccc!important;line-height:1.45}
+ .hero .printMatrix th:first-child{text-align:left}
+ .hero .printMatrix tr:last-child>*{font-weight:700}
+ .hero .printMatrix tbody tr:last-child>*{border-top:2px solid black!important}
+ html[lang] .hero h1{font-size:21pt}.hero h1 br{display:none}html[lang=en] .hero h1 br{display:block}
+ .cases .holdCase[open]{break-inside:avoid-page!important;page-break-inside:avoid!important}
+ .hero{break-after:page}.hero .dates{font-size:9pt}
+}
+@media print{
+ .hero .printMatrix th,.hero .printMatrix td{font-size:10pt;padding:4px 4px}
+ .hero .stats{border-top:1px solid #555!important;padding-top:12px;margin-top:18px;gap:14px}
+ .hero .stats .muted{min-height:3.5em}
+ .hero .intro{font-size:12pt}
+ .hero #mplot .printMatrix{padding:14px 0 0}
+}
 
 </style>
 </head>
@@ -385,10 +406,11 @@ function drawMatrix(){
   const t=tr('ปี ','FY ')+y.replace('|',' / ')+tr(' มีรายชื่อ ',' with lists ')+c+' / '+a.length+' · '+Object.keys(labels).map(k=>labels[k]+' '+a.filter(r=>mark(r)===k).length).join(', ');
   return '<button class="mr" data-scope="'+y+'" aria-label="'+safe(t)+'" title="'+safe(t)+'" '+(!a.length?'disabled':'')+'><span>'+label+'</span><span class="mrail" aria-hidden="true">'+a.map(r=>'<i class="'+mark(r)+'"></i>').join('')+'</span><span class="mcompact" aria-hidden="true">'+Object.keys(labels).map(k=>'<i class="'+k+'" style="width:'+100*a.filter(r=>mark(r)===k).length/103+'%"></i>').join('')+'</span><span>'+(a.length?c+' / '+a.length:'—')+'</span><b>↗</b></button>'
  }).join('');
+ const paper='<div class="printMatrix"><b>'+tr('ปีงบประมาณและสถานะรายชื่อ · ','Lists by fiscal year · ')+(lens?meth(lens):tr('ทั้งสองวิธี','Both procedures'))+'</b><table><thead><tr><th>'+tr('ปีงบประมาณ','Thai FY')+'</th>'+Object.values(labels).map(k=>'<th>'+k+'</th>').join('')+'<th>'+tr('รวม','Total')+'</th></tr></thead><tbody>'+[...groups,''].map(y=>{const r=group.filter(i=>!y||i.fy===y);return !r.length?'':'<tr><th scope="row">'+(y?y.replace('|',' / '):tr('รวม','Total'))+'</th>'+Object.keys(labels).map(k=>'<td>'+r.filter(i=>mark(i)===k).length+'</td>').join('')+'<td>'+r.length+'</td></tr>'}).join('')+'</tbody></table></div>';
  $('#mplot').innerHTML='<div class="mlead"><strong>'+g+' <em>/ '+n+'</em></strong><span>'+pct(g,n)+' '+tr('มีรายชื่อ','with lists')+'</span></div>'+
  '<div class="mlegend">'+Object.keys(labels).map(k=>'<span><i class="'+k+'"></i>'+labels[k]+' <b>'+by(k)+'</b></span>').join('')+'</div>'+
  '<div class="mtop"><span>'+tr('ปีงบฯ','FY (BE)')+'</span><span>'+'<span class="wideKey">'+tr('หนึ่งขีดต่อหนึ่งโครงการ','One mark per project')+'</span><span class="smallKey">'+tr('จำนวนตามสถานะ','Projects by status')+'</span>'+'</span><span>'+tr('มีรายชื่อ / ทั้งหมด','Lists / total')+'</span></div>'+years+
- '<p class="mfoot">'+tr('เลือกแถวเพื่อดูทะเบียน · 2563–64 คือโครงการเดียวที่มีปีงบประมาณ 2563 และ 2564','Select a row to inspect its projects. Subtract 543 from the Thai fiscal year for the Gregorian year. One project spans 2563 and 2564.')+'</p>';
+ '<p class="mfoot">'+tr('เลือกแถวเพื่อดูทะเบียน · 2563–64 คือโครงการเดียวที่มีปีงบประมาณ 2563 และ 2564','Select a row to inspect its projects. Subtract 543 from the Thai fiscal year for the Gregorian year. One project spans 2563 and 2564.')+'</p>'+paper;
  document.querySelectorAll('[data-lens]').forEach(b=>b.setAttribute('aria-pressed',String(lens===b.dataset.lens)));
 }
 function matrix(){
