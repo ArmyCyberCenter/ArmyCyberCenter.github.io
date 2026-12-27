@@ -1,69 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="648" viewBox="0 0 1344 648" role="img" aria-labelledby="title desc"><title id="title">Can an award tell us the bid price?</title><desc id="desc">In 42 two-filer electronic bids, the winning offer equalled the award 39 times. Three displayed offers were higher. These comparisons do not identify the missing filing.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="648" viewBox="0 0 1344 648" role="img" aria-labelledby="title desc"><title id="title">When does the supplier name change?</title><desc id="desc">Contract dates relative to the later registration. Toner earlier label 47 before, 5 after. Later label 28 before, 68 after. Sa Kaeo earlier label 19 before, 2 after. Later label zero before, 9 after.</desc>
 <rect x="0" y="0" width="1344" height="648" rx="0" fill="#102e39"/>
-<text x="55" y="46" font-size="20" font-family="Arial,sans-serif" font-weight="700" text-anchor="start" fill="#88e4be">PGE    /    PROCUREMENT RECORDS</text>
-<text x="1289" y="46" font-size="20" font-family="Arial,sans-serif" font-weight="700" text-anchor="end" fill="#bcd2d7">PUBLIC EVIDENCE    /    v15.18</text>
-<rect x="55" y="74" width="1234" height="2" rx="0" fill="#365561"/>
-<text x="51" y="162" font-size="65" font-family="Georgia,serif" font-weight="400" text-anchor="start" fill="#fffaf1">Can an award tell us the bid price?</text>
-<text x="55" y="216" font-size="26" font-family="Arial,sans-serif" font-weight="400" text-anchor="start" fill="#bcd2d7">We hid the winning offer in 42 e-bids with two qualified filers, then compared it with the award.</text>
-<circle cx="73" cy="300" r="17" fill="#88e4be"/>
-<circle cx="120" cy="300" r="17" fill="#88e4be"/>
-<circle cx="167" cy="300" r="17" fill="#88e4be"/>
-<circle cx="214" cy="300" r="17" fill="#88e4be"/>
-<circle cx="261" cy="300" r="17" fill="#88e4be"/>
-<circle cx="308" cy="300" r="17" fill="#88e4be"/>
-<circle cx="355" cy="300" r="17" fill="#88e4be"/>
-<circle cx="402" cy="300" r="17" fill="#88e4be"/>
-<circle cx="449" cy="300" r="17" fill="#88e4be"/>
-<circle cx="496" cy="300" r="17" fill="#88e4be"/>
-<circle cx="543" cy="300" r="17" fill="#88e4be"/>
-<circle cx="590" cy="300" r="17" fill="#88e4be"/>
-<circle cx="637" cy="300" r="17" fill="#88e4be"/>
-<circle cx="684" cy="300" r="17" fill="#88e4be"/>
-<circle cx="73" cy="348" r="17" fill="#88e4be"/>
-<circle cx="120" cy="348" r="17" fill="#88e4be"/>
-<circle cx="167" cy="348" r="17" fill="#88e4be"/>
-<circle cx="214" cy="348" r="17" fill="#88e4be"/>
-<circle cx="261" cy="348" r="17" fill="#88e4be"/>
-<circle cx="308" cy="348" r="17" fill="#88e4be"/>
-<circle cx="355" cy="348" r="17" fill="#88e4be"/>
-<circle cx="402" cy="348" r="17" fill="#88e4be"/>
-<circle cx="449" cy="348" r="17" fill="#88e4be"/>
-<circle cx="496" cy="348" r="17" fill="#88e4be"/>
-<circle cx="543" cy="348" r="17" fill="#88e4be"/>
-<circle cx="590" cy="348" r="17" fill="#88e4be"/>
-<circle cx="637" cy="348" r="17" fill="#88e4be"/>
-<circle cx="684" cy="348" r="17" fill="#88e4be"/>
-<circle cx="73" cy="396" r="17" fill="#88e4be"/>
-<circle cx="120" cy="396" r="17" fill="#88e4be"/>
-<circle cx="167" cy="396" r="17" fill="#88e4be"/>
-<circle cx="214" cy="396" r="17" fill="#88e4be"/>
-<circle cx="261" cy="396" r="17" fill="#88e4be"/>
-<circle cx="308" cy="396" r="17" fill="#88e4be"/>
-<circle cx="355" cy="396" r="17" fill="#88e4be"/>
-<circle cx="402" cy="396" r="17" fill="#88e4be"/>
-<circle cx="449" cy="396" r="17" fill="#88e4be"/>
-<circle cx="496" cy="396" r="17" fill="#88e4be"/>
-<circle cx="543" cy="396" r="17" fill="#88e4be"/>
-<path fill="#ffd09c" d="M590 376l20 20 -20 20 -20 -20Z"/>
-<path fill="#ffd09c" d="M637 376l20 20 -20 20 -20 -20Z"/>
-<path fill="#ffd09c" d="M684 376l20 20 -20 20 -20 -20Z"/>
-<text x="54" y="485" font-size="59" font-family="Arial,sans-serif" font-weight="700" text-anchor="start" fill="#88e4be">39</text>
-<text x="138" y="480" font-size="25" font-family="Arial,sans-serif" font-weight="700" text-anchor="start" fill="#fffaf1">Equal to award</text>
-<text x="391" y="485" font-size="59" font-family="Arial,sans-serif" font-weight="700" text-anchor="start" fill="#ffd09c">3</text>
-<text x="442" y="480" font-size="25" font-family="Arial,sans-serif" font-weight="700" text-anchor="start" fill="#fffaf1">Above award</text>
-<rect x="762" y="262" width="1" height="230" rx="0" fill="#365561"/>
-<text x="804" y="289" font-size="19" font-family="Arial,sans-serif" font-weight="700" text-anchor="start" fill="#ffd09c">OFFER ABOVE AWARD</text>
-<text x="1288" y="289" font-size="19" font-family="Arial,sans-serif" font-weight="700" text-anchor="end" fill="#ffd09c">THB</text>
-<rect x="805" y="309" width="483" height="1" rx="0" fill="#365561"/>
-<text x="804" y="345" font-size="24" font-family="Arial,sans-serif" font-weight="400" text-anchor="start" fill="#fffaf1">Network</text>
-<text x="1288" y="345" font-size="27" font-family="Arial,sans-serif" font-weight="700" text-anchor="end" fill="#fffaf1">109,462.00</text>
-<rect x="805" y="374" width="483" height="1" rx="0" fill="#365561"/>
-<text x="804" y="410" font-size="24" font-family="Arial,sans-serif" font-weight="400" text-anchor="start" fill="#fffaf1">Data lake</text>
-<text x="1288" y="410" font-size="27" font-family="Arial,sans-serif" font-weight="700" text-anchor="end" fill="#fffaf1">210,000.00</text>
-<rect x="805" y="439" width="483" height="1" rx="0" fill="#365561"/>
-<text x="804" y="475" font-size="24" font-family="Arial,sans-serif" font-weight="400" text-anchor="start" fill="#fffaf1">Revenue system</text>
-<text x="1288" y="475" font-size="27" font-family="Arial,sans-serif" font-weight="700" text-anchor="end" fill="#fffaf1">3,000.00</text>
-<rect x="55" y="528" width="1234" height="1" rx="0" fill="#365561"/>
-<text x="55" y="576" font-size="31" font-family="Arial,sans-serif" font-weight="700" text-anchor="start" fill="#fffaf1">All 42 awards fell below the other visible offer.</text>
-<text x="55" y="614" font-size="24" font-family="Arial,sans-serif" font-weight="400" text-anchor="start" fill="#bcd2d7">That comparison alone cannot recover a missing bid price or identify its filer.</text>
+<text x="54" y="47" font-size="20" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="start">PGE    /    PROCUREMENT RECORDS</text>
+<text x="1288" y="47" font-size="20" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="end">178 CONTRACT ROWS    /    v15.19</text>
+<rect x="54" y="72" width="1235" height="2" rx="0" fill="#365561"/>
+<text x="51" y="153" font-size="63" font-family="Georgia,serif" font-weight="400" fill="#fffaf1" text-anchor="start">When does the supplier name change?</text>
+<text x="55" y="199" font-size="26" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">The later name appears on 28 toner supplier records dated before its registration.</text>
+<text x="55" y="265" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="start">CASE</text>
+<text x="247" y="265" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="start">NAME SHOWN</text>
+<text x="723" y="265" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="end">SIGNED BEFORE</text>
+<text x="819" y="265" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="start">SIGNED ON OR AFTER</text>
+<rect x="54" y="283" width="1235" height="1" rx="0" fill="#365561"/>
+<text x="55" y="325" font-size="27" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Toner</text>
+<text x="55" y="358" font-size="19" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">12 May 2023</text>
+<text x="247" y="329" font-size="22" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Earlier</text>
+<rect x="485" y="310" width="282" height="24" rx="3" fill="#88e4be"/>
+<text x="472" y="330" font-size="24" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="end">47</text>
+<rect x="775" y="310" width="30" height="24" rx="3" fill="#ffd09c"/>
+<text x="818" y="330" font-size="24" font-family="Arial,sans-serif" font-weight="700" fill="#ffd09c" text-anchor="start">5</text>
+<text x="247" y="389" font-size="22" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Later</text>
+<rect x="599" y="370" width="168" height="24" rx="3" fill="#ffd09c"/>
+<text x="586" y="390" font-size="24" font-family="Arial,sans-serif" font-weight="700" fill="#ffd09c" text-anchor="end">28</text>
+<rect x="775" y="370" width="408" height="24" rx="3" fill="#88e4be"/>
+<text x="1196" y="390" font-size="24" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="start">68</text>
+<rect x="54" y="412" width="1235" height="1" rx="0" fill="#365561"/>
+<text x="55" y="445" font-size="27" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Sa Kaeo</text>
+<text x="55" y="478" font-size="19" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">14 Nov 2019</text>
+<text x="247" y="449" font-size="22" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Earlier</text>
+<rect x="653" y="430" width="114" height="24" rx="3" fill="#88e4be"/>
+<text x="640" y="450" font-size="24" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="end">19</text>
+<rect x="775" y="430" width="12" height="24" rx="3" fill="#ffd09c"/>
+<text x="800" y="450" font-size="24" font-family="Arial,sans-serif" font-weight="700" fill="#ffd09c" text-anchor="start">2</text>
+<text x="247" y="509" font-size="22" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Later</text>
+<text x="754" y="510" font-size="24" font-family="Arial,sans-serif" font-weight="700" fill="#ffd09c" text-anchor="end">0</text>
+<rect x="775" y="490" width="54" height="24" rx="3" fill="#88e4be"/>
+<text x="842" y="510" font-size="24" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="start">9</text>
+<rect x="770" y="245" width="2" height="285" rx="0" fill="#bcd2d7"/>
+<rect x="54" y="539" width="1235" height="1" rx="0" fill="#365561"/>
+<text x="54" y="582" font-size="26" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Each case is split at the registration date shown beneath its name.</text>
+<text x="54" y="620" font-size="23" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">An earlier signing date leaves the original filing name unresolved.</text>
 </svg>
