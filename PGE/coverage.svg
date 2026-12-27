@@ -1,36 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="648" viewBox="0 0 1344 648" role="img" aria-labelledby="title desc"><title id="title">The year fits more often than the full date</title><desc id="desc">A 57-year shift matches both years in 201 of 206 comparison rows, but both full dates in only 64 rows. Original values are preserved.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="648" viewBox="0 0 1344 648" role="img" aria-labelledby="title desc">
+<title id="title">One printed name. Two or three filings.</title>
+<desc id="desc">Six e-bids in the buyer’s FY 2566. Each monthly line shows one offer name. The e-GP register lists 15 filings, 14 marked as passed. Filing counts by report month are Dec 2022 (3), Feb 2023 (2), Mar 2023 (3), Jun 2023 (2), Aug 2023 (2), Sep 2023 (3). These counts describe entries, not distinct bidders. The June report cannot identify the bidder behind the date-only toner receipt.</desc>
 <rect x="0" y="0" width="1344" height="648" rx="0" fill="#102e39"/>
-<text x="55" y="48" fill="#88e4be" font-weight="700" font-family="Arial,sans-serif" font-size="18" text-anchor="start">PGE    /    PROCUREMENT DATA REVIEW</text>
-<text x="1289" y="48" fill="#bcd2d7" font-weight="700" font-family="Arial,sans-serif" font-size="18" text-anchor="end">27 DEC 2026    /    v15.16</text>
-<rect x="55" y="74" width="1234" height="1" rx="0" fill="#2b4a56"/>
-<text x="51" y="145" fill="#fffaf1" font-weight="400" font-family="Georgia,serif" font-size="54" text-anchor="start">When the year fits but the dates disagree</text>
-<text x="55" y="194" fill="#bcd2d7" font-weight="400" font-family="Arial,sans-serif" font-size="24" text-anchor="start">Adding 57 years matched both dates on one purchase. We tested the rule on 206 other rows.</text>
-<rect x="55" y="241" width="370" height="299" rx="12" fill="#193e49"/>
-<text x="83" y="285" fill="#88e4be" font-weight="700" font-family="Arial,sans-serif" font-size="18" text-anchor="start">BOTH DATES MATCH</text>
-<text x="80" y="374" fill="#fffaf1" font-weight="700" font-family="Arial,sans-serif" font-size="84" text-anchor="start">64</text>
-<text x="201" y="374" fill="#bcd2d7" font-weight="700" font-family="Arial,sans-serif" font-size="45" text-anchor="start">/ 206</text>
-<text x="83" y="431" fill="#88e4be" font-weight="700" font-family="Arial,sans-serif" font-size="38" text-anchor="start">31.1%</text>
-<text x="83" y="483" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="21" text-anchor="start">The signing date and end date</text>
-<text x="83" y="513" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="21" text-anchor="start">must both agree.</text>
-<text x="473" y="264" fill="#bcd2d7" font-weight="700" font-family="Arial,sans-serif" font-size="17" text-anchor="start">OUTCOME AFTER THE SHIFT</text>
-<text x="1287" y="264" fill="#bcd2d7" font-weight="700" font-family="Arial,sans-serif" font-size="17" text-anchor="end">ROWS</text>
-<text x="473" y="320" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="23" text-anchor="start">Both dates</text>
-<rect x="708" y="299" width="496" height="25" rx="4" fill="#2b4a56"/>
-<rect x="708" y="299" width="154.1" height="25" rx="4" fill="#88e4be"/>
-<text x="1287" y="321" fill="#fffaf1" font-weight="700" font-family="Arial,sans-serif" font-size="24" text-anchor="end">64</text>
-<text x="473" y="382" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="23" text-anchor="start">End date only</text>
-<rect x="708" y="361" width="496" height="25" rx="4" fill="#2b4a56"/>
-<rect x="708" y="361" width="305.79" height="25" rx="4" fill="#9abecf"/>
-<text x="1287" y="383" fill="#fffaf1" font-weight="700" font-family="Arial,sans-serif" font-size="24" text-anchor="end">127</text>
-<text x="473" y="444" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="23" text-anchor="start">Signing date only</text>
-<rect x="708" y="423" width="496" height="25" rx="4" fill="#2b4a56"/>
-<rect x="708" y="423" width="16.85" height="25" rx="4" fill="#ffd09c"/>
-<text x="1287" y="445" fill="#fffaf1" font-weight="700" font-family="Arial,sans-serif" font-size="24" text-anchor="end">7</text>
-<text x="473" y="506" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="23" text-anchor="start">Neither date</text>
-<rect x="708" y="485" width="496" height="25" rx="4" fill="#2b4a56"/>
-<rect x="708" y="485" width="19.26" height="25" rx="4" fill="#e69367"/>
-<text x="1287" y="507" fill="#fffaf1" font-weight="700" font-family="Arial,sans-serif" font-size="24" text-anchor="end">8</text>
-<rect x="55" y="570" width="1234" height="1" rx="0" fill="#2b4a56"/>
-<text x="55" y="614" fill="#fffaf1" font-weight="700" font-family="Arial,sans-serif" font-size="23" text-anchor="start">A year-only check would have counted 201 matches.</text>
-<text x="1287" y="614" fill="#bcd2d7" font-weight="400" font-family="Arial,sans-serif" font-size="20" text-anchor="end">Source values preserved</text>
+<text x="55" y="48" font-family="Arial,sans-serif" font-weight="700" font-size="19" fill="#88e4be" text-anchor="start">PGE   /   PROCUREMENT DATA REVIEW</text>
+<text x="1289" y="48" font-family="Arial,sans-serif" font-weight="700" font-size="19" fill="#bcd2d7" text-anchor="end">SIX E-BIDS   /   BUYER FY 2566   /   v15.17</text>
+<rect x="55" y="74" width="1234" height="2" rx="0" fill="#365561"/>
+<text x="52" y="166" font-family="Georgia,serif" font-weight="400" font-size="66" fill="#fffaf1" text-anchor="start">One printed name. Two or three filings.</text>
+<text x="55" y="239" font-family="Arial,sans-serif" font-weight="700" font-size="19" fill="#bcd2d7" text-anchor="start">TOTALS ACROSS SIX CASES</text>
+<rect x="55" y="260" width="1234" height="1" rx="0" fill="#365561"/>
+<rect x="55" y="388" width="1234" height="1" rx="0" fill="#365561"/>
+<rect x="55" y="517" width="1234" height="1" rx="0" fill="#365561"/>
+<text x="154" y="355" font-family="Arial,sans-serif" font-weight="700" font-size="90" fill="#ffd09c" text-anchor="end">6</text>
+<text x="184" y="320" font-family="Arial,sans-serif" font-weight="700" font-size="32" fill="#fffaf1" text-anchor="start">Offer names</text>
+<text x="184" y="356" font-family="Arial,sans-serif" font-weight="400" font-size="23" fill="#bcd2d7" text-anchor="start">One per monthly line</text>
+<text x="154" y="483" font-family="Arial,sans-serif" font-weight="700" font-size="90" fill="#88e4be" text-anchor="end">15</text>
+<text x="184" y="448" font-family="Arial,sans-serif" font-weight="700" font-size="32" fill="#fffaf1" text-anchor="start">e-GP filings</text>
+<text x="184" y="484" font-family="Arial,sans-serif" font-weight="400" font-size="23" fill="#bcd2d7" text-anchor="start">14 marked as passed</text>
+<text x="529" y="239" font-family="Arial,sans-serif" font-weight="700" font-size="22" fill="#fffaf1" text-anchor="middle">Dec 2022</text>
+<rect x="460" y="260" width="1" height="257" rx="0" fill="#365561"/>
+<rect x="491" y="307" width="76" height="34" rx="5" fill="#ffd09c"/>
+<circle cx="505" cy="324" r="4" fill="#102e39"/>
+<rect x="517" y="322" width="37" height="4" rx="2" fill="#102e39"/>
+<circle cx="491" cy="452" r="15" fill="#88e4be"/>
+<circle cx="529" cy="452" r="15" fill="#88e4be"/>
+<circle cx="567" cy="452" r="15" fill="#88e4be"/>
+<text x="667" y="239" font-family="Arial,sans-serif" font-weight="700" font-size="22" fill="#fffaf1" text-anchor="middle">Feb 2023</text>
+<rect x="598" y="260" width="1" height="257" rx="0" fill="#365561"/>
+<rect x="629" y="307" width="76" height="34" rx="5" fill="#ffd09c"/>
+<circle cx="643" cy="324" r="4" fill="#102e39"/>
+<rect x="655" y="322" width="37" height="4" rx="2" fill="#102e39"/>
+<circle cx="648" cy="452" r="15" fill="#88e4be"/>
+<circle cx="686" cy="452" r="15" fill="#88e4be"/>
+<text x="805" y="239" font-family="Arial,sans-serif" font-weight="700" font-size="22" fill="#fffaf1" text-anchor="middle">Mar 2023</text>
+<rect x="736" y="260" width="1" height="257" rx="0" fill="#365561"/>
+<rect x="767" y="307" width="76" height="34" rx="5" fill="#ffd09c"/>
+<circle cx="781" cy="324" r="4" fill="#102e39"/>
+<rect x="793" y="322" width="37" height="4" rx="2" fill="#102e39"/>
+<circle cx="767" cy="452" r="15" fill="#88e4be"/>
+<circle cx="805" cy="452" r="15" fill="#88e4be"/>
+<circle cx="843" cy="452" r="15" fill="#88e4be"/>
+<text x="943" y="239" font-family="Arial,sans-serif" font-weight="700" font-size="22" fill="#fffaf1" text-anchor="middle">Jun 2023</text>
+<rect x="874" y="260" width="1" height="257" rx="0" fill="#365561"/>
+<rect x="905" y="307" width="76" height="34" rx="5" fill="#ffd09c"/>
+<circle cx="919" cy="324" r="4" fill="#102e39"/>
+<rect x="931" y="322" width="37" height="4" rx="2" fill="#102e39"/>
+<circle cx="924" cy="452" r="15" fill="#88e4be"/>
+<circle cx="962" cy="452" r="15" fill="#88e4be"/>
+<text x="1081" y="239" font-family="Arial,sans-serif" font-weight="700" font-size="22" fill="#fffaf1" text-anchor="middle">Aug 2023</text>
+<rect x="1012" y="260" width="1" height="257" rx="0" fill="#365561"/>
+<rect x="1043" y="307" width="76" height="34" rx="5" fill="#ffd09c"/>
+<circle cx="1057" cy="324" r="4" fill="#102e39"/>
+<rect x="1069" y="322" width="37" height="4" rx="2" fill="#102e39"/>
+<circle cx="1062" cy="452" r="15" fill="#88e4be"/>
+<circle cx="1100" cy="452" r="15" fill="#88e4be"/>
+<text x="1219" y="239" font-family="Arial,sans-serif" font-weight="700" font-size="22" fill="#fffaf1" text-anchor="middle">Sep 2023</text>
+<rect x="1150" y="260" width="1" height="257" rx="0" fill="#365561"/>
+<rect x="1181" y="307" width="76" height="34" rx="5" fill="#ffd09c"/>
+<circle cx="1195" cy="324" r="4" fill="#102e39"/>
+<rect x="1207" y="322" width="37" height="4" rx="2" fill="#102e39"/>
+<circle cx="1181" cy="452" r="15" fill="#88e4be"/>
+<circle cx="1219" cy="452" r="15" fill="#88e4be"/>
+<circle cx="1257" cy="452" r="15" fill="#88e4be"/>
+<text x="55" y="574" font-family="Arial,sans-serif" font-weight="700" font-size="30" fill="#fffaf1" text-anchor="start">One toner receipt shows only a date. The June report cannot identify the bidder.</text>
+<text x="55" y="615" font-family="Arial,sans-serif" font-weight="400" font-size="23" fill="#bcd2d7" text-anchor="start">The counts describe document entries. A bidder can appear more than once.</text>
 </svg>
