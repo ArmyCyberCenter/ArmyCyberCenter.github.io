@@ -1,69 +1,62 @@
 # PGE · Public procurement records
 
-[Open the bilingual report](https://probing.you/PGE/v15.12/) · [Test the two price differences](https://probing.you/PGE/v15.12/#stages) · [Compare the filing rows](https://probing.you/PGE/v15.12/#paths12)
+[Open the Thai and English report](https://probing.you/PGE/v15.13/) · [Compare installment schedules](https://probing.you/PGE/v15.13/#tests13) · [Inspect the collection lists](https://probing.you/PGE/v15.13/#collector13)
 
-[![Two projects, three prices each. The award, DGA contract and e-GP contract are distinct figures.](./coverage.svg)](https://probing.you/PGE/v15.12/#stages)
+[![Bua Yai’s draft and adjusted accounting groups share the same cumulative boundaries after July and August are combined. This cannot establish actual payment order.](./coverage.svg)](https://probing.you/PGE/v15.13/#tests13)
 
 ## What changed on 27 December 2026
 
-**The e-GP project summaries agree with the awards. The two contract-price differences and two unnamed filings remain open.** Version 15.12 compares six projects across the project, evaluation and contract screens. It tests two possible explanations for the lower construction amounts. Neither test establishes an amendment, payment, loss or coordination.
+**Both contract-price differences and both date-only filing identities remain unresolved.** Version 15.13 checks whether the earlier findings survive changes in accounting periods, quantity directions and the records used to identify bidders. The six DGA detail responses still match the retained copies. An arithmetic fit cannot establish an amendment, actual payment, financial loss or coordination.
 
-| Case | New evidence | Decisive record still needed |
+| Question | What the new check establishes | Evidence still needed |
 |---|---|---|
-| Bua Yai | The award and winning cell agree. One hypothetical combination of whole units matches the difference using estimate factors. At hundredth-unit precision there are 413 matches. | Signed prices, revised quantities, work measurements and any variation orders, including the drainage schedule. |
-| Ban Phue | The result screen uses the replacement award date. None of 595 formula and month combinations crosses the downward adjustment threshold using the bid month. | The signed adjustment schedule, negotiation record, accepted quantities, dated revisions and the project journal. |
-| Sa Kaeo | Seven names can be followed across the eight filing positions. One row contains only a date. | The quotation generated on successful submission and the committee record with the corresponding reference. |
-| Toner | The unnamed filing appears first. The unnamed qualification row appears second. The only visible evaluation price is higher than the award. | The confirmed electronic quotation and the submission log. The sample and security records are separate checks. |
+| Bua Yai | The selected July and August 2019 amounts combine to 36% of the award under the reconstruction. The draft has four consecutive installments totaling that share. | Signed schedules, journal lines, inspections, changes to quantities and original unit rates. |
+| Ban Phue | Combining the April, July and August 2022 comparisons produces 46%, consistent with draft stages 6–9. The 26% comparison alone cannot identify a particular 8% stage. | Signed terms for retention, rounding, delivery order and actual payment dates. |
+| Sa Kaeo | The selected name occurs in the collection register. Three unmatched recipients collected documents on the same day, including that name. | The results notification roster, confirmed quotation and matching filing or committee reference. |
+| Toner | The same comparison leaves five unmatched names on the selected seller’s collection day. The date-only filing has no collection date. | Both individual result notices with annex 2/1, submission log and confirmed quotation. |
 
-## Compare like with like
+## Reconstruct the installment comparison
 
-Use the [e-GP project search](https://process5.gprocurement.go.th/egp-agpc01-web/announcement) with the project number and procurement year in [the report index](./v15.12/report_check.csv). Compare ข้อมูลโครงการ, ผลการจัดซื้อจัดจ้าง and ข้อมูลสัญญา. The [six-project table](./v15.12/stage_check.csv) preserves the summary and budget fields, the displayed winning amount when available, and the two contract records. The amount budgeted and the reference price occupy different fields. Dates of award and signing do not establish when a value changed.
+The amounts are office aggregates, some combined or derived. Office rows have no project key. The project numbers in [stage inputs](./v15.13/stage_inputs.csv) identify the comparison that uses each row. They were assigned for analysis. Source URLs and file hashes identify the reports. Opening and closing fields use magnitudes and a separate side. Debits and credits are magnitudes.
 
-- All six displayed percentages reproduce the budget less the summary amount, divided by that budget, rounded to two decimal places. Other percentages in the report are recalculations. All six DGA detail responses matched the earlier captures.
-- Phimai has a lower contract amount than its award, with agreement between both contract records. Phuket is a comparison outside the two focal cases. Its DGA figure agrees with the award and differs from the printed e-GP value.
-- The [earlier progress analysis](https://probing.you/PGE/v15.12/#administration) concerns the smaller segment within the e-GP contract price. Neither that segment nor a matching office entry explains the price difference between sources.
+1. Compare [the draft schedules](./v15.13/drafts.csv) with [23 selected amounts](./v15.13/stage_blocks.csv) from 55 office rows. The Bua Yai series uses structures clearing and the [October construction debit, p. 3](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/nda4/~edisp/uatucm408430.pdf#page=3). Phimai uses investment credits from the same office.
+2. For Ban Phue, start with the [August 2021 office debit](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/ndmy/~edisp/uatucm432335.htm). The second amount is derived from the [October opening balances](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/ndm1/~edisp/uatucm435830.htm). The later comparisons use capital transfer credits, with the [September 2022 guarantee debit](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/ndcx/~edisp/uatucm471028.pdf#page=5) subtracted in that month. The model rounds the hypothetical 90% net to satang. Four alternative rounding or gross conventions fail this exact test.
+3. Place each known difference intact in one group. Allow both in the same group. Require positive whole percentages of the award totaling 100. Each case has one placement under those restrictions. The known differences are inputs, so this is a consistency test. It cannot independently explain either price.
+4. Compare cumulative shares. Separate groups miss four boundaries across three cases. Keeping only boundaries shared with the draft makes the grouped amounts consistent with draft order. Some comparisons skip months. Two Ban Phue entries use the same October report. See [stage order](./v15.13/stage_order.csv).
 
-## Test price adjustments
+The note after draft clause 8 in Bua Yai and Phimai allows some out-of-order delivery except the last installment. We did not locate that note in Ban Phue’s draft HTML. An executed agreement and numbered acceptance records would establish the applicable terms and sequence. The [disbursement chart remainder](https://probing.you/PGE/v15.13/#administration) and [DGA minus e-GP difference](https://probing.you/PGE/v15.13/#stages) are different quantities.
 
-The draft packages refer to construction price escalation. We screened [monthly Commerce Ministry indices](https://data.go.th/dataset/tpso_data_106) against 35 formulas from the Bureau of the Budget. Some formulas are specific to other agencies. The broad screen tests sensitivity, without assigning any formula to a contract.
+## How specific is an exact fit?
 
-- The four illustrative classes are buildings, earthwork, reinforced concrete roads, and concrete pipes and manholes. Across both projects, none of 124 bid-month comparisons in these classes falls below 0.960. The signing-month sensitivity test gives the same result.
-- Across all 35 formulas, 45 of 490 Bua Yai comparisons fall below 0.960 with the bid month as base. Ban Phue has zero of 595. The [calculation guide, p. 5](https://uploads.tpso.go.th/tpso_journal_issue_56_mar_59.pdf#page=5) describes truncation. The test uses monthly values from the displayed start through delivery. It does not reconstruct actual instalments or a final negotiation date.
-- [Monthly series](./v15.12/k_months.csv) · [Formula weights and manual pages](./v15.12/k_rules.csv) · [Ranges](./v15.12/k_ranges.csv). Weights are percentages. Truncate ratios and weighted terms to three decimals at each step. The range file stores K in thousandths.
+The earlier model uses two reductions. A second model allows a decrease and an increase on two different lines, each capped at its estimated quantity. With whole units and estimate factors, Bua Yai has one match under the first rule and four additional matches under the second. Five labeled matches correspond to three distinct calculations because two items share a rate. Ban Phue has no whole-unit match under either rule. All combinations are hypothetical.
 
-## Test quantities
+For each observed gap, vary only the target and keep the two-reduction rule fixed. Among 20,000 other amounts within one hundred baht of Bua Yai’s gap, 554 have a fit and 326 have exactly one. Holding the satang ending fixed and varying the baht part by up to 1,000 gives 62 fits among 2,000 amounts, eight with exactly one. The windows were chosen for sensitivity analysis. These counts are neither a probability estimate nor evidence about a particular line item.
 
-The [estimate lines](./v15.12/estimate_lines.csv) partition each estimate into 22 items. Each scenario selects two distinct lines with estimated quantities above one. Each quantity starts at one positive increment and cannot exceed its estimate. Counted items remain integral. The figures describe hypothetical reductions at estimate rates. No changed quantity was observed.
+[Whole-unit examples](./v15.13/whole_fits.csv) · [Direction checks](./v15.13/direction_checks.csv) · [Nearby amounts](./v15.13/nearby.csv) · [Estimate lines](./v15.13/estimate_lines.csv) · [Original quantity tests](./v15.13/quantity_tests.csv)
 
-| Rate basis with 0.01 increments | Bua Yai fits | Ban Phue fits |
-|---|---:|---:|
-| Before estimate factors | 386 | 482 |
-| With estimate factors | 413 | 0 |
-| Factored prices scaled to the award | 511 | 33 |
+## Collection and submission are different events
 
-Using the estimate factors, the only whole-unit Bua Yai fit uses 24 m of V-drain and 123 m of pipe. This is one solution to a specified calculation. The result is sensitive to the rate model and measurement precision. The [full grid](./v15.12/quantity_tests.csv) counts distinct quantity combinations and line pairs separately. The scaled model uses the award divided by the total of the factored estimate lines. Round the combined value once to satang, half up.
+The [five-project comparison](./v15.13/collector_checks.csv) covers 137 recipient rows, 17 filing rows and 15 filings with names. Fourteen named filings matched a recipient by exact displayed name and collection date. In one comparison with a group contract, the selected group label appeared in the filing table and its key appeared in the offers, yet that label had no exact collector match. No name matching rule can turn the remaining collectors into a verified set of bidders.
 
-## Follow the visible rows
+Use the [public e-GP search](https://process5.gprocurement.go.th/egp-agpc01-web/announcement) to compare the collection, filing and contract entries. The [award-stage FAQ, p. 46](https://qsds.go.th/newaudit/wp-content/uploads/sites/70/2021/06/procurement.pdf#page=46) describes a results roster. Circular ว 189 of 29 March 2023 identifies individual results forms for later invitations. Those records could help establish participation. They still require a reference joining a particular receipt to an actual submission. The extract omits names, collection dates and supplier keys.
 
-The [row-order table](./v15.12/row_order.csv) uses one-based filing positions. Zero marks a qualification row without a visible name. The disclosed evaluation and printed sequences contain only priced rows. We matched names within each project after separating the displayed company identifier. Distinct prices within each project link the evaluation rows to the printed offers. Restricting those offers to qualified names reproduces the order of all 18 named qualifications across 19 named filings. The number and order of rows cannot supply a missing identity.
+## Reproduce the checks
 
-Both tenders require a single offer. See [Sa Kaeo, pp. 4–5](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/mzyw/~edisp/uatucm360317.pdf#page=4) and [toner, pp. 4–6](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/ndky/~edisp/uatucm492335.pdf#page=4). The [confirmation example linked in the report](https://probing.you/PGE/v15.12/#paths12) points to the numbered quotation. The example is general guidance. Neither case has a verified receipt-to-quotation link in this review. The [previous order test](./v15.12/row_checks.csv) uses five separate comparison projects.
-
-## Reproduce the review
-
-Keep all 28 CSVs and [check_snapshot.py](./v15.12/check_snapshot.py) in one folder. Use Python 3.10 or later. The first command checks the tables, six projects, construction formulas and whole-unit grid. The second adds every quantity precision and the full earlier monthly offset search. Neither command uses the network.
+Keep all 35 CSVs and [check_snapshot.py](./v15.13/check_snapshot.py) together. Python 3.10 or later runs the checks offline. The first command includes the schedule search and whole-unit checks. The second includes finer quantity grids, all new sensitivity panels and the earlier exhaustive offset search.
 
 ```sh
 python3 check_snapshot.py
-python3 check_snapshot.py --quantities --all-subsets
+python3 check_snapshot.py --quantities --controls --all-subsets
 ```
 
-[Hashes](./v15.12/SHA256SUMS.txt) · [Disbursement charts](./v15.12/progress.csv) · [Office entries](./v15.12/office_trace.csv) · [Document checks](./v15.12/attachment_checks.csv) · [Offset limits](./v15.12/offset_limits.csv) · [Account changes](./v15.12/account_checks.csv) · [Draft terms](./v15.12/drafts.csv) · [Monthly observations](./v15.12/office_periods.csv)
+[File hashes](./v15.13/SHA256SUMS.txt) · [Price stages](./v15.13/stage_check.csv) · [Row order](./v15.13/row_order.csv) · [Monthly indices](./v15.13/k_months.csv) · [Formulas](./v15.13/k_rules.csv) · [Ranges](./v15.13/k_ranges.csv)
 
-[Benchmark](./v15.12/benchmark.csv) · [Details](./v15.12/verified.csv) · [Decisions](./v15.12/recovery.csv) · [Coded filings](./v15.12/bids.csv) · [Disputes](./v15.12/conflicts.csv) · [Context](./v15.12/context.csv) · [List gaps](./v15.12/gaps.csv) · [Register](./v15.12/registers.csv) · [Annual comparison](./v15.12/annual.csv) · [Agreements](./v15.12/agreements.csv) · [Four open cases](./v15.12/followup.csv) · [Archive comparison](./v15.12/field_audit.csv)
+[Printed reports](./v15.13/report_check.csv) · [Filing controls](./v15.13/row_checks.csv) · [Progress charts](./v15.13/progress.csv) · [Office traces](./v15.13/office_trace.csv) · [Attachments](./v15.13/attachment_checks.csv) · [Offset limits](./v15.13/offset_limits.csv) · [Account changes](./v15.13/account_checks.csv) · [Monthly observations](./v15.13/office_periods.csv)
 
-All 21 earlier CSVs remain unchanged. The verifier checks internal consistency. Independent source authentication still requires the original records.
+[Benchmark](./v15.13/benchmark.csv) · [Details](./v15.13/verified.csv) · [Decisions](./v15.13/recovery.csv) · [Coded filings](./v15.13/bids.csv) · [Disputes](./v15.13/conflicts.csv) · [Context](./v15.13/context.csv) · [List gaps](./v15.13/gaps.csv) · [Register](./v15.13/registers.csv) · [Annual comparison](./v15.13/annual.csv) · [Agreements](./v15.13/agreements.csv) · [Four open cases](./v15.13/followup.csv) · [Archive comparison](./v15.13/field_audit.csv)
+
+The 28 earlier tables are unchanged. Recomputing these checks establishes internal consistency. Source authentication requires the underlying records.
 
 ## Versions
 
-[15.0](./v15.0/) · [15.1](./v15.1/) · [15.2](./v15.2/) · [15.3](./v15.3/) · [15.4](./v15.4/) · [15.5](./v15.5/) · [15.6](./v15.6/) · [15.7](./v15.7/) · [15.8](./v15.8/) · [15.9](./v15.9/) · [15.10](./v15.10/) · [15.11](./v15.11/) · [15.12](./v15.12/)
+[15.0](./v15.0/) · [15.1](./v15.1/) · [15.2](./v15.2/) · [15.3](./v15.3/) · [15.4](./v15.4/) · [15.5](./v15.5/) · [15.6](./v15.6/) · [15.7](./v15.7/) · [15.8](./v15.8/) · [15.9](./v15.9/) · [15.10](./v15.10/) · [15.11](./v15.11/) · [15.12](./v15.12/) · [15.13](./v15.13/)
