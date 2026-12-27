@@ -1,66 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="648" viewBox="0 0 1344 648" role="img" aria-labelledby="title desc">
-<title id="title">One printed name. Two or three filings.</title>
-<desc id="desc">Six e-bids in the buyer’s FY 2566. Each monthly line shows one offer name. The e-GP register lists 15 filings, 14 marked as passed. Filing counts by report month are Dec 2022 (3), Feb 2023 (2), Mar 2023 (3), Jun 2023 (2), Aug 2023 (2), Sep 2023 (3). These counts describe entries, not distinct bidders. The June report cannot identify the bidder behind the date-only toner receipt.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="648" viewBox="0 0 1344 648" role="img" aria-labelledby="title desc"><title id="title">Can an award tell us the bid price?</title><desc id="desc">In 42 two-filer electronic bids, the winning offer equalled the award 39 times. Three displayed offers were higher. These comparisons do not identify the missing filing.</desc>
 <rect x="0" y="0" width="1344" height="648" rx="0" fill="#102e39"/>
-<text x="55" y="48" font-family="Arial,sans-serif" font-weight="700" font-size="19" fill="#88e4be" text-anchor="start">PGE   /   PROCUREMENT DATA REVIEW</text>
-<text x="1289" y="48" font-family="Arial,sans-serif" font-weight="700" font-size="19" fill="#bcd2d7" text-anchor="end">SIX E-BIDS   /   BUYER FY 2566   /   v15.17</text>
+<text x="55" y="46" font-size="20" font-family="Arial,sans-serif" font-weight="700" text-anchor="start" fill="#88e4be">PGE    /    PROCUREMENT RECORDS</text>
+<text x="1289" y="46" font-size="20" font-family="Arial,sans-serif" font-weight="700" text-anchor="end" fill="#bcd2d7">PUBLIC EVIDENCE    /    v15.18</text>
 <rect x="55" y="74" width="1234" height="2" rx="0" fill="#365561"/>
-<text x="52" y="166" font-family="Georgia,serif" font-weight="400" font-size="66" fill="#fffaf1" text-anchor="start">One printed name. Two or three filings.</text>
-<text x="55" y="239" font-family="Arial,sans-serif" font-weight="700" font-size="19" fill="#bcd2d7" text-anchor="start">TOTALS ACROSS SIX CASES</text>
-<rect x="55" y="260" width="1234" height="1" rx="0" fill="#365561"/>
-<rect x="55" y="388" width="1234" height="1" rx="0" fill="#365561"/>
-<rect x="55" y="517" width="1234" height="1" rx="0" fill="#365561"/>
-<text x="154" y="355" font-family="Arial,sans-serif" font-weight="700" font-size="90" fill="#ffd09c" text-anchor="end">6</text>
-<text x="184" y="320" font-family="Arial,sans-serif" font-weight="700" font-size="32" fill="#fffaf1" text-anchor="start">Offer names</text>
-<text x="184" y="356" font-family="Arial,sans-serif" font-weight="400" font-size="23" fill="#bcd2d7" text-anchor="start">One per monthly line</text>
-<text x="154" y="483" font-family="Arial,sans-serif" font-weight="700" font-size="90" fill="#88e4be" text-anchor="end">15</text>
-<text x="184" y="448" font-family="Arial,sans-serif" font-weight="700" font-size="32" fill="#fffaf1" text-anchor="start">e-GP filings</text>
-<text x="184" y="484" font-family="Arial,sans-serif" font-weight="400" font-size="23" fill="#bcd2d7" text-anchor="start">14 marked as passed</text>
-<text x="529" y="239" font-family="Arial,sans-serif" font-weight="700" font-size="22" fill="#fffaf1" text-anchor="middle">Dec 2022</text>
-<rect x="460" y="260" width="1" height="257" rx="0" fill="#365561"/>
-<rect x="491" y="307" width="76" height="34" rx="5" fill="#ffd09c"/>
-<circle cx="505" cy="324" r="4" fill="#102e39"/>
-<rect x="517" y="322" width="37" height="4" rx="2" fill="#102e39"/>
-<circle cx="491" cy="452" r="15" fill="#88e4be"/>
-<circle cx="529" cy="452" r="15" fill="#88e4be"/>
-<circle cx="567" cy="452" r="15" fill="#88e4be"/>
-<text x="667" y="239" font-family="Arial,sans-serif" font-weight="700" font-size="22" fill="#fffaf1" text-anchor="middle">Feb 2023</text>
-<rect x="598" y="260" width="1" height="257" rx="0" fill="#365561"/>
-<rect x="629" y="307" width="76" height="34" rx="5" fill="#ffd09c"/>
-<circle cx="643" cy="324" r="4" fill="#102e39"/>
-<rect x="655" y="322" width="37" height="4" rx="2" fill="#102e39"/>
-<circle cx="648" cy="452" r="15" fill="#88e4be"/>
-<circle cx="686" cy="452" r="15" fill="#88e4be"/>
-<text x="805" y="239" font-family="Arial,sans-serif" font-weight="700" font-size="22" fill="#fffaf1" text-anchor="middle">Mar 2023</text>
-<rect x="736" y="260" width="1" height="257" rx="0" fill="#365561"/>
-<rect x="767" y="307" width="76" height="34" rx="5" fill="#ffd09c"/>
-<circle cx="781" cy="324" r="4" fill="#102e39"/>
-<rect x="793" y="322" width="37" height="4" rx="2" fill="#102e39"/>
-<circle cx="767" cy="452" r="15" fill="#88e4be"/>
-<circle cx="805" cy="452" r="15" fill="#88e4be"/>
-<circle cx="843" cy="452" r="15" fill="#88e4be"/>
-<text x="943" y="239" font-family="Arial,sans-serif" font-weight="700" font-size="22" fill="#fffaf1" text-anchor="middle">Jun 2023</text>
-<rect x="874" y="260" width="1" height="257" rx="0" fill="#365561"/>
-<rect x="905" y="307" width="76" height="34" rx="5" fill="#ffd09c"/>
-<circle cx="919" cy="324" r="4" fill="#102e39"/>
-<rect x="931" y="322" width="37" height="4" rx="2" fill="#102e39"/>
-<circle cx="924" cy="452" r="15" fill="#88e4be"/>
-<circle cx="962" cy="452" r="15" fill="#88e4be"/>
-<text x="1081" y="239" font-family="Arial,sans-serif" font-weight="700" font-size="22" fill="#fffaf1" text-anchor="middle">Aug 2023</text>
-<rect x="1012" y="260" width="1" height="257" rx="0" fill="#365561"/>
-<rect x="1043" y="307" width="76" height="34" rx="5" fill="#ffd09c"/>
-<circle cx="1057" cy="324" r="4" fill="#102e39"/>
-<rect x="1069" y="322" width="37" height="4" rx="2" fill="#102e39"/>
-<circle cx="1062" cy="452" r="15" fill="#88e4be"/>
-<circle cx="1100" cy="452" r="15" fill="#88e4be"/>
-<text x="1219" y="239" font-family="Arial,sans-serif" font-weight="700" font-size="22" fill="#fffaf1" text-anchor="middle">Sep 2023</text>
-<rect x="1150" y="260" width="1" height="257" rx="0" fill="#365561"/>
-<rect x="1181" y="307" width="76" height="34" rx="5" fill="#ffd09c"/>
-<circle cx="1195" cy="324" r="4" fill="#102e39"/>
-<rect x="1207" y="322" width="37" height="4" rx="2" fill="#102e39"/>
-<circle cx="1181" cy="452" r="15" fill="#88e4be"/>
-<circle cx="1219" cy="452" r="15" fill="#88e4be"/>
-<circle cx="1257" cy="452" r="15" fill="#88e4be"/>
-<text x="55" y="574" font-family="Arial,sans-serif" font-weight="700" font-size="30" fill="#fffaf1" text-anchor="start">One toner receipt shows only a date. The June report cannot identify the bidder.</text>
-<text x="55" y="615" font-family="Arial,sans-serif" font-weight="400" font-size="23" fill="#bcd2d7" text-anchor="start">The counts describe document entries. A bidder can appear more than once.</text>
+<text x="51" y="162" font-size="65" font-family="Georgia,serif" font-weight="400" text-anchor="start" fill="#fffaf1">Can an award tell us the bid price?</text>
+<text x="55" y="216" font-size="26" font-family="Arial,sans-serif" font-weight="400" text-anchor="start" fill="#bcd2d7">We hid the winning offer in 42 e-bids with two qualified filers, then compared it with the award.</text>
+<circle cx="73" cy="300" r="17" fill="#88e4be"/>
+<circle cx="120" cy="300" r="17" fill="#88e4be"/>
+<circle cx="167" cy="300" r="17" fill="#88e4be"/>
+<circle cx="214" cy="300" r="17" fill="#88e4be"/>
+<circle cx="261" cy="300" r="17" fill="#88e4be"/>
+<circle cx="308" cy="300" r="17" fill="#88e4be"/>
+<circle cx="355" cy="300" r="17" fill="#88e4be"/>
+<circle cx="402" cy="300" r="17" fill="#88e4be"/>
+<circle cx="449" cy="300" r="17" fill="#88e4be"/>
+<circle cx="496" cy="300" r="17" fill="#88e4be"/>
+<circle cx="543" cy="300" r="17" fill="#88e4be"/>
+<circle cx="590" cy="300" r="17" fill="#88e4be"/>
+<circle cx="637" cy="300" r="17" fill="#88e4be"/>
+<circle cx="684" cy="300" r="17" fill="#88e4be"/>
+<circle cx="73" cy="348" r="17" fill="#88e4be"/>
+<circle cx="120" cy="348" r="17" fill="#88e4be"/>
+<circle cx="167" cy="348" r="17" fill="#88e4be"/>
+<circle cx="214" cy="348" r="17" fill="#88e4be"/>
+<circle cx="261" cy="348" r="17" fill="#88e4be"/>
+<circle cx="308" cy="348" r="17" fill="#88e4be"/>
+<circle cx="355" cy="348" r="17" fill="#88e4be"/>
+<circle cx="402" cy="348" r="17" fill="#88e4be"/>
+<circle cx="449" cy="348" r="17" fill="#88e4be"/>
+<circle cx="496" cy="348" r="17" fill="#88e4be"/>
+<circle cx="543" cy="348" r="17" fill="#88e4be"/>
+<circle cx="590" cy="348" r="17" fill="#88e4be"/>
+<circle cx="637" cy="348" r="17" fill="#88e4be"/>
+<circle cx="684" cy="348" r="17" fill="#88e4be"/>
+<circle cx="73" cy="396" r="17" fill="#88e4be"/>
+<circle cx="120" cy="396" r="17" fill="#88e4be"/>
+<circle cx="167" cy="396" r="17" fill="#88e4be"/>
+<circle cx="214" cy="396" r="17" fill="#88e4be"/>
+<circle cx="261" cy="396" r="17" fill="#88e4be"/>
+<circle cx="308" cy="396" r="17" fill="#88e4be"/>
+<circle cx="355" cy="396" r="17" fill="#88e4be"/>
+<circle cx="402" cy="396" r="17" fill="#88e4be"/>
+<circle cx="449" cy="396" r="17" fill="#88e4be"/>
+<circle cx="496" cy="396" r="17" fill="#88e4be"/>
+<circle cx="543" cy="396" r="17" fill="#88e4be"/>
+<path fill="#ffd09c" d="M590 376l20 20 -20 20 -20 -20Z"/>
+<path fill="#ffd09c" d="M637 376l20 20 -20 20 -20 -20Z"/>
+<path fill="#ffd09c" d="M684 376l20 20 -20 20 -20 -20Z"/>
+<text x="54" y="485" font-size="59" font-family="Arial,sans-serif" font-weight="700" text-anchor="start" fill="#88e4be">39</text>
+<text x="138" y="480" font-size="25" font-family="Arial,sans-serif" font-weight="700" text-anchor="start" fill="#fffaf1">Equal to award</text>
+<text x="391" y="485" font-size="59" font-family="Arial,sans-serif" font-weight="700" text-anchor="start" fill="#ffd09c">3</text>
+<text x="442" y="480" font-size="25" font-family="Arial,sans-serif" font-weight="700" text-anchor="start" fill="#fffaf1">Above award</text>
+<rect x="762" y="262" width="1" height="230" rx="0" fill="#365561"/>
+<text x="804" y="289" font-size="19" font-family="Arial,sans-serif" font-weight="700" text-anchor="start" fill="#ffd09c">OFFER ABOVE AWARD</text>
+<text x="1288" y="289" font-size="19" font-family="Arial,sans-serif" font-weight="700" text-anchor="end" fill="#ffd09c">THB</text>
+<rect x="805" y="309" width="483" height="1" rx="0" fill="#365561"/>
+<text x="804" y="345" font-size="24" font-family="Arial,sans-serif" font-weight="400" text-anchor="start" fill="#fffaf1">Network</text>
+<text x="1288" y="345" font-size="27" font-family="Arial,sans-serif" font-weight="700" text-anchor="end" fill="#fffaf1">109,462.00</text>
+<rect x="805" y="374" width="483" height="1" rx="0" fill="#365561"/>
+<text x="804" y="410" font-size="24" font-family="Arial,sans-serif" font-weight="400" text-anchor="start" fill="#fffaf1">Data lake</text>
+<text x="1288" y="410" font-size="27" font-family="Arial,sans-serif" font-weight="700" text-anchor="end" fill="#fffaf1">210,000.00</text>
+<rect x="805" y="439" width="483" height="1" rx="0" fill="#365561"/>
+<text x="804" y="475" font-size="24" font-family="Arial,sans-serif" font-weight="400" text-anchor="start" fill="#fffaf1">Revenue system</text>
+<text x="1288" y="475" font-size="27" font-family="Arial,sans-serif" font-weight="700" text-anchor="end" fill="#fffaf1">3,000.00</text>
+<rect x="55" y="528" width="1234" height="1" rx="0" fill="#365561"/>
+<text x="55" y="576" font-size="31" font-family="Arial,sans-serif" font-weight="700" text-anchor="start" fill="#fffaf1">All 42 awards fell below the other visible offer.</text>
+<text x="55" y="614" font-size="24" font-family="Arial,sans-serif" font-weight="400" text-anchor="start" fill="#bcd2d7">That comparison alone cannot recover a missing bid price or identify its filer.</text>
 </svg>
