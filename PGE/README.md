@@ -1,44 +1,50 @@
 # PGE · Public procurement records
 
-[Open the bilingual report](https://probing.you/PGE/v15.9/) · [Inspect the office accounts](https://probing.you/PGE/v15.9/#accounts) · [Monthly observations](./v15.9/office_periods.csv)
+[Open the bilingual review](https://probing.you/PGE/v15.10/) · [Compare monthly offsets](https://probing.you/PGE/v15.10/#evidence10) · [Check filing order](https://probing.you/PGE/v15.10/#order10)
 
-[![Two numerical matches in office accounts. The Bua Yai and Ban Phue contract changes still lack direct documentation.](./coverage.svg)](https://probing.you/PGE/v15.9/#accounts)
+[![All six monthly differences have offsets. Only the July and August 2022 offsets can omit a member of the shortest set.](./coverage.svg)](https://probing.you/PGE/v15.10/#evidence10)
 
 ## What changed on 27 December 2026
 
-Version 15.9 compares the two open e-GP amounts with construction-in-progress accounts. Both figures can be reproduced. The accounting rows identify an office, without a project reference. They cannot establish the cause of a change, an amount paid, a loss or coordination.
+**Version 15.10 reproduces both differences in the office accounts. The reasons for the contract changes and two receipt identities remain open.** An exact total does not establish a payment, loss, amendment or coordination. The fifteen tables from [15.9](./v15.9/) are unchanged.
 
-| Case | Evidence | What remains open |
+| Case | New check | Record still needed |
 |---|---|---|
-| Bua Yai | The [May 2020 construction credit, p. 3](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/nda4/~edisp/uatucm408421.pdf#page=3) equals Bua Yai and Phimai combined. Subtracting Phimai reproduces the Bua Yai e-GP amount. The [annual return, PDF p. 4](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/ndew/~edisp/uatucm410940.pdf#page=4) reports the same credit. | The two projects share an office. The credit lacks a contract reference. |
-| Ban Phue | The [September 2022 closing balance, p. 4](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/ndcx/~edisp/uatucm471028.pdf#page=4) agrees with e-GP. The earlier budget calculation gives the same figure. | The September opening differs from [August’s close, p. 4](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/ndy5/~edisp/uatucm469099.pdf#page=4). The adjustment and effective date remain unverified. |
-| Phuket comparison | Subtracting the reduction in the [same carryover note, PDF p. 159](https://webdev.excise.go.th/annual-reports/2022/files/extfile/DownloadURL.pdf#page=159) from the original award misses the printed contract figure. | The award and the annual appropriation are distinct starting values. The simple subtraction is not a general adjustment rule. |
+| Bua Yai | Start with FY2019 gross structures clearing debits. Add the [October 2019 construction debit, p. 3](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/nda4/~edisp/uatucm408430.pdf#page=3) for e-GP. Add the remainder of the [October clearing debit, p. 2](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/nda4/~edisp/uatucm408430.pdf#page=2) instead for DGA. Gross debits and credits on the clearing account are equal. | A project-linked journal showing both directions and any reversals, plus the signed change history. |
+| Ban Phue | The [September 2022 closing balance, p. 4](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/ndcx/~edisp/uatucm471028.pdf#page=4) agrees with e-GP. The [guarantees debit, p. 5](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/ndcx/~edisp/uatucm471028.pdf#page=5) equals the draft rate applied to that balance after rounding. The DGA reconstruction uses a percentage selected after inspecting the figures. | Purchase order, inspection, guarantee and amendment records tied to the contract. Neither numerical match proves withholding. |
+| Sa Kaeo and toner | Eight and two dated filings have seven and one visible price rows respectively. Five other projects with matching selected seller keys show that filing and offer order differ. | A receipt reference tied to the filing event. The two date-only rows remain unnamed. |
 
-The [contract comparison](https://probing.you/PGE/v15.9/#traces) retains both DGA differences. Twelve data files from [v15.8](./v15.8/) are unchanged.
+## Why test more than the shortest match?
 
-## Check the arithmetic
+In six of 22 adjacent monthly comparisons, construction in progress opened at a different balance from the prior close. The comparisons cover FY2019 in Nakhon Ratchasima and FY2022 in Udon Thani. For each break, hold the construction difference fixed and add signed changes from other accounts, at most once per code. Retain only codes observed in both reports. Test for an exact zero in satang.
 
-- In Bua Yai, 30% of the award less the [October debit](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/nda4/~edisp/uatucm408430.pdf#page=3) equals the DGA difference. In Ban Phue, 26% of the award less the [June gross debit](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/ndyz/~edisp/uatucm463600.pdf#page=4) equals the other difference. June also contains a larger credit.
-- These percentages were selected after examining the figures. The two draft schedules permit multiple subsets with those totals. The checks overlap with the underlying account identities and cannot verify a payment schedule.
-- The [53 monthly observations](./v15.9/office_periods.csv) contain 51 usable rows. Of 47 comparable openings, 41 match the previous close and six differ. Two reports have no identified account row. Missing entries remain empty. A September 2021 link leading to another province was excluded.
-- The monthly file uses positive magnitudes for credits. Subtract credits from opening balances plus debits. Each row refers to an office and a reporting period. Do not join an office row to a specific project without further evidence.
+- Each month has one shortest match. Among 3,441 one- or two-account sets, six match. Through five accounts, 215 of 3,433,851 sets match. Every one contains its month’s shortest match.
+- Across all sizes, 28,507 sets match. Of these, 5,852 omit at least one member of the shortest match. That happens only in July and August 2022. The smallest examples use ten other accounts.
+- Many other matches simply add a group that sums to zero. Ordinary double-entry relationships and the selected windows make these counts unsuitable as probabilities. The figures describe office reports, without a project allocation.
 
-## Two receipt checks
+The [account extract](./v15.10/account_checks.csv) contains 190 nonzero changes and 68 selected balance and movement fields. A boundary is the current opening less the previous closing. Order the changed common codes numerically within each month to reproduce `change_rank`, including construction. `offset_member` marks the shortest match and construction. For each measure, apply the sign in `direction` to `magnitude_satang`. For sources, match office and month to [monthly reports](./v15.10/office_periods.csv). The monthly table stores credits as positive magnitudes.
 
-Open the [e-GP announcement search](https://process5.gprocurement.go.th/egp-agpc01-web/announcement) and use the project ID, procurement year and contract entry in [report_check.csv](./v15.9/report_check.csv). In the generated report, section 6 lists offers and section 7 identifies the selected party.
+## Why row order cannot supply a name
 
-The selected key occurs in section 6 in each of the four construction reports. It is absent from section 6 in both the housing and toner reports. The printed reports contain seven and one priced offers respectively, against eight and two dated submissions. No receipt identifier links the selected party to an unnamed row. Both blanks remain unassigned.
+The check covered 713 contract lines from 696 project-year records across the 695-project comparison set. It used 428 retained responses and 268 new checks, including a fresh check of each open project. The five additional projects were selected by recurring seller key. All 21 displayed names in their filing lists matched offer names within the same project. Only two occupied the same position. None of the five selected sellers kept its position.
 
-The [earlier evidence assessment](https://probing.you/PGE/v15.8/#receipts8) explains what was counted. The two tracked labels appear together in 45 of 695 projects, or 45 of 693 excluding both cross-document cases. These counts do not establish conduct.
+In [row_checks.csv](./v15.10/row_checks.csv), read each sequence left to right in filing order. The values are one-based offer positions. Zero marks a blank name. C1 to C5 are comparison labels. Names, supplier keys and the comparison crosswalk are omitted. The verifier tests the supplied permutations. It cannot independently authenticate the underlying name comparisons.
 
-## Reproduction
+Use the [e-GP announcement search](https://process5.gprocurement.go.th/egp-agpc01-web/announcement) and the [report index](./v15.10/report_check.csv) for the two cases. Compare the filing entry with sections 6 and 7 of the contract report. A selected seller elsewhere in the project does not identify a blank filing. The [earlier assessment](https://probing.you/PGE/v15.10/#receipts8) explains why 45 of 695 projects show both tracked labels, or 45 of 693 excluding both cross-document cases.
 
-New files include [printed report checks](./v15.9/report_check.csv), [draft schedules](./v15.9/drafts.csv) and [monthly observations](./v15.9/office_periods.csv). Report hashes identify the copies reviewed. Reprinting may change the PDF metadata. No supplier keys or raw reports are included.
+## Reproduce the checks
 
-[Benchmark](./v15.9/benchmark.csv) · [Details](./v15.9/verified.csv) · [Decisions](./v15.9/recovery.csv) · [Coded filings](./v15.9/bids.csv) · [Disputes](./v15.9/conflicts.csv) · [Context](./v15.9/context.csv) · [List gaps](./v15.9/gaps.csv) · [Register](./v15.9/registers.csv) · [Annual comparison](./v15.9/annual.csv) · [Agreements](./v15.9/agreements.csv) · [Four open cases](./v15.9/followup.csv) · [Archive comparison](./v15.9/field_audit.csv)
+Save all seventeen CSVs and [check_snapshot.py](./v15.10/check_snapshot.py) in one folder. Use Python 3.10 or later. The first command verifies the tables, short sets and two ten-account examples. The second counts every subset size by combining complementary sums. Both run offline.
 
-Save the fifteen CSV files with [check_snapshot.py](./v15.9/check_snapshot.py). Run `python3 check_snapshot.py` with Python 3.10 or later. The [hash list](./v15.9/SHA256SUMS.txt) covers the released report, tables and verifier. The checks validate transcriptions and arithmetic. Source authentication requires the original records.
+```sh
+python3 check_snapshot.py
+python3 check_snapshot.py --all-subsets
+```
+
+[Hashes](./v15.10/SHA256SUMS.txt) · [Account comparisons](./v15.10/account_checks.csv) · [Filing order](./v15.10/row_checks.csv) · [Printed reports](./v15.10/report_check.csv) · [Draft schedules](./v15.10/drafts.csv) · [Monthly observations](./v15.10/office_periods.csv)
+
+[Benchmark](./v15.10/benchmark.csv) · [Details](./v15.10/verified.csv) · [Decisions](./v15.10/recovery.csv) · [Coded filings](./v15.10/bids.csv) · [Disputes](./v15.10/conflicts.csv) · [Context](./v15.10/context.csv) · [List gaps](./v15.10/gaps.csv) · [Register](./v15.10/registers.csv) · [Annual comparison](./v15.10/annual.csv) · [Agreements](./v15.10/agreements.csv) · [Four open cases](./v15.10/followup.csv) · [Archive comparison](./v15.10/field_audit.csv)
 
 ## Versions
 
-[15.0](./v15.0/) · [15.1](./v15.1/) · [15.2](./v15.2/) · [15.3](./v15.3/) · [15.4](./v15.4/) · [15.5](./v15.5/) · [15.6](./v15.6/) · [15.7](./v15.7/) · [15.8](./v15.8/) · [15.9](./v15.9/)
+[15.0](./v15.0/) · [15.1](./v15.1/) · [15.2](./v15.2/) · [15.3](./v15.3/) · [15.4](./v15.4/) · [15.5](./v15.5/) · [15.6](./v15.6/) · [15.7](./v15.7/) · [15.8](./v15.8/) · [15.9](./v15.9/) · [15.10](./v15.10/)

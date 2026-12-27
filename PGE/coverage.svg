@@ -1,36 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="632" viewBox="0 0 1344 632" role="img" aria-labelledby="head desc"><title id="head">Two contract figures reproduced in office accounts</title><desc id="desc">Nakhon Ratchasima combines two contracts. Udon Thani matches a closing balance. Neither check identifies a project journal.</desc><rect width="1344" height="632" fill="#102e39"/>
-<text x="54" y="57" fill="#86e2bf" font-weight="700" font-family="Arial,sans-serif" font-size="18" text-anchor="start">PGE    /    PUBLIC PROCUREMENT REVIEW</text>
-<text x="1288" y="57" fill="#bdd2da" font-weight="700" font-family="Arial,sans-serif" font-size="18" text-anchor="end">27 DEC 2026     /     v15.9</text>
-<path d="M54 89H1290" stroke="#526c74"/>
-<text x="50" y="164" fill="#fffaf1" font-weight="400" font-family="Georgia,serif" font-size="59" text-anchor="start">Two matches in the office accounts</text>
-<text x="54" y="211" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="25" text-anchor="start">The arithmetic agrees. The office entries have no project identifiers.</text>
-<text x="54" y="282" fill="#86e2bf" font-weight="700" font-family="Arial,sans-serif" font-size="27" text-anchor="start">Bua Yai</text>
-<text x="628" y="282" fill="#bdd2da" font-weight="600" font-family="Arial,sans-serif" font-size="16" text-anchor="end">THB</text>
-<path d="M54 301H628" stroke="#526c74"/>
-<text x="54" y="335" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="20" text-anchor="start">Construction credit</text>
-<text x="628" y="335" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="24" text-anchor="end">16,127,884.17</text>
-<path d="M54 357H628" stroke="#526c74"/>
-<text x="54" y="391" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="20" text-anchor="start">Less Phimai</text>
-<text x="628" y="391" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="24" text-anchor="end">− 6,332,481.00</text>
-<path d="M54 413H628" stroke="#526c74"/>
-<text x="54" y="447" fill="#fffaf1" font-weight="600" font-family="Arial,sans-serif" font-size="20" text-anchor="start">e-GP contract</text>
-<text x="628" y="447" fill="#fffaf1" font-weight="700" font-family="Arial,sans-serif" font-size="24" text-anchor="end">9,795,403.17</text>
-<text x="54" y="505" fill="#ffd09d" font-weight="400" font-family="Arial,sans-serif" font-size="19" text-anchor="start">DGA difference</text>
-<text x="628" y="505" fill="#ffd09d" font-weight="700" font-family="Arial,sans-serif" font-size="24" text-anchor="end">85,926.83</text>
-<text x="712" y="282" fill="#86e2bf" font-weight="700" font-family="Arial,sans-serif" font-size="27" text-anchor="start">Ban Phue</text>
-<text x="1286" y="282" fill="#bdd2da" font-weight="600" font-family="Arial,sans-serif" font-size="16" text-anchor="end">THB</text>
-<path d="M712 301H1286" stroke="#526c74"/>
-<text x="712" y="335" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="20" text-anchor="start">September opening</text>
-<text x="1286" y="335" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="24" text-anchor="end">11,546,805.93</text>
-<path d="M712 357H1286" stroke="#526c74"/>
-<text x="712" y="391" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="20" text-anchor="start">Plus debit</text>
-<text x="1286" y="391" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="24" text-anchor="end">2,044,080.00</text>
-<path d="M712 413H1286" stroke="#526c74"/>
-<text x="712" y="447" fill="#fffaf1" font-weight="600" font-family="Arial,sans-serif" font-size="20" text-anchor="start">e-GP contract</text>
-<text x="1286" y="447" fill="#fffaf1" font-weight="700" font-family="Arial,sans-serif" font-size="24" text-anchor="end">13,590,885.93</text>
-<text x="712" y="505" fill="#ffd09d" font-weight="400" font-family="Arial,sans-serif" font-size="19" text-anchor="start">DGA difference</text>
-<text x="1286" y="505" fill="#ffd09d" font-weight="700" font-family="Arial,sans-serif" font-size="24" text-anchor="end">574,613.72</text>
-<path d="M54 548H1290" stroke="#526c74"/>
-<text x="54" y="594" fill="#86e2bf" font-weight="600" font-family="Arial,sans-serif" font-size="20" text-anchor="start">53 monthly reports checked   /   6 breaks in continuity</text>
-<text x="1291" y="594" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="20" text-anchor="end">No payment or loss is established.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="632" viewBox="0 0 1344 632" role="img" aria-labelledby="head desc"><title id="head">Six monthly differences across two offices</title><desc id="desc">July and August each admit alternatives that omit a shortest-set member. Four other months do not.</desc><rect width="1344" height="632" fill="#102e39"/>
+<text x="54" y="55" fill="#86e2bf" font-weight="700" font-family="Arial,sans-serif" font-size="18" text-anchor="start">PGE    /    PUBLIC PROCUREMENT REVIEW</text>
+<text x="1288" y="55" fill="#bdd2da" font-weight="700" font-family="Arial,sans-serif" font-size="18" text-anchor="end">27 DEC 2026     /     v15.10</text>
+<path d="M54 80H1290" stroke="#526c74"/>
+<text x="50" y="147" fill="#fffaf1" font-weight="400" font-family="Georgia,serif" font-size="58" text-anchor="start">What balances the books?</text>
+<text x="54" y="193" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="24" text-anchor="start">Only in July and August 2022 can a match omit an account from the shortest set.</text>
+<text x="54" y="252" fill="#bdd2da" font-weight="700" font-family="Arial,sans-serif" font-size="16" text-anchor="start">MONTH</text>
+<text x="184" y="252" fill="#bdd2da" font-weight="700" font-family="Arial,sans-serif" font-size="16" text-anchor="start">OFFICE</text>
+<text x="465" y="252" fill="#bdd2da" font-weight="700" font-family="Arial,sans-serif" font-size="16" text-anchor="end">ALL EXACT SETS</text>
+<rect x="531" y="239" width="16" height="12" rx="2" fill="#86e2bf"/>
+<text x="558" y="252" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="18" text-anchor="start">Include the shortest set</text>
+<rect x="823" y="239" width="16" height="12" rx="2" fill="#ffd09d"/>
+<text x="850" y="252" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="18" text-anchor="start">Omit at least one member</text>
+<text x="1288" y="252" fill="#bdd2da" font-weight="700" font-family="Arial,sans-serif" font-size="16" text-anchor="end">OMIT</text>
+<path d="M54 266H1290" stroke="#526c74"/>
+<text x="54" y="291" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="20" text-anchor="start">2019-02</text>
+<text x="184" y="291" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="17" text-anchor="start">Nakhon Ratchasima</text>
+<text x="465" y="291" fill="#fffaf1" font-weight="700" font-family="Arial,sans-serif" font-size="22" text-anchor="end">8,650</text>
+<rect x="531" y="276" width="624" height="14" rx="2" fill="#86e2bf"/>
+<text x="1288" y="291" fill="#bdd2da" font-weight="700" font-family="Arial,sans-serif" font-size="22" text-anchor="end">0</text>
+<path d="M54 309H1290" stroke="#526c74"/>
+<text x="54" y="334" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="20" text-anchor="start">2021-12</text>
+<text x="184" y="334" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="17" text-anchor="start">Udon Thani</text>
+<text x="465" y="334" fill="#fffaf1" font-weight="700" font-family="Arial,sans-serif" font-size="22" text-anchor="end">8</text>
+<rect x="531" y="319" width="624" height="14" rx="2" fill="#86e2bf"/>
+<text x="1288" y="334" fill="#bdd2da" font-weight="700" font-family="Arial,sans-serif" font-size="22" text-anchor="end">0</text>
+<path d="M54 352H1290" stroke="#526c74"/>
+<text x="54" y="377" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="20" text-anchor="start">2022-02</text>
+<text x="184" y="377" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="17" text-anchor="start">Udon Thani</text>
+<text x="465" y="377" fill="#fffaf1" font-weight="700" font-family="Arial,sans-serif" font-size="22" text-anchor="end">8,192</text>
+<rect x="531" y="362" width="624" height="14" rx="2" fill="#86e2bf"/>
+<text x="1288" y="377" fill="#bdd2da" font-weight="700" font-family="Arial,sans-serif" font-size="22" text-anchor="end">0</text>
+<path d="M54 395H1290" stroke="#526c74"/>
+<text x="54" y="420" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="20" text-anchor="start">2022-07</text>
+<text x="184" y="420" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="17" text-anchor="start">Udon Thani</text>
+<text x="465" y="420" fill="#fffaf1" font-weight="700" font-family="Arial,sans-serif" font-size="22" text-anchor="end">2,136</text>
+<rect x="531" y="405" width="169" height="14" rx="2" fill="#86e2bf"/>
+<rect x="702" y="405" width="453" height="14" rx="2" fill="#ffd09d"/>
+<text x="1288" y="420" fill="#ffd09d" font-weight="700" font-family="Arial,sans-serif" font-size="22" text-anchor="end">1,556</text>
+<path d="M54 438H1290" stroke="#526c74"/>
+<text x="54" y="463" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="20" text-anchor="start">2022-08</text>
+<text x="184" y="463" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="17" text-anchor="start">Udon Thani</text>
+<text x="465" y="463" fill="#fffaf1" font-weight="700" font-family="Arial,sans-serif" font-size="22" text-anchor="end">8,497</text>
+<rect x="531" y="448" width="309" height="14" rx="2" fill="#86e2bf"/>
+<rect x="842" y="448" width="313" height="14" rx="2" fill="#ffd09d"/>
+<text x="1288" y="463" fill="#ffd09d" font-weight="700" font-family="Arial,sans-serif" font-size="22" text-anchor="end">4,296</text>
+<path d="M54 481H1290" stroke="#526c74"/>
+<text x="54" y="506" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="20" text-anchor="start">2022-09</text>
+<text x="184" y="506" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="17" text-anchor="start">Udon Thani</text>
+<text x="465" y="506" fill="#fffaf1" font-weight="700" font-family="Arial,sans-serif" font-size="22" text-anchor="end">1,024</text>
+<rect x="531" y="491" width="624" height="14" rx="2" fill="#86e2bf"/>
+<text x="1288" y="506" fill="#bdd2da" font-weight="700" font-family="Arial,sans-serif" font-size="22" text-anchor="end">0</text>
+<path d="M54 535H1290" stroke="#526c74"/>
+<text x="54" y="575" fill="#86e2bf" font-weight="600" font-family="Arial,sans-serif" font-size="20" text-anchor="start">Each bar shows 100% of that month’s exact combinations.</text>
+<text x="54" y="606" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="20" text-anchor="start">The reports do not tie these changes to individual contracts.</text>
+<text x="1290" y="584" fill="#fffaf1" font-weight="700" font-family="Arial,sans-serif" font-size="23" text-anchor="end">6 months   /   28,507 sets</text>
 </svg>
