@@ -1,0 +1,1961 @@
+"""Check the seventy-eight public tables in this v15.20 folder. Python 3.10+, no network.
+Snapshot checks validate the extract and declared relationships. They cannot
+authenticate the underlying submissions. Compare the register with e-GP.
+"""
+from pathlib import Path
+from collections import Counter,defaultdict
+import csv,hashlib,datetime,re,json
+here=Path(__file__).resolve().parent
+def verify(b,label):
+    if not b:raise ValueError(label)
+def sha(a):return hashlib.sha256(a).hexdigest()
+content_hashes={
+    "account_checks": "1157b5a149ab763ec3d9f68959abf1ec59a12ab0c02f11e3f780165f900e4370",
+    "agency_scan": "ab99ebed4d4883943d2e3edb3b7e901408ef159ea6f684eada58d6f71b2b4f87",
+    "agreements": "998e7d268066d2699246d5cd4263eb1376bed2ee7e205cf246b6c0a742b89767",
+    "amount_bounds": "d9d07703386b7fa3d9304ac8ffdf705c777c4e82d29ccd39eba694b11f68f5a2",
+    "amount_choices": "749aecca0d74014874c3aa21580d4299521121bbc6c20e44abec5d993e297449",
+    "amount_omissions": "d91fdcc0c5f07b080a310ad5c2c97ec4bb582a9bca78807cb7498a4433fb8b32",
+    "amount_relaxation": "b1252599f0ccd5f73e20854e01c74561ee427aec2ae3999148fe80ec6720a749",
+    "amount_replay": "d9941050a3c74a087a37e1866c3fa367f10fd5fdeda30fa8f3c6c6f79245fcfc",
+    "amount_subsets": "67f6acf8bd1a7ab039ab7ca8ca16add3f3304b90d25b51897b649b1af9250fa3",
+    "amount_witnesses": "c86edfd06d38bc222401c8df535bd1c6c89db48dd145b32e5b3cda0e7cbcf1f1",
+    "annual": "5dfa32bc472348206004cb34642ff93a2742b084bc9295f2415c88a2af71aa54",
+    "annual_lines": "5009d961aa4ff4044ed43b7dcc3e29ed359c8aea3b162d9eb30758e23d90e2d6",
+    "annual_parts": "1921a8961bb79ddae4793303692d43902bdbbc1a3a6b12a5df01420aa3f3ee96",
+    "archive_coverage": "03998900347e844139b37f44ce3aa3599f4998aa898386360208a5cac0f8dc41",
+    "archived_roles": "86f4f42a528f3cba065a8408a87e37f6d1d0968d2016201d3338404562f64e23",
+    "archived_slots": "e1dc960861ef634ca1bb42e3ac5ba0a98c50761bad6d946d2544f3200f5cbfdb",
+    "attachment_checks": "8d32c85afab4de54c33825f856ac4cf726b2ea4a38c15000d66ca5e84435eeda",
+    "benchmark": "f79c79e0e399c8aa4804352cbdf2e3f6dece18baa510c89a94841a57258d8b99",
+    "bids": "21d8cd094e63f9b603867f5386f541b5199b81a95e65d68b46bc3d8ce425f22e",
+    "buyer_pairs": "32dd89ce0889ea3bc63c8203e3c042c1da0fb29ffff83d33b0383420ca3f30b7",
+    "buyer_review": "65a0d957d4a865a0f39943877129af2253238019f9f266f8ed5a9b34acc0918f",
+    "buyer_sources": "47ca6160a89871dce95f2b4c38b3e4a14034bf7d37b14d83ecf1fc5b38ba79b6",
+    "candidate_prices": "6309511d95b2412e6f8d420ceab7c1ff79b24c920f4e8a60f16f5fe4f157daf0",
+    "collector_checks": "b7873dafe3287e4106f939449ad68a043ca7c0cf388eb1ac81f4a0a42cffce53",
+    "conflicts": "653f9754aa88b5dac343db0f75328bd492af10d0850cea3ab0d052cdfa428883",
+    "construction_files": "8259846df48c9c82d2329e7654b1b013b5a746fb2da5ceee562f678cabcfb734",
+    "context": "81903e866525dcdc12f6dc73327c92d8165d045d1a02bc259c45d5a1ef489a4b",
+    "contract_fields": "4aa0a88806fa73ea6dcf6c1f3d5dce5890cc460d8db867a6faca97f5a2ca3269",
+    "cost_bids": "03b4da9a1a6df6e23a74a2c5989dd079f646befe411866aefe6ebeb2cfb92f82",
+    "date_fields": "4f9c877809a7a0c5dc1198d2d17345c287ec6768c9d9496f6e8c3c023d07600f",
+    "date_pairs": "d90bed26253cb5bd0838adab0fae044908b3af485cdad54531d7924c6bfec190",
+    "date_rules": "6268552c00d247757e54d1f40f2fbb7155b11035aabba875f99c2a2d948f23ce",
+    "direction_checks": "2bc4aa643087142d5e63905c94489aeed131fb4c3706e8ed2d96d69f1aae612b",
+    "display_groups": "4cc4b4a7882a174bfb7b35925324840e0a418e51a29c49ae3a09129b923afe70",
+    "document_checks": "2db0c2189de66d4aabda5dde4c1b88c7227dfbda9f0c377dc1fb69f5b6e6feb9",
+    "drafts": "7de48a35e1ba9182941dcb1581b5dea8b8dc5fbb767c5f7ee29627057da445b3",
+    "estimate_lines": "ced3259632fb6d01fc5e6aeb3c7c30632b56e3249e29df1a74422e079cbf1132",
+    "field_audit": "95e0570128fc804bde11c1e3f06b1bcf8d4f928d9b080b13b2f5fef08f6ef961",
+    "fiscal_review": "5d617b8d6a005133e2875a8aa1163cd8bb54693e65f92ae4df998bf288944c89",
+    "followup": "0f4916477f5a6f3ab1e7593b2853e2ef94dd6f144ebbf087cdf64b39f6878231",
+    "form_timing": "9d9206d3aff8f38ee94537979133f0f1ef8bd90b4c071a6f0f45fc8754f9b791",
+    "gaps": "10fdd3690c69e1863db229ae77a89b5f774598e2a441ecb32b8cee13b9abfa75",
+    "hidden_prices": "4530f76808ebd1ca5a4fa0deb6ca754ed975b3fcd0a4271487c4858a39851051",
+    "k_months": "4f6e7ae6a90aafab485c53512f284c7c7e9c41a9660527e8e46f160bce675e00",
+    "k_ranges": "3bfcc0d05de463b7f0a4249117cebc6adaa609ad59687fc36bb5249025529b50",
+    "k_rules": "8d38c98a06f32e5dd24e11e37b262202f53554dfd43ebc7d1ef8e5bd638d4b48",
+    "key_checks": "3af13b0d22be993e0d118e0540f38b8e7ba3e516df3057a683a659e16fd5a8f6",
+    "legal_forms": "77cfc54df6db9f5fc82ff174a6cb1cfe9ebc118eb5243138da07f8cdd40b3809",
+    "monthly_reading": "db18f037881006a286ba20a5641773d27d360e1a2ac85aa920e12df837b1b6df",
+    "nearby": "9b7b52786b9979300f918d542255088755c9601a76fa1a82e318672d51e8861e",
+    "office_choices": "a42f620c1afb75cdf7a9d76ca9164e8d72947f10539209d481801274131b022e",
+    "office_periods": "370b88dd9c0f03f4f88885202ec06178aff6805e2926f1b63c12a2e680b47f93",
+    "office_refresh": "c6278b7c963c81759c487f63e84f5d88cc793d24915e7838f37c19919456c538",
+    "office_trace": "f4c565faac1bce26382d3608cacec08e170d7c5ade19f31dec78f2f798cbe66e",
+    "offset_limits": "1fa23ac586160928a36c60d8305e3d32ac0c539172dd86c0ae877b96c72b69d3",
+    "opening_pairs": "2a5e96579fe0ce4f887722324a4d25b01176fd551b12def45d32ee46cc1a2905",
+    "position_checks": "57cf778a7295f74c45e81ffba795e6ae655555a5b5e166cf935a36c292dca564",
+    "progress": "93c2555ab49f33134b2bd42e575a8839c703a01657d6e498e527b711fa0bbeae",
+    "quantity_tests": "47eae1f0cd231ded20546c79aa527f46f4c2768dfa3cb03ba4153041c83b5327",
+    "recovery": "337a2a87e44049df9487030772e36a7098755fd83132efabcb3399a728c85555",
+    "registers": "e6ecd2d7dc18ea57a37cfa1bc7fc04f0aa29eb13b04fdebd2f98e12adaf9098c",
+    "report_check": "a26e5d6a7ec7ddfed267b9abfc913515ca14f6d88d34d769a9f66bb19706bc4b",
+    "row_checks": "6ce97f581052c0a4cb44fa3fd0acb38e3e00fbfafce7d1bbbbff9b9210c1528b",
+    "row_order": "d61ebb733834e9bdf17c9f057d2f37634a941bc9c59411f2f0809d7f91057527",
+    "schedule_index": "7a2da153cf082bff98e846a8e8fd2135536d2e75047ba1f7986076d77d21a416",
+    "selection_log": "6a25254971b260ec509674c00c5f05726d8c9cad09f029e708af8086c566de81",
+    "service_contracts": "524702f7e75e6bd94b37c19a590aa9e5b323bd6e612cfbfa911deea7365721d5",
+    "service_returns": "544f5c8d3ceae6895a49ab9189f7fdb2129fe6a2f5330e29bd0041c2f3ed6ded",
+    "service_sample": "6ce9dd5996139e4751beaba8fe85b64fbfe37e8a51ddc9b2b311203dc629c405",
+    "source_checks": "d6a6d779a154b7138fc93a18c78d837d417451827720cbf24befccd4ada0990e",
+    "source_files": "917efe990db2908a5e6be1ab8c9d67ba82f84467df5394f2660c541ce7b85652",
+    "source_parts": "5ea07af3a0159c7b8f295edcafb7bd421c92026a38ef4b1afecbcc22e7a2ff6a",
+    "stage_blocks": "a8b335517d540ac2c2e61c57a15603773e21d273e7c3d70e75ac113e00afd273",
+    "stage_check": "c17618f81dfbdb299a8c844d230b9c43d8e0c9e72904cb4a29d566ba3446cbe1",
+    "stage_inputs": "0e2407d521ed84c160769ec3ae2847d375b42661b00bf23e76f46129aa46aafc",
+    "stage_order": "6720436f3c572ea6d2dfcfcacb9f76c11d874f0080a63e98eff24925ee85caa6",
+    "verified": "523d4f6cf9e1a502b980a28834cae27f82fb650aa4bb131c9cd468584e05ae18",
+    "whole_fits": "b69f1a237842e768875ac06b82749eefe403f730252e463a76a1862fa699aa39"
+}
+for name,required in content_hashes.items():
+    verify(sha((here/(name+'.csv')).read_bytes().replace(b'\r\n',b'\n'))==required,name+' content differs')
+def table(n):
+    where=here/(n+'.csv')
+    verify(sha(where.read_bytes().replace(b'\r\n',b'\n'))==content_hashes[n],n+' content differs')
+    with where.open(encoding='utf-8-sig',newline='') as f:
+        reader=csv.DictReader(f);data=list(reader)
+        verify(len(set(reader.fieldnames))==len(reader.fieldnames),n+' duplicate columns')
+    for r in data:
+        verify(None not in r and None not in r.values() and ((r.get('unit') in ('Khorat','Udon') and re.fullmatch(r'20\d\d-\d\d',r['period'])) if n in ('office_periods','account_checks','offset_limits','office_trace') else (r['case_ref'] in ('Sa_Kaeo','Toner','C1','C2','C3','C4','C5')) if n=='row_checks' else bool(re.fullmatch(r'20\d\d-\d\d',r['month'])) if n=='k_months' else bool(r['section'] and r['variable_weights']) if n=='k_rules' else re.fullmatch(r'\d{11}',r['id'])),n+' shape')
+        verify(not any(re.match(r'^\s*[=+@-]',x)for x in r.values()),n+' spreadsheet syntax')
+    return data
+def keyed(n):
+    raw=table(n);d={r['id']:r for r in raw}
+    verify(len(raw)==len(d),n+' duplicate ID')
+    return d
+b=keyed('benchmark');l=keyed('verified');q=keyed('recovery');g=keyed('gaps');c=keyed('conflicts');r=keyed('registers')
+a=table('context');e=table('bids')
+verify((len(b),len(l),len(q),len(c),len(a))==(695,157,372,6,8),'cohort')
+verify(q.keys()=={i for i,u in b.items() if u['source']!='ACT'},'recovery frame')
+verify(g.keys()=={i for i,u in b.items() if u['listed']==''},'unresolved identity')
+verify(r.keys()=={i for i,u in b.items() if u['source']=='EGP'},'official sources')
+verify(len(g)+len(r)==274 and not g.keys()&r.keys(),'partition')
+verify(c.keys()<=r.keys() and not c.keys()&g.keys(),'historical six')
+verify({u['id']for u in a if u['role']=='market_inquiry'}==c.keys() and all(not u['listed'] and not u['pair'] for u in a),'price inquiries')
+by=defaultdict(list)
+for u in e:
+    k=u['id']
+    verify(k in q and u['source']==b[k]['source'] and u['alias'] in ('PGE','B','other'),k+' offer source')
+    by[k].append(u)
+for k,v in b.items():
+    verify(int(v['satang'])>0 and v['method'] in ('EB','SEL') and v['winner']in ('PGE','B','other'),k+' contract')
+    p,peer,both=[v[t]for t in ('pge','peer','pair')]
+    if k in g:
+        verify(not any([p,peer,both,v['source']]) and not by.get(k) and q[k]['decision']=='UNKNOWN',k+' unknown')
+        verify(g[k]['stage']=='UNKNOWN' and g[k]['method']==v['method'] and g[k]['fy']==v['fy'] and int(g[k]['archive_count'])==int(g[k]['archive_readable'])+int(g[k]['archive_missing']),k+' archive')
+        continue
+    verify(v['stage']=='listed' and int(v['listed'])>0 and p in ('True','False') and peer in ('True','False') and str(p==peer=='True')==both,k+' membership')
+    if k in q:
+        z=by[k];labels=[x['alias']for x in z]
+        verify(q[k]['decision']==v['source'] and all(q[k][f]==v[f]for f in ('listed','fy','method','pge','peer')),k+' mirrors')
+        verify(sorted(int(x['slot'])for x in z)==list(range(1,int(v['listed'])+1)),k+' numbered slots')
+        verify([str(s in labels)for s in ('PGE','B')]==[p,peer],k+' aliases')
+    if k in r:
+        u=r[k]
+        verify(u['listed']==v['listed'] and u['dga_satang']==v['satang'] and u['method']==v['method'] and u['fy']==v['fy'],k+' official comparison')
+        verify((not u['passed'] or 0<=int(u['passed'])<=int(u['listed'])) and 2550<int(u['egp_fy'])<2580,k+' evaluations')
+        datetime.date.fromisoformat(u['submission_date'])
+        verify(u['source_url']=='https://process5.gprocurement.go.th/egp-agpc01-web/announcement' and re.fullmatch('[a-f0-9]{64}',u['sha256']),k+' provenance')
+        verify(int(u['award_satang'])>0 and (u['basis']=='equal')==(u['dga_satang']==u['award_satang']),k+' unit check')
+for k,z in l.items():
+    if z['buyer']=='กรมสรรพสามิต' and z['method'] in ('EB','SEL'):
+        verify(k in b and all(b[k][j]==z[j]for j in ('listed','source','pge','peer','winner','method')),k+' legacy view')
+verify(sum(int(z['satang'])for z in l.values()if z['winner']=='PGE')==234042160000,'legacy award sum')
+verify(371600177+3140688823==int(r['67109033360']['award_satang']) and r['67109033360']['basis']=='member','venture scope')
+verify({k:int(r[k]['listed'])for k in c}=={'67089364949':2,'67099422829':3,'67099551533':2,'67099551787':3,'68099400450':2,'68099469706':3},'six receipt counts')
+verify(r["62087576777"]["listed"]=="8" and q["62087576777"]["price_check"]=="cross_document","eight-filing evidence")
+verify(r["62087576777"]["sha256"]=="67c806768632818711cddd1a56702905f903643ad8092a0d48d9313bd374299e","opening summary digest")
+verify({u["winner"]for u in b.values()if not u["listed"]}<={"other"},"all focal awards covered")
+verify(sum(v["winner"]!="other" for v in b.values())==97,"award cohort")
+composite={k for k in r if q[k]['price_check']=='cross_document'}
+verify(composite=={'66037298094','62087576777'} and all(b[k]['pge']==b[k]['peer']=='False' for k in composite),'two separate cross-document controls')
+verify(r['66037298094']['listed']==r['66037298094']['passed']=='2' and r['66037298094']['award_satang']=='1572880000','second count')
+verify(not g and len(r)==274 and sum(x['pair']=='True' for x in b.values())==45,'complete project-level scope')
+verify(len(r)-57+len(g)==217,"v15.5 partition")
+for src in ['ACT' ,'DGA','XLSX','EGP','']:
+    rows=[v for v in b.values() if v['source']==src]
+    print(src or 'Unresolved',len(rows),'projects,',sum(t['pair']=='True'for t in rows),'observed overlaps')
+print('Cumulative e-GP filing rows',sum(int(x['listed'])for x in r.values()),'assessed',sum(int(x['listed'])for x in r.values() if x['passed']),'passed',sum(int(x['passed'])for x in r.values() if x['passed']))
+print('PASS',len(b)-len(g),'usable lists among',len(b),'projects and',len(g),'unknowns')
+
+annual=keyed('annual')
+verify(len(annual)==17 and sum(int(x['printed_names']) for x in annual.values())==59,'annual report rows')
+for k,t in annual.items():
+    verify(b[k]['method']=='EB' and t['report'].startswith('https://www.excise.go.th/'),k+' annual reference')
+    z='buyer_only' if k in g else ('count_and_labels_agree' if all((b[k]['listed']==t['printed_names'],b[k]['pge']==t['printed_PGE'],b[k]['peer']==t['printed_B'])) else 'different')
+    verify(t['comparison']==z,k+' separate comparison')
+print('PASS   annual list comparison kept separate')
+
+A=keyed('agreements')
+verify(len(A)==20 and sum(int(v['root_rows']) for v in A.values())==29,'contract display scope')
+verify(set(A)=={k for k,v in r.items() if v['basis']=='other'}-{'63017545442'},'previously identified cohort')
+groups=Counter()
+residual={}
+for k,x in A.items():
+    z=r[k]
+    verify(all(z[n]==x[n] for n in ('method','fy','egp_fy','award_satang','dga_satang')),k+' frozen roles')
+    verify(datetime.date.fromisoformat(x['notice_date'])<=datetime.date.fromisoformat(x['contract_date']),k+' order')
+    verify(x['scope'] in ('member','conflict','contract') and re.fullmatch('[0-9a-f]{64}',x['capture']),k+' code')
+    d,contract,award,notice=map(int,(x['dga_satang'],x['contract_satang'],x['award_satang'],x['notice_satang']))
+    verify(all(a>0 for a in (d,contract,award,notice)) and d!=award,k+' estimates')
+    if x['scope']=='member':
+        verify(contract==award==notice and contract==int(x['other_member_satang'])+d and x['root_rows']=='3',k+' member partition')
+    else:
+        verify(not x['other_member_satang'],k+' not a member decomposition')
+        if x['scope']=='contract':
+            verify(d==contract,k+' contract linked')
+        else:
+            verify(contract!=d and contract!=award,k+' differing contract')
+            residual[k]=d-contract
+    groups[x['scope']]+=1
+verify(groups=={'member':4,'contract':14,'conflict':2},'stage counts')
+verify(residual=={'61077369414':8592683,'63107292670':57461372},'outstanding signed differences in satang')
+verify(sum(int(x['other_member_satang'] or 0) for x in A.values())==13356190000,'member totals')
+verify([k for k,x in A.items() if x['notice_satang']!=x['award_satang']]==['65107013923'],'notice exception')
+print('PASS   20 project controls and 29 contract rows. Two contract differences remain open.')
+print('These checks test transcribed amounts. They cannot establish the reasons for changes or any actual disbursement.')
+F=keyed('field_audit')
+T=keyed('followup')
+verify(len(F)==328 and len(T)==4,'case audit counts')
+verify(set(F)=={k for k,v in b.items() if {'2561','2562','2564','2566'}&set(v['fy'].split('|'))},'fixed fiscal slice')
+verify(Counter(x['contract_fields'] for x in F.values())=={'month':92,'multi':4,'zero':1,'exact':231},'reference categories')
+verify(sum(int(z['archive_rows']) for z in F.values())==336,'contract row counts')
+for k,y in F.items():
+    verify(y['same_date_amount_bag']==y['same_status_bag']=='1' and 0<int(y['archive_rows'])==int(y['detail_rows']),k+' dates, status, amounts')
+    verify(int(y['contract_total_satang'])==int(y['archive_project_satang']),k+' line total')
+    verify((y['same_project_total']=='1')==(int(y['detail_project_satang'])==int(y['archive_project_satang'])),k+' basis')
+    verify((y['contract_fields']=='multi')==(int(y['archive_rows'])>1),k+' multiplicity')
+verify([k for k,y in F.items() if y['same_project_total']=='0']==['63027145391'],'cross-year case')
+z=F['63027145391']
+verify(2417500000+493300000+int(z['contract_total_satang'])==int(z['detail_project_satang'])==2949980000,'fiscal scope bridge')
+for k,v in T.items():
+    verify(v['resolution']=='open' and v['archive_satang']==v['dga_satang']==F[k]['contract_total_satang'],k+' archive')
+    verify(v['reference_pattern']==F[k]['contract_fields'] and int(v['archive_sequence'])==int(F[k]['first_sequence']),k+' reference pattern')
+    verify(re.fullmatch('[a-f0-9]{64}',v['archive_file_hash']),k+' archive digest')
+    if v['issue']=='amount':
+        verify(v['egp_satang']==A[k]['contract_satang'] and int(v['balance_satang'])==residual[k],k+' exact residual')
+    else:
+        verify(k in composite and v['issue']=='receipt' and v['blank_assigned']=='no' and int(v['matched_nonempty'])+1==int(r[k]['listed']),k+' receipt')
+verify({k for k in T if T[k]['issue']=='amount'}==set(residual),'same outstanding projects')
+z=T['63107292670']
+verify(int(z['earlier_budget_satang'])+int(z['annual_budget_satang'])==1703340000,'two-year budget')
+verify(int(z['annual_budget_satang'])-int(z['reduction_satang'])==int(z['egp_satang']),'conditional budget match')
+verify(int(z['dga_satang'])-int(z['annual_budget_satang'])==53879965,'remaining difference above the allocation')
+print('PASS   328 projects, 336 contract lines, 93 literal differences among 324 single contracts')
+print('PASS   two cross-source balances and two unidentified receipts remain open')
+R9=keyed('report_check')
+S9=keyed('drafts')
+P9=table('office_periods')
+L9={(z['unit'],z['period']):z for z in P9}
+verify(len(R9)==6 and len(S9)==3 and len(P9)==len(L9)==53,'new controls')
+verify({k for k,z in R9.items() if z['award_key_in_offers']=='no'}=={'62087576777','66037298094'},'key coverage')
+for k,z in R9.items():
+    verify(z['known_filings']==r[k]['listed'] and z['dga_satang']==r[k]['dga_satang'] and z['award_satang']==r[k]['award_satang'],k+' comparison')
+    verify(int(z['known_filings'])-int(z['offer_rows'])==int(z['award_key_in_offers']=='no'),k+' row counts')
+    verify(re.fullmatch('[a-f0-9]{64}',z['report_sha256']),k+' print digest')
+    if k in T:verify(z['contract_satang']==T[k]['egp_satang'],k+' prior observation')
+for k,z in S9.items():
+    verify(sum(map(int,z['weights'].replace('%','').split()))==100 and k in R9,k+' schedule')
+    verify(re.fullmatch('[a-f0-9]{64}',z['source_sha256']),k+' package digest')
+previous={}
+for (unit,month),z in sorted(L9.items()):
+    sequence=int(month[:4])*12+int(month[5:])
+    fields=[z[t+'_satang']for t in ('opening','debit','credit_magnitude','closing')]
+    tag='no_pair'
+    if z['status']=='present':
+        o,de,cr,cl=map(int,fields)
+        verify(o+de-cr==cl and min(o,de,cr,cl)>=0,month+' row equality')
+        if unit in previous and previous[unit][0]==sequence-1:tag='same' if previous[unit][1]==o else 'break'
+        previous[unit]=(sequence,cl)
+    else:verify(z['status']=='not_identified' and not any(fields),'missing cells')
+    verify(tag==z['continuity'],month+' opening continuity')
+verify(Counter(z['continuity']for z in P9)=={'same':41,'break':6,'no_pair':6},'month comparisons')
+def n9(u,t,f):return int(L9[u,t][f+'_satang'])
+def v9(k,f):return int(R9[k][f+'_satang'])
+by,ph,bp,pk='61077369414','61067298418','63107292670','63057174068'
+verify(n9('Khorat','2020-05','credit_magnitude')==v9(ph,'contract')+v9(by,'contract')==1612788417,'pooled credit')
+verify(v9(by,'dga')-v9(by,'contract')==v9(by,'award')*30//100-n9('Khorat','2019-10','debit')==8592683,'first residual')
+verify(n9('Udon','2022-09','closing')==v9(bp,'contract')==1359088593,'September balance')
+verify(v9(bp,'dga')-v9(bp,'contract')==v9(bp,'award')*26//100-n9('Udon','2022-06','debit')==57461372,'second residual')
+verify(v9(pk,'award')-29059004+16003849==v9(pk,'contract'),'Phuket nonmatch')
+def subsets9(k):
+    weights=list(map(int,S9[k]['weights'].replace('%','').split()))
+    distribution=Counter({0:1})
+    for x in weights[:-1]:distribution+=Counter({a+x:i for a,i in distribution.items()})
+    distribution[100]=1
+    return distribution
+verify(subsets9(by)[30]==7 and subsets9(bp)[26]==21,'nonunique subset percentages')
+print('PASS 6 report controls, 3 drafts, 53 monthly observations, two numerical reconciliations')
+print('No assignment of a blank receipt, transaction link, payment, or reason for a change follows from these tests.')
+
+# Office trial balances. Select only changes on codes reported on both sides.
+from itertools import combinations
+import sys
+Q10=table('account_checks'); U10=table('row_checks')
+verify(len(Q10)==258 and len(U10)==7,'comparison scope')
+def signed10(z):
+    return int(z['magnitude_satang'])*{'up':1,'down':-1,'flat':0}[z['direction']]
+ops10=defaultdict(dict)
+flow10=defaultdict(dict)
+for j,z in enumerate(Q10,2):
+    k,m,g,t=z['unit'],z['period'],z['ledger_item'],z['measure']
+    a10=signed10(z)
+    verify((k,m) in L9 and abs(a10)==int(z['magnitude_satang']),'month source and sign')
+    if t=='boundary':
+        verify(a10 and g not in ops10[k,m],'unique changed account')
+        ops10[k,m][g]=(a10,z['offset_member']=='yes',j)
+    else:flow10[k,m,g][t]=a10
+for key,h in flow10.items():
+    verify(h['opening']+h['debit']+h['credit']==h['closing'] and h['debit']>=0>=h['credit'],'posting totals')
+w10='construction'
+A10='structures_clearing'
+def flowval(m,g,t):return flow10['Khorat' if m<'2021' else 'Udon',m,g][t]
+FY10=sum(z['debit'] for (k,m,g),z in flow10.items() if g==A10 and m<'2019-10')
+gross10=flowval('2019-10',A10,'debit')
+oct10=n9('Khorat','2019-10','debit')
+verify(FY10==684053000 and gross10==599567317==-flowval('2019-10',A10,'credit'),'structures clearing')
+verify(FY10+gross10-oct10==v9(by,'dga') and FY10+oct10==v9(by,'contract'),'Bua Yai, gross only')
+def sept10(g,t):return flowval('2022-09',g,t)
+def gapval(m,g):return ops10['Udon',m][g][0]
+stage10=-gapval('2022-08','goods_receipt')+sept10('work_clearing','debit')
+may10=n9('Udon','2022-05','closing')
+verify(may10+n9('Udon','2022-06','debit')+stage10==v9(bp,'contract'),'Udon, selected movements')
+verify(may10+stage10+v9(bp,'award')*26//100==v9(bp,'dga'),'Udon, post hoc reconstruction')
+verify(sept10('other_equipment','opening')+sept10('work_clearing','debit')==n9('Udon','2022-09','debit'),'equipment check')
+verify(v9(bp,'award')-int(T[bp]['annual_budget_satang'])+gapval('2022-07','goods_receipt')==50000,'near miss')
+verify(sept10('other_guarantees','debit')==-sept10('other_assets','credit')==(v9(bp,'contract')*int(S9[bp]['retention_pct'])+50)//100,'rounded draft-rate check')
+# Optional exact enumeration by complementary sums. No float arithmetic.
+# Pair a map of signed partial sums with two streamed lists. Each bit is
+# one original ledger row. Equal amounts on different lines stay distinct.
+limits11={z['period']:z for z in table('offset_limits')}
+def full10(target,core,other):
+    def lists(vals,base):
+        a=[(0,0)]
+        for j,v in enumerate(vals,base):
+            bit=1<<j
+            a.extend([(t+v,mask|bit) for t,mask in a])
+        return a
+    other=sorted(other,key=abs)
+    split=min(20,(len(other)+1)//2)
+    first=other[:split]
+    d={0:[0]}
+    for j,x in enumerate(first):
+        step=1<<j
+        # Snapshot the list references before appending. Always replace,
+        # never mutate a list read during the same iteration.
+        for t,prev in list(d.items()):
+            d[t+x]=d.get(t+x,[])+[mask|step for mask in prev]
+    middle=(len(other)-split)//2+split
+    f=lists(other[split:middle],split)
+    g=lists(other[middle:],middle)
+    complete=(1<<len(core))-1
+    matches=[];alt=[]
+    for z,r in lists(core,0):
+        for a,p in f:
+            want=target-z-a
+            for b,q in g:
+                possible=d.get(want-b)
+                if possible is None:continue
+                for m in possible:
+                    hit=((m|p|q)<<len(core))|r
+                    matches.append(hit)
+                    if r!=complete:alt.append(hit.bit_count())
+    verify(len(set(matches))==len(matches),'duplicate subsets')
+    # An exact proper subset exists iff some already accepted minimal set
+    # is contained in the current one. The difference sums to zero.
+    minimal=[];cost=[]
+    for mask in sorted(matches,key=int.bit_count):
+        if any((mask&x)==x for x in minimal):continue
+        minimal.append(mask)
+        terms=[v for i,v in enumerate(core+other) if mask>>i&1]
+        verify(sum(terms)==target,'minimal sum')
+        cost.append(sum(abs(x) for x in terms if (x<0)!=(target<0)))
+    ref=limits11[month11]
+    obs=[len(matches),len(matches)-len(minimal),len(minimal),cost.count(0),minimal[0].bit_count(),minimal[1].bit_count() if len(minimal)>1 else '',min(cost[1:]) if len(cost)>1 else '']
+    verify([str(v)for v in obs]==[ref[k]for k in ('exact','reducible','minimal','single_direction','shortest','next_size','least_reverse_satang')],month11+' irreducible subsets')
+    print(month11,'inclusion-minimal',len(minimal),'one direction',cost.count(0))
+    return len(matches),len(alt),min(alt) if alt else None
+
+truth10={'2019-02':(8650,0,None),'2021-12':(8,0,None),'2022-02':(8192,0,None),'2022-07':(2136,1556,10),'2022-08':(8497,4296,10),'2022-09':(1024,0,None)}
+examples10={'2022-07':[133,140,141,142,146,154,158,163,164,170],'2022-08':[174,182,183,191,202,204,205,207,209,220]}
+tests10=hits10=pairtests10=pairhits10=0
+verify({m for k,m in ops10}==set(truth10),'six breaks')
+for (k,m),group in sorted(ops10.items()):
+    w,yes,j=group[w10]
+    before=(datetime.date.fromisoformat(m+'-01')-datetime.timedelta(days=1)).isoformat()[:7]
+    verify(yes and n9(k,m,'opening')-n9(k,before,'closing')==w,'boundary matched')
+    other=[(a,ch,j)for g,(a,ch,j)in group.items()if g!=w10]
+    core={j for a,ch,j in other if ch}
+    verify(sum(a for a,ch,j in other if ch)==-w,'shortest match')
+    if m in examples10:
+        rows=set(examples10[m])
+        verify(not core<=rows and len(rows)==10 and sum(a for a,ch,j in other if j in rows)==-w and rows<={j for a,ch,j in other},'different offset')
+    for size in range(1,6):
+        for items in combinations(other,size):
+            tests10+=1;pairtests10+=int(size<=2)
+            if sum(x[0] for x in items)!=-w:continue
+            hits10+=1;pairhits10+=int(size<=2)
+            verify(core<={x[2]for x in items},'short match drops a member')
+    if '--all-subsets' in sys.argv:
+        month11=m
+        actual=full10(-w,[a for a,ch,j in other if ch],[a for a,ch,j in other if not ch])
+        verify(actual==truth10[m],m+' alternative count')
+        print(m,'all sets, alternatives, minimum alternative size',actual)
+verify((tests10,hits10,pairtests10,pairhits10)==(3433851,215,3441,6),'search totals')
+print('PASS short sets and two ten-account alternatives.')
+if '--all-subsets' in sys.argv:print('PASS 28,507 exact sets. 5,852 omit at least one shortest-set member.')
+else:print('For all sizes run again with --all-subsets (more time and memory).')
+for z in U10:
+    order=list(map(int,z['offer_order'].split()))
+    n,p=int(z['filings']),int(z['priced'])
+    verify(len(order)==n and sorted(order)==list(range(1-n+p,p+1)),'filing map')
+    verify(sum(i==v for i,v in enumerate(order,1))==int(z['same_position']),'row order')
+    if z['case_ref'].startswith('C'):
+        verify(n==p and z['selected_in_offers']=='yes' and z['selected_same_position']=='no','comparison role')
+    else:
+        ref,=[x for x in R9.values() if x['label'].replace(' ','_')==z['case_ref']]
+        verify(int(ref['offer_rows'])==p==n-1 and z['selected_in_offers']=='no' and z['selected_same_position']=='unknown','blank retained')
+C10=[z for z in U10 if z['case_ref'].startswith('C')]
+verify(len(C10)==5 and sum(int(z['filings'])for z in C10)==21 and sum(int(z['same_position'])for z in C10)==2,'position controls')
+print('PASS supplied permutations, two blank rows left unassigned. Source names are outside this extract.')
+
+# Three distinct financial quantities: contract comparison, progress components, ledger movements.
+P11=keyed('progress')
+verify(P11.keys()==R9.keys(),'same six projects')
+for k,z in P11.items():
+    parse=datetime.date.fromisoformat
+    s,e,t=map(parse,(z['start'],z['end'],z['delivered']))
+    verify((e-s).days+1==int(z['term_days']) and max(0,(t-e).days)==int(z['late_days']or 0),'date interval')
+    verify(z['signed']==R9[k]['contract_date'] and int(z['contract_satang'])==v9(k,'contract'),'agreement anchor')
+    verify((z['end']!=z['dga_end'])==(k==pk),'one end-date mismatch')
+    shown,rest,total=[int(z[a+'_satang']or 0)for a in ('shown','other','contract')]
+    verify(shown+rest==total,'chart arithmetic')
+    if z['chart']=='no_recorded_disbursement':
+        verify(not z['shown_satang'] and not z['progress_pct'] and k=='66037298094','text label retained')
+    else:
+        from decimal import Decimal
+        verify(abs(Decimal(shown)*100/total-Decimal(z['progress_pct']))<Decimal('.005'),'bar rounding')
+    verify(v9(k,'dga')-shown==(v9(k,'dga')-total)+rest,'difference partition')
+def rest11(k):return int(P11[k]['other_satang'])
+def value11(k):return int(P11[k]['shown_satang'])
+def rate11(k):return (v9(k,'contract')+500)//1000
+verify(rate11(by)*33==rest11(by)==32324820 and (v9(by,'contract')*33+500)//1000==32324830,'Bua Yai, round each day')
+verify(rate11(bp)*137==186195193 and rest11(bp)==135908859,'Ban Phue nonmatch')
+verify(rest11(bp)==sept10('other_guarantees','debit'),'office debit')
+verify(rate11('62087576777')*28==rest11('62087576777') and int(P11['62087576777']['late_days'])==29,'one-day discrepancy in comparison')
+records11=table('office_trace')
+ledger11={(x['unit'],x['period'],x['ledger_item']):x for x in records11}
+verify(len(records11)==len(ledger11)==72,'office trace scope')
+for key11,z in ledger11.items():
+    name=key11[-1]
+    vals=[z[x+'_satang']for x in ('opening','debit','credit','closing')]
+    verify(z['source'].startswith('https://www.excise.go.th/') and z['file_sha256']==L9[key11[:2]]['file_sha256'],'office source')
+    if z['observed']=='false':
+        verify(not any(vals)and key11==('Udon','2021-10','other_fines'),'absent means blank')
+        continue
+    a,d,c,b=map(int,vals)
+    sign=1 if name in ('construction','other_asset')else -1
+    verify(sign*a+d-c==sign*b,'trial balance')
+def entry11(u,m,n,f):return int(ledger11[u,m,n][f+'_satang'])
+verify(entry11('Khorat','2019-11','other_fines','credit')==rest11(by),'balance sheet cross-check')
+verify(sum(int(v['credit_satang'])for (u,m,n),v in ledger11.items()if u=='Khorat' and n=='other_fines')==186764820,'annual check')
+verify(entry11('Udon','2022-09','other_fines','credit')==292500000!=rest11(bp),'different ledger item')
+transfer11=[z for z in records11 if z['ledger_item']=='capital_transfer']
+base11=entry11('Udon','2021-10','construction','opening')-entry11('Udon','2021-10','other_asset','opening')
+gross11=sum(int(z['credit_satang']) for z in transfer11)
+verify(len(transfer11)==12 and gross11==1131784624 and base11+gross11==v9(bp,'contract'),'gross transfers identity')
+verify(base11+gross11-rest11(bp)==value11(bp),'displayed component')
+verify(gross11-entry11('Udon','2022-09','capital_transfer','closing')==303746466,'closing substitution misses')
+docs11=table('attachment_checks')
+doc11={x['item']:x for x in docs11}
+verify(len(docs11)==len(doc11)==10 and len(set(x['sha256']for x in docs11))==9,'attachment counts')
+verify(doc11['draft_tor']['sha256']==doc11['car_tor']['sha256']!=doc11['egp_scope']['sha256'],'shared document')
+verify([x['subject']for x in docs11[:7]]==['toner']*3+['vehicles']+['toner']*3,'review labels')
+verify(sum(int(x['minimal']) for x in limits11.values())==1065 and sum(int(x['single_direction'])for x in limits11.values())==6,'minimal table')
+print('PASS 6 progress charts, 72 office rows, 10 attachment observations. Public snapshots do not authenticate legal or payment history.')
+
+
+# Stage reconciliation, qualification order and counterfactual price tests.
+from fractions import Fraction
+from math import lcm
+from itertools import combinations
+from decimal import Decimal, ROUND_HALF_UP
+A12=keyed('stage_check')
+O12=keyed('row_order')
+verify(A12.keys()==O12.keys()==R9.keys(),'six anchors')
+read12=lambda t:list(map(int,t.split()))
+for k,z in A12.items():
+    dates=[datetime.date.fromisoformat(z[x])for x in ('approval','award_date')]
+    verify((dates[1]-dates[0]).days+1==int(z['days_inclusive']),'duration')
+    B,V,W=[int(z[x+'_satang'])for x in ('budget','card','printed')]
+    verify((V,W,int(z['dga_satang']))==tuple(v9(k,f)for f in ('award','contract','dga')),'monetary stage control')
+    verify(V-int(z['award_to_dga_satang'])==W+int(z['price_difference_satang'])==v9(k,'dga'),'gaps')
+    verify((100*Decimal(B-V)/B).quantize(Decimal('0.01'),rounding=ROUND_HALF_UP)==Decimal(z['display_pct']),'card percentage')
+    x=O12[k]
+    h,q,e=map(read12,(x['printed_slots'],x['qualified_slots'],x['evaluation_slots']))
+    b0=int(x['filing_blank_slot']or 0)
+    verify(int(x['filings'])==int(r[k]['listed']) and len(q)==int(r[k]['passed']),'filing coverage')
+    verify(len(h)==len(e)==int(x['visible'])==int(R9[k]['offer_rows']),'price coverage')
+    verify(sorted(h)==sorted(e)==[i for i in range(1,int(x['filings'])+1)if i!=b0],'same labelled rows')
+    verify(q.count(0)==int(bool(b0)) and [i for i in h if i in q]==[v for v in q if v],'filtered order')
+    verify(x['confirmed_receipt_links']=='0','unsupported receipt key')
+    if b0:
+        verify(not z['result_winner_satang'] and not x['selected_visible_slot'] and int(R9[k]['minimum_visible_satang'])>V,'unnamed retained')
+    else:verify(int(z['result_winner_satang'])==V and e[-1]==int(x['selected_visible_slot']) and e[-1]in q,'visible winners')
+verify(sum(int(x['visible']) for x in O12.values())==19 and sum(sum(bool(i) for i in read12(x['qualified_slots']))for x in O12.values())==18,'visible row totals')
+verify(sum(int(z['price_difference_satang'])for z in A12.values()if z['role']=='target')==66054055,'focus only')
+print('PASS six award-stage checks and 19 visible evaluations. No assignment of a date-only filing.')
+K12=table('k_months');F12=table('k_rules');Z12=table('k_ranges')
+indices12={x['month']:x for x in K12};rules12={x['section']:x for x in F12}
+verify(len(K12)==len(indices12)==38 and len(F12)==len(rules12)==35 and len(Z12)==140,'indices and formulas')
+def factors12(m,b,f):
+    weights=[re.fullmatch(r'([A-Z]+)(\d+)',s).groups()for s in f['variable_weights'].split()]
+    verify(sum(int(w) for x,w in weights)+int(f['constant'])==100,'weights')
+    total=int(f['constant'])*10
+    for x,w in weights:
+        ratio=int(Fraction(indices12[m][x])*1000/Fraction(indices12[b][x]))
+        total+=ratio*int(w)//100
+    return total
+cells12=set();hits12=Counter()
+for t in Z12:
+    k,b,f=t['id'],t['base'],t['formula'];p0=P11[k]
+    verify(k in (by,bp) and b in (r[k]['submission_date'][:7],p0['signed'][:7]),'index base month')
+    verify(t['base_is_submission']==str(int(b==r[k]['submission_date'][:7])),'base role')
+    months=[m for m in indices12 if p0['start'][:7]<=m<=p0['delivered'][:7]]
+    group={m:factors12(m,b,rules12[f])for m in months}
+    values=list(group.values())
+    measures=[len(values),min(values),max(values),group[p0['end'][:7]],group[p0['delivered'][:7]],sum(v<960 for v in values),sum(v>1040 for v in values)]
+    verify(measures==[int(t[x])for x in ('months','minimum','maximum','due','delivery','below960','above1040')],'component truncation and thresholds')
+    narrow=f in ('1','2.1','3.4','3.5')
+    verify((t['scope']=='four_types')==narrow,'work codes')
+    if narrow or k==bp:verify(min(values)>=960,'downward screen')
+    cells12.add((k,b,f));hits12['all']+=len(values)
+    if int(t['base_is_submission']):
+        hits12['main']+=len(values);hits12['selected']+=narrow*len(values)
+        hits12['low']+=measures[5]
+verify(len(cells12)==140 and hits12==dict(all=2170,main=1085,selected=124,low=45),'screen size')
+print('PASS 2,170 K calculations, 124 primary comparisons in four illustrative work classes.')
+L12=table('estimate_lines');Y12=table('quantity_tests')
+verify(len(L12)==44 and len(Y12)==18,'estimate and result sizes')
+def quantity12(k,mode,step):
+    lines=[t for t in L12 if t['id']==k]
+    verify(len(lines)==len({t['component'] for t in lines})==22,'estimate rows')
+    gross=sum(Fraction(t['quantity'])*int(t['rate_satang'])*Fraction(t['factor']) for t in lines)
+    multiplier=Fraction(v9(k,'award'),1)/gross if mode=='award_proportion' else 1
+    goal=v9(k,'dga')-v9(k,'contract')
+    terms=[]
+    for line in lines:
+        if line['grid']=='fixed':continue
+        scale=1 if line['grid']=='integer' else int(1/Fraction(step))
+        cnt=int(Fraction(line['quantity'])*scale)
+        price=Fraction(int(line['rate_satang']),scale)
+        if mode!='unfactored':price*=Fraction(line['factor'])
+        terms.append((cnt,price*multiplier,int(line['component']),scale))
+    total=matches=modes=0;first=None
+    for p,q in combinations(terms,2):
+        (n,a,i,u),(m,b,j,v)=sorted([p,q])
+        # Half-up sum rounded to satang only once. For each left quantity,
+        # count all right quantities strictly below the upper boundary.
+        den=lcm(a.denominator,b.denominator)
+        A=2*int(a*den);B=2*int(b*den)
+        lower=(2*goal-1)*den;upper=(2*goal+1)*den
+        count=0;total+=n*m
+        for r0 in range(1,min(n,(upper-1-B)//A)+1):
+            left=max(1,(lower-r0*A+B-1)//B);right=min(m,(upper-1-r0*A)//B)
+            if right>=left:
+                count+=right-left+1
+                if first is None:first={i:Fraction(r0,u),j:Fraction(left,v)}
+        matches+=count;modes+=int(count>0)
+    if k==by and mode=='factored' and Fraction(step)==1:
+        verify(first=={9:24,11:123} and matches==1,'whole-unit illustration')
+    return [total,matches,modes]
+verify(len({(z['id'],z['model'],z['step']) for z in Y12})==18,'distinct quantity scenarios')
+for z in Y12:
+    expected=[int(z[x]) for x in ('candidate_pairs','matches','distinct_row_pairs')]
+    if '--quantities' in sys.argv or z['step']=='1.0':
+        verify(quantity12(z['id'],z['model'],z['step'])==expected,'bounded quantities')
+print('PASS 18 quantity scenarios' if '--quantities' in sys.argv else 'PASS six whole-unit tests. Use --quantities for all 18.')
+print('No fitted quantity, selected formula or administrative date proves a signed change.')
+
+
+# Dates indicate office accounting periods. Project linkage is a hypothesis.
+from itertools import accumulate,product
+from functools import lru_cache
+C13=keyed('collector_checks')
+verify(len(C13)==5 and sum(int(x['recipients']) for x in C13.values())==137,'collection scope')
+for k,z in C13.items():
+    n=int(z['remaining'])
+    verify(int(z['recipients'])-int(z['name_and_date'])==n and int(z['filings'])==int(r[k]['listed']),'residuals')
+    if z['that_day']:verify(int(z['that_day'])-int(z['matched_that_day'])==int(z['remaining_same_day']),'day ambiguity')
+    if z['role']=='missing':
+        verify(z['selected_in_collectors']=='1' and z['selected_key_in_offers']==z['selected_in_filers']=='0' and O12[k]['filing_blank_slot']=='1','absent link')
+verify([C13[k]['remaining_same_day']for k in ('62087576777','66037298094')]==['3','5'],'distinct examples')
+verify(C13['65087251464']['selected_in_collectors']=='0' and C13['65087251464']['selected_in_filers']=='1','group comparison')
+print('PASS 137 document recipients across five records. No missing name inferred.')
+def balance13(z,field):
+    return int(z[field+'_satang'])*{'debit':1,'credit':-1,'zero':0}[z[field+'_side']]
+inputs13=table('stage_inputs')
+X13={(t['id'],t['period'],t['item']):t for t in inputs13}
+verify(len(inputs13)==len(X13)==55,'distinct period rows')
+for z in inputs13:
+    verify(balance13(z,'opening')+int(z['debit_satang'])-int(z['credit_satang'])==balance13(z,'closing') and z['source'].startswith('https://www.excise.go.th/'),'period roll forward')
+blocks13=table('stage_blocks');order13=keyed('stage_order')
+def observe13(k,z):
+    m=z['period']
+    def get(f,n):return int(X13[k,m,n][f+'_satang'])
+    if z['basis']=='structures_clear_D':return get('debit','structures_clearing')
+    if z['basis']=='wip_D':return get('debit','construction')
+    if z['basis']=='opening_wip_less_other_asset_less_Aug_D':
+        return get('opening','construction')-get('opening','other_assets')-int(X13[k,'2021-08','construction']['debit_satang'])
+    if z['basis']=='investment_C_abs_less_guarantees_D':return get('credit','investment')-get('debit','other_guarantees')
+    verify(z['basis']=='investment_C_abs','credit magnitude')
+    return get('credit','investment')
+def stage_assign13(weights,goals):
+    # Distinct stage numbers, unordered within each group. No permutation
+    # multiplier for stages in the same group.
+    n=len(weights);full=(1<<n)-1
+    sums=[0]
+    for w in weights:sums+=[t+w for t in sums]
+    @lru_cache(None)
+    def f(i,mask):
+        if i==len(goals):return int(mask==0)
+        total=0;sub=mask
+        while sub:
+            if sums[sub]==goals[i] and bool(sub&(1<<(n-1)))==(i==len(goals)-1):
+                total+=f(i+1,mask^sub)
+            sub=(sub-1)&mask
+        return total
+    return f(0,full)
+for k,ref in order13.items():
+    weights=read12(ref['weights_pct'].replace('%',''))
+    verify(ref['draft_digest']==S9[k]['source_sha256'] and weights==read12(S9[k]['weights'].replace('%','')),'draft')
+    timeline=[x for x in blocks13 if x['id']==k]
+    obs=[observe13(k,x)for x in timeline]
+    verify(obs==[int(x['observed_satang'])for x in timeline],'office rows')
+    gap=int(A12[k]['price_difference_satang']);earlier=int(A12[k]['award_to_dga_satang'])
+    pct=v9(k,'award')//100
+    def test13(mode):
+        n=len(obs);hits=[]
+        for i,j in product(range(n),range(n) if gap else [-1]):
+            adj=[(earlier if t==i else 0)+(gap if t==j else 0)for t in range(n)]
+            def net(g):return [(9*g+5)//10,g-(g+5)//10,g-g//10,9*g//10,g][mode]
+            choices=[[a for a in range(1,101)if net(a*pct-h)==v]for v,h in zip(obs,adj)]
+            for ans in product(*choices):
+                if sum(ans)==100:hits.append((i+1,j+1,list(ans),adj))
+        return hits
+    options=test13(0 if k==bp else 4)
+    verify(len(options)==1 and ref['placements_fitting']=='1' and int(ref['placement_tests'])==len(obs)**(2 if gap else 1),'whole placement')
+    i,j,portions,rest=options[0]
+    verify(i==int(ref['award_difference_block'])and j==int(ref['portal_difference_block']or 0) and portions==read12(ref['blocks_pct'].replace('%','')),'chosen amounts')
+    if k==bp:verify(not any(test13(m) for m in (1,2,3,4)),'other rounding conventions')
+    verify([w*pct-h for w,h in zip(portions,rest)]==[int(x['implied_gross_satang'])for x in timeline],'gross amounts')
+    verify(sum(int(x['implied_gross_satang'])for x in timeline)==v9(k,'contract'),'posted total')
+    xset=set(accumulate(weights));yset=set(accumulate(portions))
+    verify(sorted(yset-xset)==read12(ref['missing_boundaries_pct'].replace('%','')) and sorted(xset&yset)==list(accumulate(read12(ref['finest_pooled_pct'].replace('%','')))),'common boundaries')
+    verify(stage_assign13(weights,portions)==int(ref['last_stage_in_last_block_count']),'assignment count')
+print('PASS 55 office rows, 23 observations, placement and schedule checks. No contract-specific journal inferred.')
+D13=table('direction_checks');N13=table('nearby');W13=table('whole_fits')
+verify((len(D13),len(N13),len(W13))==(18,36,5),'sensitivity scope')
+def check13(z):
+    k=z['id'];model=z['model'];step=Fraction(z['step']);target=int(A12[k]['price_difference_satang'])
+    lines=[v for v in L12 if v['id']==k]
+    gross=sum(Fraction(v['quantity'])*int(v['rate_satang'])*Fraction(v['factor']) for v in lines)
+    mul=Fraction(v9(k,'award'),1)/gross if model=='award_proportion' else 1
+    terms=[]
+    for v in lines:
+        if v['grid']=='fixed':continue
+        u=1 if v['grid']=='integer' else step
+        a=mul*int(v['rate_satang'])*u*(1 if model=='unfactored' else Fraction(v['factor']))
+        terms.append((int(Fraction(v['quantity'])/u),a,int(v['component'])))
+    radius=100000 if step==1 else 100
+    dist=Counter();mixed=orders=total=0;cases=set()
+    for m1,m2 in combinations(terms,2):
+        (n,a,i),(m,b,j)=sorted([m1,m2]);total+=n*m
+        den=lcm(a.denominator,b.denominator)
+        A=int(den*a);B=int(den*b)
+        # Fix one quantity. Bound the second for each of three sign patterns.
+        for direction in (0,1,2):
+            size=radius if direction==0 else 0
+            multiplier=1 if direction!=2 else -1
+            lower=(2*(target-size)-1)*den;upper=(2*(target+size)+1)*den
+            hits=0
+            for x in range(1,n+1):
+                px=2*x*A*multiplier
+                if direction==1:
+                    lo=max(1,(px-upper)//(2*B)+1);hi=min(m,(px-lower)//(2*B))
+                else:
+                    lo=max(1,(lower-px-1)//(2*B)+1);hi=min(m,(upper-px-1)//(2*B))
+                if hi<lo:continue
+                if direction:
+                    hits+=hi-lo+1
+                    if step==1:
+                        for y in range(lo,hi+1):cases.add((i,x,j,y)if direction==1 else (j,y,i,x))
+                else:
+                    for y in range(lo,hi+1):
+                        val=(px+2*y*B+den)//(2*den)-target
+                        dist[val]+=1
+                        if val==0 and step==1:cases.add((i,x,j,y))
+            if direction:mixed+=hits;orders+=int(hits>0)
+    verify([dist[0],mixed,orders,mixed+dist[0],total*3]==[int(z[k])for k in ('reductions','mixed','mixed_line_orders','all_directions','all_candidates')],'signed quantities')
+    if step==1 and model=='factored'and k==by:
+        verify(cases=={tuple(int(t[q]) for q in ('reduce_line','reduce_qty','second_line','second_qty'))for t in W13},'whole-unit fits')
+    for t in N13:
+        if (t['id'],t['step'],t['model'])!=(k,z['step'],model):continue
+        w,u=int(t['radius_satang']),int(t['interval_satang'])
+        vals=[dist[a]for a in range(-w,w+1,u)if a]
+        verify([len(vals),vals.count(0),vals.count(1),sum(x>1 for x in vals),max(vals),dist[-u],dist[u],dist[0]]==[int(t[j])for j in ('other_targets','no_fit','one_fit','several_fits','max_fits','lower_adjacent','upper_adjacent','observed_fits')],'alternative amounts')
+for z in D13:
+    if z['step']=='1.0' or '--controls' in sys.argv:check13(z)
+print('PASS all 18 direction and 36 neighborhood panels' if '--controls' in sys.argv else 'PASS whole-unit direction and nearby amount tests. Add --controls for finer grids.')
+
+
+# Four archived contract records, preserved filing roles and incomplete publication.
+def review14():
+    from itertools import product
+    from collections import Counter
+    from functools import lru_cache
+    fields=keyed('contract_fields')
+    roles=keyed('archived_roles')
+    slots=table('archived_slots')
+    manifest=table('source_files')
+    coverage=table('archive_coverage')
+    verify(len(manifest)==len({t['object_name']for t in manifest})==20,'ACT file scope')
+    verify(all(re.fullmatch('[a-f0-9]{64}',t['sha256'])and int(t['first_record'])>0 for t in manifest),'ACT source metadata')
+    sa='62087576777'
+    verify(set(fields)==set(roles)=={sa,by,bp,ph},'ACT sample')
+    for k,z in fields.items():
+        gov=int(z['act_gov_satang'])
+        d=int(z['dga_precise_satang']);p=int(z['print_satang']);a=int(z['act_i0_satang'])
+        verify(all(z[q+'_match']=='yes' for q in ('control','reference','date','seller_key')),'contract links')
+        verify(d==v9(k,'dga')==int(z['act_current_satang']) and p==v9(k,'contract'),'reference amounts')
+        verify(gov==int(z['act_winner_satang'])==int(z['act_summary_satang']),'archive summary and winner')
+        verify(gov-d==(35 if k==bp else 0) and a==(d if k==bp else p),'archived precision and amount')
+        verify(a-p==(57461372 if k==bp else 0) and d-a==(8592683 if k==by else 0),'source-level partition')
+        verify(z['pull_utc']==('2022-04-03T20:07:52.234Z' if k==bp else ''),'capture metadata')
+        t=roles[k]
+        verify(int(t['s0_named'])==int(r[k]['listed']) and int(t['e0_named'])==int(r[k]['passed']),'role counts')
+        verify(t['shown_now']==O12[k]['visible'] and t['print_order']==O12[k]['printed_slots'],'prior record')
+        verify(int(t['flat_named'])==(0 if k==bp else int(t['s0_named'])) and int(t['flat_rows'])==(2 if k==bp else int(t['s0_named'])),'flat export limitation')
+    verify(len(slots)==8 and len({t['archived_filing']for t in slots})==8 and roles[sa]['flat_copies']=='2','deduplicated set')
+    fq=sorted(slots,key=lambda z:int(z['archived_qualification']))
+    fp=sorted([z for z in slots if z['printed_offer']],key=lambda z:int(z['printed_offer']))
+    verify([int(z['archived_filing']) for z in fq]==read12(roles[sa]['qualification_order']) and [int(z['archived_filing']) for z in fp]==read12(roles[sa]['print_order']),'order')
+    verify({z['filed'] for z in slots}=={r[sa]['submission_date']} and all(z['same_collection']=='yes' for z in slots),'filing dates')
+    verify([z['archived_filing'] for z in slots if z['current_name']=='absent']==[roles[sa]['s0_selected_position']]==['1'],'archive only')
+    verify(Counter(z['key_support']for z in slots)==dict(contract=1,offer=5,label_only=2),'opaque key check')
+    verify(len(coverage)==7 and sum(int(z['matches']) for z in coverage)==0 and sum(int(z['files'])for z in coverage if z['scope']=='partition')==27,'toner partitions')
+    verify([int(z['files'])for z in coverage if z['scope']=='full_inventory']==[5130],'submission search inventory')
+    print('PASS archived field comparisons, named Sa Kaeo register and scope limits. No native receipt link.')
+    # Compute eligible grouped stage weights, with no reported contract totals in the solver.
+    def fit(award,weights,obs,retention):
+        def gross_set(a):
+            if not retention:return [a]
+            return [v for v in range((10*a-5+8)//9,(10*a+4)//9+1) if (v*9+5)//10==a]
+        sizes=len(weights)
+        # Assign each labeled installment to a group, caching a compressed residual mask.
+        pool=range(1<<sizes)
+        subs=[sum(v for i,v in enumerate(weights) if mask&(1<<i)) for mask in pool]
+        results=[]
+        for gs in product(*(gross_set(a)for a in obs)):
+            @lru_cache(None)
+            def count(j,m):
+                if j==len(gs):return Counter({():1}) if not m else Counter()
+                out=Counter()
+                part=m
+                while part:
+                    if (bool(part&1<<(sizes-1))==(j==len(gs)-1) and subs[part]*award//100>=gs[j] and (m^part).bit_count()>=len(gs)-j-1):
+                        for rest,n in count(j+1,m^part).items():out[(subs[part],)+rest]+=n
+                    part=(part-1)&m
+                return out
+            for shares,number in count(0,(1<<sizes)-1).items():
+                cuts=[v*award//100-w for v,w in zip(shares,gs) if v*award//100>w]
+                results.append((shares,number,sum(gs),len(cuts),award-cuts[0],award-cuts[-1],sum(gs[:2])))
+        return results
+    candidates=table('candidate_prices')
+    verify(len(candidates)==10,'candidate record count')
+    for k in (by,bp,ph):
+        obs=[observe13(k,t) for t in blocks13 if t['id']==k]
+        weights=read12(S9[k]['weights'].replace('%',''))
+        res=fit(int(A12[k]['card_satang']),weights,obs,k==bp)
+        enc=[]
+        for s,n,total,nc,a,b,v in res:
+            ok=int(v==int(X13[k,'2021-10','construction']['opening_satang'])) if k==bp else ''
+            enc.append((s,n,total,nc,a,b,int(total==v9(k,'contract')),int(a==v9(k,'dga')),ok))
+        actual=[(tuple(read12(z['percent_sequence'].replace('%',''))),*(int(z[j]) if z[j] else '' for j in ('assignments','modeled_total_satang','reductions','after_first_satang','after_last_satang','printed_agrees','dga_first_agrees','opening_agrees')))for z in candidates if z['id']==k]
+        verify(sorted(enc)==sorted(actual),'retrospective withheld amount reconstruction')
+    roll=table('opening_pairs')
+    verify(len(roll)==12 and len({z['period']for z in roll})==12,'monthly pair scope')
+    for j,z in enumerate(roll):
+        m=z['period']
+        verify(z['regular_credit_satang']==ledger11['Udon',m,'guarantees']['credit_satang'],'monthly credits')
+        verify(z['debit_satang']==ledger11['Udon',m,'guarantees']['debit_satang'],'monthly debits')
+        if not j:
+            verify(not z['asset_rise_satang']and not z['guarantee_rise_satang'],'missing predecessor');continue
+        prev=roll[j-1]['period']
+        for f,l in [('asset_rise_satang','other_asset'),('guarantee_rise_satang','guarantees')]:
+            verify(int(z[f])==entry11('Udon',m,l,'opening')-entry11('Udon',prev,l,'closing'),'opening changes')
+        verify(z['asset_rise_satang']==z['guarantee_rise_satang'],'opposite sides')
+    paired=sum(int(z['asset_rise_satang']or 0)for z in roll)
+    verify(paired==82262863 and paired+sum(int(z['regular_credit_satang'])for z in roll)+entry11('Udon','2021-10','other_asset','opening')==int(roll[-1]['debit_satang'])==rest11(bp),'guarantee bridge')
+    print('PASS ten amount reconstructions and five paired opening changes. Input selection was retrospective.')
+review14()
+
+
+
+# Optional offline comparison. The ordinary snapshot checks need no ACT files.
+def check_local_act14():
+    import ast, csv, io, re
+    from collections import Counter, defaultdict
+    from datetime import date
+    from decimal import Decimal
+    from hashlib import sha256
+    from pathlib import Path
+
+    def require(condition):
+        if not condition:
+            raise ValueError
+
+    def iso(value):
+        day, month, year = map(int, value.strip().split('/'))
+        return date(year - 543, month, day).isoformat()
+
+    def satang(value):
+        amount = Decimal(str(value).replace(',', '')) * 100
+        require(amount == int(amount))
+        return int(amount)
+
+    def extract(ref):
+        # Parse the same bytes that passed the pinned SHA-256 check. CSV
+        # ordinals count data records, including fields with embedded newlines.
+        name = ref['object_name']
+        require(re.fullmatch(r'act_[a-z_]+_[0-9]{4}_split_[0-9]+\.csv', name))
+        path = folder / name
+        require(path.is_file() and not path.is_symlink() and path.stat().st_size < 64 * 1024**2)
+        raw = path.read_bytes()
+        require(sha256(raw).hexdigest() == ref['sha256'])
+        first, count = int(ref['first_record']), int(ref['record_count'])
+        keep = {
+            '001': ('is_cost', 'change_contracts', 'sum_price_agree', 'gov_contracts'),
+            '002': ('dept_name', 'source', 'sum_winner_price', 'documents'),
+            '006': ('price', 'company_id', 'name', 'contract_date', 'contract_no'),
+        }.get(ref['dataset'][-3:])
+        rows = []
+        with io.TextIOWrapper(io.BytesIO(raw), encoding='utf-8-sig', newline='') as stream:
+            reader = csv.DictReader(stream)
+            for number, row in enumerate(reader, 1):
+                if row.get('project_id', row.get('document_id')) != ref['id']:
+                    continue
+                require(number == first + len(rows) and None not in row and None not in row.values())
+                # The two pairs of duplicate registers require whole-row equality.
+                rows.append({k: row[k] for k in keep} if keep else row)
+        require(len(rows) == count > 0)
+        return rows
+
+    def check_project(project, fields):
+        groups = records[project]
+        [[doc]], [[winner]], [[combined]] = (groups[t] for t in ('002', '006', '001'))
+        require(doc['dept_name'] == 'กรมสรรพสามิต' and doc['source'] == 'govspending')
+        require(combined['is_cost'] == 'False' and not combined['change_contracts'])
+        # Only the exact matching records of the pinned objects reach literal_eval.
+        contract, = ast.literal_eval(combined['gov_contracts'])
+        parts = [p for p in ast.literal_eval(doc['documents']) if p.get('announceType')]
+        nested = {p['announceType']: p for p in parts}
+        require(len(parts) == len(nested) == 4)
+        [info], collectors, filers, qualified = (
+            nested[t]['information']['data'] for t in ('I0', 'R0', 'S0', 'E0'))
+        def field(prefix):
+            value, = [v for k, v in info.items() if ''.join(k.split()).startswith(prefix)]
+            require(value)
+            return value
+
+        seller, key = field('ชื่อผู้ขาย'), field('เลขประจำ')
+        require(key == winner['company_id'] == contract['winner_tin'])
+        require(field('เลขที่') == winner['contract_no'] == contract['contract_no'])
+        require(iso(field('วันที่')) == winner['contract_date'] == signed[project])
+        require(nested['I0'].get('pullDate', '') == fields['pull_utc'])
+        statuses = {'ส่งงานครบถ้วน': 'delivery_complete', 'ส่งงานตามกำหนด': 'on_schedule',
+                    'จัดทำสัญญา/ PO แล้ว': 'contract_or_po'}
+        require(statuses[info['สถานะสัญญา']] == fields['act_i0_status'])
+        amounts = dict(summary=doc['sum_winner_price'], winner=winner['price'],
+                       gov=contract['price_agree'], i0=info['จำนวนเงิน'])
+        for kind, value in amounts.items():
+            require(satang(value) == int(fields['act_' + kind + '_satang']))
+        require(satang(combined['sum_price_agree']) == satang(contract['price_agree']))
+
+        role = roles[project]
+        names = [x['ชื่อผู้ยื่นเอกสาร'] for x in filers]
+        require(all(names) and len(set(names)) == len(names))
+        qualified_name = 'ชื่อผู้ผ่านการพิจารณาคุณสมบัติและเทคนิค'
+        order = [names.index(x[qualified_name]) + 1 for x in qualified]
+        require(order == list(map(int, role['qualification_order'].split())))
+        collected = Counter((x['ชื่อผู้ขอรับ/ซื้อเอกสาร'], x['วันที่รับ/ซื้อเอกสาร']) for x in collectors)
+        for name, row in zip(names, filers):
+            require(collected[name, row['วันที่รับ/ซื้อเอกสาร']] == 1)
+            require(iso(row['วันที่ยื่นเอกสาร']) == filed[project])
+        copies = groups['007']
+        bids = copies[0]
+        counts = dict(collector_count=len(collectors), s0_named=len(names), e0_named=len(order),
+                      s0_selected_position=names.index(seller) + 1, flat_copies=len(copies),
+                      flat_rows=len(bids), flat_named=sum(bool(x['name']) for x in bids),
+                      flat_company_keys=sum(bool(x['company_id']) for x in bids))
+        require(all(int(role[k]) == n for k, n in counts.items()))
+        if project != sa:
+            return
+
+        purchases, other = groups['004']
+        passed, = groups['005']
+        require(purchases == other and len(copies) == 2 and bids == copies[1])
+        def by_key(rows, size):
+            index = {x['company_id']: x for x in rows}
+            require('' not in index and len(rows) == len(index) == size)
+            return index
+        buyers = by_key(purchases, 32)
+        submissions = by_key(bids, 8)
+        eligible = by_key(passed, 8)
+        require(submissions.keys() == eligible.keys() <= buyers.keys())
+        require(key == next(iter(submissions)) == next(iter(eligible)))
+        require(names[0] == seller == qualified[0][qualified_name])
+        require(bids[0]['name'] == winner['name'] and bids[0]['buydoc_date'] == '2019-09-01')
+        require([list(submissions).index(k) + 1 for k in eligible] == order)
+        require(len(slots) == len(filers) == len(qualified) == 8)
+        for position, (tag, bid) in enumerate(submissions.items(), 1):
+            rank = list(eligible).index(tag) + 1
+            buyer, passed_row, slot = buyers[tag], eligible[tag], slots[position - 1]
+            require(slot['id'] == sa and position == int(slot['archived_filing']))
+            require(rank == int(slot['archived_qualification']) and slot['same_collection'] == 'yes')
+            require(bid['type'] == 'ข้อมูลรายชื่อผู้ยื่นเอกสาร' and buyer['name'] == bid['name'])
+            require(names[position - 1] == passed_row['name'] == qualified[rank - 1][qualified_name])
+            require(buyer['buydoc_date'] == bid['buydoc_date'] == passed_row['buydoc_date']
+                    == iso(filers[position - 1]['วันที่รับ/ซื้อเอกสาร'])
+                    == iso(qualified[rank - 1]['วันที่รับซื้อเอกสาร']))
+            require(bid['submit_date'] == iso(passed_row['submit_date']) == filed[sa] == slot['filed']
+                    == iso(qualified[rank - 1]['วันที่ยื่นเอกสาร']))
+            # Only key shape and ACT seller membership are testable here.
+            require(bool(re.fullmatch('[0-9]{13}', tag)) == (slot['key_support'] != 'label_only'))
+            require((tag == key) == (slot['key_support'] == 'contract'))
+
+    previous = csv.field_size_limit()
+    phase = 'arguments'
+    try:
+        args = sys.argv[1:]
+        require(args.count('--act-dir') == 1)
+        target = args[args.index('--act-dir') + 1]
+        require(target and not target.startswith('--'))
+        folder = Path(target)
+        phase = 'source inventory'
+        refs = table('source_files')
+        require(len(refs) == len({r['object_name'] for r in refs}) == 20)
+        records = defaultdict(lambda: defaultdict(list))
+        csv.field_size_limit(50_000_000)
+        for n, ref in enumerate(refs, 1):
+            phase = 'source file %d of 20 (presence, digest or records)' % n
+            records[ref['id']][ref['dataset'][-3:]].append(extract(ref))
+        phase = 'ACT fields and registers'
+        sa = '62087576777'
+        roles = {r['id']: r for r in table('archived_roles')}
+        slots = table('archived_slots')
+        signed = {r['id']: r['contract_date'] for r in table('report_check')}
+        filed = {r['id']: r['submission_date'] for r in table('registers')}
+        contracts = table('contract_fields')
+        require(len(contracts) == len(records) == 4 and sa in records)
+        require({r['id'] for r in contracts} == set(roles) == set(records))
+        for row in contracts:
+            check_project(row['id'], row)
+    except Exception:
+        raise SystemExit('FAIL optional ACT check at ' + phase + '.') from None
+    finally:
+        csv.field_size_limit(previous)
+    print('PASS 20 pinned ACT files, four archived contracts and Sa Kaeo register links.')
+    print('ACT only. No original PDF identifiers, DGA records or submission receipts verified.')
+
+if '--act-dir' in sys.argv[1:]:
+    check_local_act14()
+
+# Check each recorded fiscal view before consolidating the cohort.
+def reconcile15():
+    import csv,hashlib,re,datetime
+    from pathlib import Path
+    from collections import Counter,defaultdict
+    base=Path(__file__).resolve().parent
+    def need(x,m):
+        if not x:raise ValueError(m)
+    def read(k):
+        raw=(base/(k+'.csv')).read_bytes()
+        need(hashlib.sha256(raw.replace(b'\r\n',b'\n')).hexdigest()==content_hashes[k],k+' content differs')
+        rows=list(csv.DictReader(raw.decode('utf-8-sig').splitlines()))
+        need(all(None not in r and all(v is not None and not re.search(r'^\s*[-+=@]',v) for v in r.values())for r in rows),k+' cells')
+        return rows
+    snapshots=read('service_returns');lines=read('service_contracts');annual=read('annual_lines')
+    sources=read('source_parts');documents=read('source_checks')
+    cohort={r['id']:r for r in read('benchmark')}
+    actual={(r['id'],r['fy']):r for r in snapshots}
+    need(len(cohort)==695 and len(actual)==len(snapshots)==696 and set(actual)=={(k,y)for k,t in cohort.items()for y in t['fy'].split('|')},'coverage')
+    files={r['file_key']:r for r in sources}
+    need(len(files)==len(sources)==17 and {r['part']for r in sources if r['fy']=='2567'}==set(map(str,range(1,12))),'archive parts')
+    U=defaultdict(list);V=defaultdict(list)
+    for t in lines:
+        p=t['id'],t['fy']
+        need(p in actual and t['line_state']==actual[p]['status_label'],'contract status')
+        datetime.date.fromisoformat(t['signed']);datetime.date.fromisoformat(t['finish'])
+        U[p].append(t)
+    for t in annual:
+        p=t['id'],t['fy'];f=files[t['file_key']]
+        need(p in actual and t['fy']==f['fy'] and f['file_url'].startswith('https://data.go.th/dataset/'),'part reference')
+        V[p].append(t)
+    need(len(lines)==713 and len(annual)==570,'line populations')
+    labels=Counter();states=Counter();total=0;overlap=0;seen=Counter();elapsed=0
+    for p,t in actual.items():
+        k,y=p;items=U[p];part=V[p];z=int(t['project_satang']);u=sum(int(r['value_satang'])for r in items)
+        need(int(cohort[k]['satang'])==z and int(t['line_satang'])==u,'project amount')
+        need(len(items)==int(t['components']) and len(part)==int(t['archive_lines']),'multiplicity')
+        need(bool(re.fullmatch('[0-9a-f]{64}',t['response_sha256'])) and t['checked_utc'][:10]=='2026-12-27','service locator')
+        total+=u;seen[t['status_label']]+=1
+        elapsed+=int(t['status_label']=='progress' and max(r['finish']for r in items)<'2026-12-27')
+        label='line_sum'
+        if u==2*z and z:
+            need(Counter(r['role']for r in items)=={'joint':1,'component':2} and sum(int(r['value_satang']) for r in items if r['role']=='joint')==z,'reported composition')
+            label='whole_and_parts';overlap+=z
+        elif u!=z:
+            need(p==('63027145391','2564') and u==39180000,'unreconciled amount')
+            label='split_year';overlap+=u
+        need(label==t['sum_check'],'addition rule')
+        a=Counter((r['signed'],int(r['value_satang']))for r in items)
+        c=Counter((r['signed'],int(r['archive_satang']))for r in part)
+        state=('same' if a==c else 'different') if c else ('absent' if int(y)<=2567 else 'outside')
+        need(t['date_amount']==state,'date and amount multiset')
+        if state=='different':need(p==('63027145391','2563'),'unexplained fiscal difference')
+        labels[label]+=1;states[state]+=1
+    root='63027145391'
+    def bag(rows,tag):return Counter((r['signed'],int(r[tag]))for r in rows)
+    one,two=(root,'2563'),(root,'2564')
+    need(bag(U[one],'value_satang')==bag(V[one]+V[two],'archive_satang') and bag(U[two],'value_satang')==bag(V[two],'archive_satang'),'year overlap')
+    need(states=={'same':559,'different':1,'outside':134,'absent':2}and labels=={'line_sum':692,'whole_and_parts':3,'split_year':1},'coverage totals')
+    need(seen=={'progress':657,'ended':39}and elapsed==627,'status check')
+    need(total==sum(int(t["value_satang"])for t in lines) and total-sum(int(r['satang'])for r in cohort.values())==overlap and overlap>0,'repeated amounts')
+    diff={}
+    for row in documents:
+        need(row['document_url'].startswith(('https://webdev.excise.go.th/','https://www.excise.go.th/'))and re.fullmatch('[a-f0-9]{64}',row['file_sha256']),'source locator')
+        if row['period_end']:
+            diff[row['id']]=(datetime.date.fromisoformat(row['delivery_view'])-datetime.date.fromisoformat(row['period_end'])).days
+    need(len(documents)==5 and diff=={'61067298418':-35,'61077369414':16,'63107292670':-21},'financial cutoff')
+    print('PASS 695 projects, 696 service returns, 713 contract entries, 570 annual rows and 5 source locators.')
+    print('The difference is caused by adding overlapping rows. No payment or change authority is inferred.')
+reconcile15()
+
+
+def dates16():
+    from datetime import date
+    from collections import Counter
+    from pathlib import Path
+    import hashlib,csv,re
+    folder=Path(__file__).resolve().parent
+    def check(v,detail):
+        if not v:raise ValueError(detail)
+    def read16(n):
+        p=folder/(n+'.csv')
+        check(hashlib.sha256(p.read_bytes().replace(b'\r\n',b'\n')).hexdigest()==content_hashes[n],n+' content differs')
+        with p.open(encoding='utf8',newline='') as f:
+            rec=list(csv.DictReader(f))
+        check(all(None not in t and all(v is not None and not re.search(r'^\s*[-+=@]',v) for v in t.values())for t in rec),'unusable field in '+n)
+        return rec
+    d={t['book_row']:t for t in read16('date_pairs')}
+    r=read16('selection_log')
+    check(len(d)==len(read16('date_pairs'))==207,'row coverage')
+    check({int(t['book_row'])for t in r}==set(range(2,225)) and len(r)==223,'selection rows')
+    check(Counter(t['decision']for t in r)=={'anchor':1,'comparison':206,'unmatched':11,'repeated_in_cell':1,'repeated_key':4},'selection status')
+    check({t['book_row']for t in r if t['decision'] in ('anchor','comparison')}==d.keys(),'inclusion')
+    check(all(t['service_count']==t['annual_count']for t in r),'date-pair counts')
+    p=read16('annual_parts')
+    check(len(p)==12 and sum(int(t['records'])for t in p)==5585085 and sum(int(t['matched_rows'])for t in p)==211,'annual volumes')
+    check(all(re.fullmatch('[0-9a-f]{64}',v['file_digest']) and v['file_url'].startswith('https://data.go.th/dataset/')for v in p),'file digest')
+    check(all(1<=int(t['csv_record'])<=int(p[int(t['part'])-1]['records'])for t in d.values()),'locator range')
+    check(len({(t['part'],t['csv_record'])for t in d.values()})==207,'unique source positions')
+    check(sum(v['part']=='1'for v in d.values())==119,'part one')
+    check(all(all(v['annual_'+k]==v['service_'+k] for k in ['signed','end']) for v in d.values()),'annual dates disagree')
+    def shift(x,n):
+        dt=date.fromisoformat(x)
+        return dt.replace(year=dt.year+n).isoformat()
+    def pair(v,n):
+        return tuple(shift(v['cell_'+k],n)==v['service_'+k] for k in ('signed','end'))
+    check(d['94']['role']=='anchor' and pair(d['94'],57)==(True,True),'motivating row')
+    others=[t for i,t in d.items()if i!='94']
+    check(Counter(pair(t,57)for t in others)=={(True,True):64,(False,True):127,(True,False):7,(False,False):8},'paired comparison')
+    check([sum(all(pair(t,n))for t in others)for n in (0,56,58)]==[0,0,0],'placebo years')
+    for method,n,c in [('EB',16,7),('SEL',34,27),('SP',155,29),('EM',1,1)]:
+        sample=[r for r in others if r['method']==method]
+        check(len(sample)==n and sum(all(pair(v,57))for v in sample)==c,'method '+method)
+    check(Counter(t['value_comparison']for t in d.values())=={'equal':198,'different':6,'multiple':3},'amount classifications')
+    forms=read16('legal_forms');check(len(forms)==2 and all(t['receipt_link']=='unverified'for t in forms),'receipt claims')
+    check({t['case_label']:((date.fromisoformat(t['registered'])-date.fromisoformat(t['filing'])).days,(date.fromisoformat(t['registered'])-date.fromisoformat(t['contract'])).days) for t in forms}=={'sa_kaeo':(69,55),'toner':(2,-41)},'chronology')
+    files=read16('construction_files')
+    check(len(files)==18 and all(t['target_project_matches']=='0' and t['target_control_matches']in ('','0') for t in files),'CoST target checks')
+    for k,n in [('contract',4398),('general',4343)]:
+        check(sum(int(t['records'])for t in files if t['kind']==k)==n,'CoST data')
+    print('PASS 207 date pairs, 12 file counts, 4 method groups, 2 register chronologies and 18 construction-file checks.')
+    print('The year experiment changes no stored dates. Source retrieval, corporate succession and receipt identity require separate evidence.')
+dates16()
+
+
+def source_review17():
+    """Recount the published comparisons. The optional file check never downloads records."""
+    import csv,hashlib,datetime,json,re,sys
+    from pathlib import Path
+    from collections import Counter,defaultdict
+    base=Path(__file__).resolve().parent
+    def require(v,c):
+        if not v:raise ValueError(c)
+    def dataset(n):
+        p=base/(n+'.csv')
+        require(hashlib.sha256(p.read_bytes().replace(b'\r\n',b'\n')).hexdigest()==content_hashes[n],n+' content differs')
+        with p.open(encoding='utf8',newline='')as f: records=list(csv.DictReader(f))
+        require(all(None not in row and None not in row.values() for row in records),n+' shape')
+        return records
+    x=dataset('monthly_reading');b=dataset('schedule_index');k=dataset('key_checks')
+    costs=dataset('cost_bids');parts=dataset('agency_scan')
+    ids={v['id']:v for v in dataset('registers')}
+    report={v['period']:v for v in b}
+    dates={t['book_row']:t for t in dataset('date_pairs')}
+    annual={t['part']:t for t in dataset('annual_parts')}
+    flow=dataset('selection_log')
+    require(len(b)==len(report)==12 and sum(int(r['pages'])for r in b)==61,'monthly files')
+    require(all(r['file_url'].startswith('https://www.excise.go.th/') and re.fullmatch('[0-9a-f]{64}',r['file_digest']) for r in b),'buyer source')
+    require(len(x)==6 and len(set(t['id']for t in x))==6 and sum(int(t['filings'])for t in x)==15,'six comparisons')
+    require(sum(int(ids[r['id']]['passed']) for r in x)==14,'qualification count')
+    for r in x:
+        v=ids[r['id']];t=dates[r['book_row']]
+        require(t['value_comparison']=='equal' and t['method']=='EB'and v['method']=='EB' and v['listed']==r['filings'],'scope')
+        require(r['offer_names']==r['selection_names']=='1' and r['same_label']=='yes' and r['separate_prices']=='not_visible','reading')
+        require(r['period']==r['schedule_signed'][:7] and int(r['page'])<=int(report[r['period']]['pages']),'source page')
+        require(r['reference_link']=='absent' and int(r['reference_occurrences'])>1,'link limits')
+    require(sum(v['schedule_signed']==dates[v['book_row']]['service_signed'] for v in x)==2,'date control')
+    def gap(v):
+        day=datetime.date.fromisoformat
+        return (day(v['schedule_signed'])-day(dates[v['book_row']]['service_signed'])).days
+    require(all(gap(v)==(0 if v['reading']=='lower' else 1)for v in x),'calendar gap')
+    require({v['book_row'] for v in x if v['reading']=='lower'}=={'94','96'},'scan uncertainty')
+    require(len(k)==218 and {a['book_row']for a in k}=={a['book_row']for a in flow if a['decision']in('comparison','anchor','unmatched')},'key coverage')
+    require(Counter((v['exact'],v['distance_one'])for v in k)=={('yes','0'):201,('yes','1'):6,('no','0'):10,('no','1'):1},'neighbors')
+    require(all(int(t['exact']=='yes')==int(t['book_row']in dates)for t in k),'exact baseline')
+    require(all(t['same_agreed_amount']=='0' for t in k if t['exact']=='yes'and t['distance_one']=='1'),'other values')
+    example,=[t for t in k if t['candidate_status']=='unconfirmed']
+    require(example['book_row']=='26' and example['same_agreed_amount']=='1' and sum(a!=b for a,b in zip(example['published_key'],example['candidate_key']))==1,'candidate')
+    require(len(parts)==12 and all(annual[q['part']]['file_digest']==q['file_digest'] for q in parts)and sum(int(q['agency_rows'])for q in parts)==1955,'agency coverage')
+    require(len(costs)==9 and sum(int(t['records'])for t in costs)==11497 and all(t['target_project_matches']=='0'for t in costs),'construction bidder files')
+    print('PASS six monthly comparisons, 15 filing entries, 218 key checks, 12 annual parts and nine CoST bidder files.')
+    print('No key corrected. The monthly cells do not authenticate the date-only receipt. Visual transcription requires the scans.')
+    if '--fiscal-dir'in sys.argv:
+        folder=Path(sys.argv[sys.argv.index('--fiscal-dir')+1])
+        found=defaultdict(list)
+        for item in parts:
+            num=item['part'];p=folder/('2566-cgd-contract-'+num+'.csv');sha=hashlib.sha256()
+            with p.open('rb')as f:
+                for buf in iter(lambda:f.read(1048576),b''):sha.update(buf)
+            require(sha.hexdigest()==item['file_digest'],'annual source differs '+num)
+            count=0
+            with p.open(encoding='utf-8-sig',newline='')as f:
+                rr=csv.reader(f,strict=True);header=next(rr)
+                for i,row in enumerate(rr,1):
+                    require(len(row)==len(header),'source width')
+                    if row[4].strip()=='กรมสรรพสามิต':
+                        found[row[1].strip()].append((num,str(i),row[26]));count+=1
+            require(count==int(item['agency_rows'])and i==int(annual[num]['records']),'part count')
+        require(len(found)==1947 and example['published_key']not in found and len(found[example['candidate_key']])==1 and found[example['candidate_key']][0][:2]==(example['candidate_part'],example['candidate_record']),'alternative key')
+        refs=Counter(s[2] for g in found.values() for s in g)
+        require(all(len(found[r['id']])==1 and refs[found[r['id']][0][2]]==int(r['reference_occurrences']) for r in x),'contracts')
+        require(sum(sum(a!=b for a,b in zip(example['published_key'],z))==1 for z in found)==1,'distance-one search')
+        require(refs[found[example['candidate_key']][0][2]]==24,'reference recurrence')
+        print('PASS 1,947 agency keys, six references and the row 26 candidate in original annual CSVs. No supplier data emitted.')
+source_review17()
+
+
+def check_positions18():
+    import csv,re
+    from pathlib import Path
+    from collections import Counter
+    def load(n):
+        with (Path(__file__).parent/(n+'.csv')).open(encoding='utf-8-sig',newline='') as f:
+            r=list(csv.DictReader(f))
+        verify(all(None not in s and None not in s.values() for s in r),n+' columns')
+        return r
+    def key(n):
+        a=load(n);b={r['id']:r for r in a};verify(len(a)==len(b),n+' distinct');return b
+    regs=key('registers');pos=key('position_checks');money=key('hidden_prices')
+    verify(pos.keys()==regs.keys() and len(pos)==274,'roster')
+    verify(Counter(r['scope']for r in pos.values())=={'single_lot':269,'multiple_lots':3,'unlinked':2},'scope')
+    verify({i for i,r in pos.items()if r['scope']=='unlinked'}=={i for i,r in key('followup').items()if r['issue']=='receipt'},'open receipts')
+    verify(set(money)=={i for i,r in pos.items()if r['price_test']=='observed'} and len(money)==265,'price checks')
+    totals=Counter()
+    for i,s in pos.items():
+        r=regs[i];n=int(r['listed'])
+        verify(all(s[q]==r[q]for q in ('method','listed','passed')),'source fields')
+        if s['scope']!='single_lot':
+            verify(not s['offer_to_filing'] and not s['marked_slot'] and not s['same_slots'],'unlinked records');continue
+        tokens=s['offer_to_filing'].split()
+        verify(all(re.fullmatch('F[1-9][0-9]*',token) for token in tokens),'filing labels')
+        a=[int(token[1:]) for token in tokens]
+        verify(sorted(a)==list(range(1,n+1)),'one-to-one')
+        left=sum(t==v for t,v in enumerate(a,1));right=sum(t+v==n+1 for t,v in enumerate(a,1))
+        verify((left,right)==(int(s['same_slots']),int(s['reverse_slots'])),'position')
+        if n>1:totals.update(rows=n,same=left,reverse=right,complete=int(left==n),zero=int(not left))
+        if s['marked_slot']:
+            j=int(s['marked_row'])
+            verify(1<=j<=n and a[j-1]==int(s['marked_slot']),'marked')
+        else:verify(s['price_test']=='no_marker','no marked entry')
+        if i not in money:continue
+        z=money[i]
+        p,c=int(z['marked_offer_satang']),int(z['agreed_satang'])
+        verify(s['marked_slot'] and c==int(r['award_satang']) and int(z['n'])==n and z['method']==r['method'] and z['passed']==r['passed'],'agreement')
+        verify(p>=c>0 and int(z['same_price'])==int(p==c),'displayed price')
+        if n==1:
+            verify(z['remaining_min_satang']==z['below_others']=='','singleton');continue
+        lower=c<int(z['remaining_min_satang'])
+        verify(int(z['below_others'])==int(lower),'masked test')
+        totals.update(test=1,below=int(lower),different=int(lower and p!=c))
+        if z['method']=='EB' and n==int(z['passed'])==2:
+            totals.update(two=1,aligned=int(left==2),changed=int(c!=p))
+    verify(totals==dict(rows=955,same=268,reverse=293,complete=54,zero=91,test=245,below=219,different=28,two=42,aligned=12,changed=3),'mask totals')
+    docs=load('document_checks');fresh=load('office_refresh')
+    verify(len(docs)==14 and sum(t['same_bytes']=='yes'for t in docs)==11 and len({t['digest']for t in docs})==14,'source digests')
+    verify({t['id']for t in docs if t['document']=='comparison'}=={k for k,t in money.items()if t['method']=='EB'and t['n']==t['passed']=='2' and t['same_price']=='0'},'notice links')
+    verify(len(fresh)==len({v['url']for v in fresh})==27 and sum(int(v['html_matched'])for v in fresh)==16,'office files')
+    verify(all(v['http']=='200' and (v['same']=='1')==(v['prior_sha256']==v['current_sha256']) and (v['same']=='1'or(len(v['table_prefix_sha256'])==64 and v['html_matched']==v['html_checked'])) for v in fresh),'refresh checks')
+    print('PASS 274 positions reviewed, 249 comparable multi-entry tables, 219 hidden-price contrasts, 14 source records and 27 office refreshes.')
+    print('These are comparisons of stored readings. Price order and row position cannot authenticate missing filing links.')
+check_positions18()
+
+
+def amount_replay18(base):
+    """Reconstruct from the previously selected office lines and draft percentages.
+    Derive fits before looking up any of the three comparison amounts.
+    """
+    import csv
+    from collections import Counter
+    from itertools import combinations, product
+
+    def check(ok):
+        if not ok:
+            raise ValueError("Office amount reconstruction failed")
+
+    def rows(name):
+        with (base / (name + '.csv')).open(encoding='utf-8-sig', newline='') as stream:
+            return list(csv.DictReader(stream))
+
+    def patterns(weights, count):
+        # Last draft stage reserved for the last group. Stage labels with equal
+        # weight are exchangeable. Deduplicate again after summing each group.
+        if count == 1:
+            yield (sum(weights),)
+            return
+        for size in range(1, len(weights) - count + 2):
+            for bundle in set(combinations(weights[:-1], size)):
+                left = list(weights)
+                for weight in bundle:
+                    left.remove(weight)
+                for tail in patterns(tuple(left), count - 1):
+                    yield (sum(bundle),) + tail
+
+    def fit(gross, schedules):
+        # With at least one unchanged block, its gross gives an exact candidate
+        # award. Count all such anchors, even when increases are permitted.
+        m = len(gross)
+        best, mixed = m, m
+        candidates, signed = [], []
+        for shares in schedules:
+            anchors = Counter(100*g//p for g,p in zip(gross, shares) if 100*g % p == 0)
+            for award, exact in anchors.items():
+                cost = m - exact
+                if cost > best or any(award*p % 100 for p in shares):
+                    continue
+                cuts = tuple(award*p//100 - g for g,p in zip(gross, shares))
+                model = (award, shares, cuts)
+                if cost < mixed:
+                    mixed, signed = cost, []
+                if cost == mixed:
+                    signed.append(model)
+                if min(cuts) < 0:
+                    continue
+                if cost < best:
+                    best, candidates = cost, []
+                if cost == best:
+                    candidates.append(model)
+        # An exact fit is feasible under balanced rounding too. If it or a
+        # better one exists, at least one nonfinal block must be unchanged.
+        check(best < m-1 and mixed == best and len(candidates) == 1)
+        # Round all but last share half up, then put the residual in the last.
+        # For unchanged rounded blocks, 100*g-50 <= award*p <= 100*g+49.
+        cost_limit = best
+        rounded = set()
+        for shares in schedules:
+            pairs = list(zip(gross[:-1], shares[:-1]))
+            floor = max((100*g-50+p-1)//p for g,p in pairs)
+            upper = [(100*g+49)//p for g,p in pairs]
+            if sum(b < floor for b in upper) > cost_limit:
+                continue
+            for a in range(floor, max(upper)+1):
+                values = [(a*p+50)//100 for p in shares[:-1]]
+                values.append(a - sum(values))
+                if values[-1] < gross[-1]:
+                    continue
+                cost = sum(u != v for u,v in zip(values, gross))
+                if cost < cost_limit:
+                    cost_limit, rounded = cost, set()
+                if cost == cost_limit:
+                    rounded.add(a)
+        check(cost_limit == best and candidates[0][0] in rounded)
+        return (candidates[0], best, len(signed), len({v[0] for v in signed}), len(rounded))
+
+    def number(d, item, period, measure):
+        return int(d[item, period][measure+'_satang'])
+
+    lines = rows('stage_inputs')
+    drafts = {r['id']: tuple(int(w.rstrip('%')) for w in r['weights_pct'].split())
+              for r in rows('stage_order')}
+    bua, ban, phimai = '61077369414','63107292670','61067298418'
+    summary, bounds = [], []
+    for key in (bua, ban, phimai):
+        local = [r for r in lines if r['id'] == key]
+        d = {(r['item'],r['period']): r for r in local}
+        check(len(d) == len(local) and sum(drafts[key]) == 100)
+        def val(item, period, field):
+            return number(d, item, period, field)
+        def months(first, end):
+            return ['%04d-%02d' % (first + m//12, m%12+1) for m in range(9, end)]
+        rate = 90 if key == ban else 100
+        if key == ban:
+            opening = val('construction','2021-10','opening')
+            first = val('construction','2021-08','debit')
+            second = opening - val('other_assets','2021-10','opening') - first
+            blocks = [('2021-08', first), ('2021-10',second)]
+            for period in months(2021,21):
+                n = val('investment',period,'credit')
+                if period == '2022-09':
+                    n -= val('other_guarantees',period,'debit')
+                if n:
+                    blocks.append((period,n))
+        else:
+            item, field = ('structures_clearing','debit') if key == bua else ('investment','credit')
+            blocks = [(period,val(item,period,field)) for period in months(2018,21)
+                      if val(item,period,field)]
+            if key == bua:
+                blocks.append(('2019-10', val('construction','2019-10','debit')))
+        check(blocks == sorted(blocks, key=lambda pair: pair[0]) and min(v for _,v in blocks) > 0)
+        # Invert half-up on net to satang without using the known total.
+        intervals = [range((100*n-50+rate-1)//rate,(100*n+49)//rate+1) for _,n in blocks]
+        raw = list(product(*intervals))
+        linked = [g for g in raw if key != ban or sum(g[:2]) == opening]
+        check(len(linked) == 1)
+        gross = linked[0]
+        weights = drafts[key]
+        schedules = set(patterns(tuple(sorted(weights[:-1])) + weights[-1:],len(blocks)))
+        (a,shares,cuts),cost,mixed,all_a,balanced = fit(gross,schedules)
+        changes = [c for c in cuts if c]
+        check(sum(gross) == a - sum(cuts) and len(changes) == cost)
+        for i,(period,n) in enumerate(blocks):
+            bounds.append(dict(id=key,block=i+1,period=period,net_satang=n,
+                               low_satang=min(intervals[i]),high_satang=max(intervals[i]),
+                               chosen_satang=gross[i],weight_pct=shares[i],cut_satang=cuts[i]))
+        summary.append(dict(id=key,blocks=len(blocks),net_pct=rate,raw_vectors=len(raw),
+                            opening_vectors=len(linked),low_total_satang=min(map(sum,raw)),
+                            high_total_satang=max(map(sum,raw)),best_changed_blocks=cost,
+                            best_patterns=1,best_awards=1,award_satang=a,
+                            first_satang=a-changes[0],total_satang=sum(gross),
+                            award_match='',first_match='',total_match='',
+                            patterns_tested=len(schedules),reversed_first_satang=a-changes[-1],
+                            mixed_patterns=mixed,mixed_awards=all_a,balanced_awards=balanced))
+    # Only now compare these arithmetic predictions with the three displays.
+    reference = {r['id']: r for r in rows('stage_check')}
+    for result in summary:
+        actual = reference[result['id']]
+        for name,field in [('award','card'),('first','dga'),('total','printed')]:
+            result[name+'_match'] = 'yes' if result[name+'_satang'] == int(actual[field+'_satang']) else 'no'
+    return {'amount_replay': summary, 'amount_bounds': bounds}
+
+def verify_amount_replay18():
+    import csv
+    from pathlib import Path
+    base = Path(__file__).resolve().parent
+    for name, expected in amount_replay18(base).items():
+        with (base / (name + '.csv')).open(encoding='utf-8-sig', newline='') as stream:
+            reader = csv.DictReader(stream)
+            if reader.fieldnames != list(expected[0]) or list(reader) != [
+                    {k:str(v) for k,v in row.items()} for row in expected]:
+                raise ValueError('Amount replay mismatch in '+name)
+    print('Verified office reconstruction and rounding checks for three projects.')
+
+if __name__ == '__main__':
+    verify_amount_replay18()
+
+
+def compare_names19():
+    from pathlib import Path
+    from datetime import date
+    import csv,hashlib
+    from collections import Counter
+    def read(name):
+        file=Path(__file__).resolve().parent/(name+'.csv')
+        with file.open(encoding='utf-8-sig',newline='')as f:rows=list(csv.DictReader(f))
+        verify(all(None not in x and None not in x.values()for x in rows),name+' structure')
+        return rows
+    def key(t):return (t['fy'],t['part'],t['source_row'])
+    parts=read('fiscal_review');t=read('form_timing');ref=read('service_sample')
+    cuts={r['case_label']:r for r in read('legal_forms')}
+    counts={(r['fy'],r['part']):int(r['records'])for r in parts}
+    verify(len(parts)==len(counts)==31 and sum(counts.values())==14572799 and sum(int(q['other_year'])for q in parts)==39,'year counts')
+    verify(all(q['url'].startswith('https://data.go.th/dataset/') and len(q['digest'])==64 for q in parts),'source coverage')
+    fs={x['file_url']:x['file_digest']for x in read('annual_parts')}
+    verify({q['url']:q['digest']for q in parts if q['fy']=='2566'}==fs,'annual pins')
+    by={key(r):r for r in ref if r['role']!='amount_recheck'}
+    verify(len(t)==len(by)==178 and set(by)==set(map(key,t)) and len(ref)==180,'line coverage')
+    verify(len(set(q['project_tag'] for q in t))==174,'tag coverage')
+    hist=Counter();exceptions=[]
+    for r in t:
+        q=by[key(r)];group=r['case_label'];m=cuts[group]
+        verify(q['project_tag']==r['project_tag'] and q['day_amount_hits']=='1' and q['match']=='unique','lookup')
+        verify(1<=int(r['source_row'])<=counts[key(r)[:2]] and q['name_agrees']=='yes','source row')
+        expected='before' if date.fromisoformat(r['signed'])<date.fromisoformat(m['registered']) else 'after'
+        verify(expected==r['timing'] and r['signed']!=m['registered'],'time split')
+        verify(r['display_agrees']==q['key_agrees'],'separate number checks')
+        if q['key_agrees']=='no':exceptions.append((group,r['form'],r['signed']))
+        if r['focal']=='yes':
+            verify(q['role']=='focal' and r['signed']==m['contract'] and r['form']==m['reported_key'],'focal contract')
+        hist[group,r['form'],expected]+=1
+    verify(hist=={('sa_kaeo','former','before'):19,('sa_kaeo','former','after'):2,('sa_kaeo','later','after'):9,('toner','former','before'):47,('toner','former','after'):5,('toner','later','before'):28,('toner','later','after'):68},'date counts')
+    verify(exceptions==[('toner','former','2023-03-23')],'exception')
+    for g in read('display_groups'):
+        same=[r for r in t if all(r[x]==g[x]for x in ('case_label','fy','form'))]
+        verify(len(same)==int(g['label_rows']) and sum(r['display_agrees']=='yes' for r in same)==int(g['both']),'group sizes')
+        verify(int(g['code_rows'])>=int(g['both'])+int(g['other_corporate_labels']),'display collisions')
+    prev={r['digest'] for r in read('document_checks')if r['document']=='detail'}
+    verify({r['digest'] for r in ref if r['role']in ('amount_recheck','focal')}==prev,'four case responses')
+    print('PASS 31 annual sources, 178 contract rows, 174 project-years, 177 exact name and key checks, one unresolved label.')
+    print('Counts refer to retained projections. Names and displayed values cannot establish membership or the identity on a receipt.')
+compare_names19()
+
+
+def amount_sensitivity19(base):
+    """Retrospective tests on selected office comparisons. All amounts are satang."""
+    import csv
+    from collections import Counter
+    from functools import lru_cache
+    from itertools import combinations
+    from math import gcd
+
+    def require(condition):
+        if not condition:
+            raise ValueError('Invalid amount sensitivity input or fit')
+
+    def read(stem):
+        with (base / (stem + '.csv')).open(encoding='utf-8-sig', newline='') as file:
+            return list(csv.DictReader(file))
+
+    @lru_cache(maxsize=None)
+    def schedules(weights, blocks):
+        # Reserve the final stage for the final block. Equal weights among
+        # preceding stages are exchangeable. Deduplicate ordered block sums.
+        if blocks == 1:
+            return {(sum(weights),)}
+        answer = set()
+        for size in range(1, len(weights) - blocks + 2):
+            for group in set(combinations(weights[:-1], size)):
+                rest = list(weights)
+                for item in group:
+                    rest.remove(item)
+                for tail in schedules(tuple(rest), blocks - 1):
+                    answer.add((sum(group),) + tail)
+        return answer
+
+    def mask_fit(observed, patterns):
+        # No hidden gross is passed. Its position remains in each pattern.
+        best, winners = len(observed), []
+        for shares in patterns:
+            pairs = [(value * 100, shares[i]) for i, value in observed]
+            anchors = Counter(v // w for v, w in pairs if v % w == 0)
+            for award, same in anchors.items():
+                cost = len(pairs) - same
+                if cost > best or any(award*w < v for v, w in pairs):
+                    continue
+                if any(award*w % 100 for w in shares):
+                    continue
+                if cost < best:
+                    best, winners = cost, []
+                winners.append((award, shares))
+        # At least one unchanged block certifies completeness of anchor search.
+        require(best < len(observed))
+        return best, winners
+
+    def free_fit(gross):
+        # For a fixed award, shares in whole satang must be multiples of
+        # 100/gcd(award,100) percentage points. Start every block at its
+        # smallest feasible share and allocate slack only to changed blocks.
+        n = len(gross)
+        awards = {100*g // p for g in gross for p in range(1, 102-n)
+                  if 100*g % p == 0}
+        best, cases = n, []
+        for award in sorted(awards):
+            parts = gcd(award, 100)
+            unit = award // parts
+            minimum = tuple((g + unit - 1) // unit for g in gross)
+            slack = parts - sum(minimum)
+            if slack < 0:
+                continue
+            changed = tuple(i for i,g in enumerate(gross) if g % unit)
+            cost = len(changed) or int(slack > 0)
+            if cost > best:
+                continue
+            if cost < best:
+                best, cases = cost, []
+            cases.append((award, unit, minimum, changed, slack))
+        require(best < n)
+        # Every split of remaining units among already changed blocks is
+        # optimal for that award. If none changed but slack remains, use
+        # one block. No per-block upper bound beyond the total is required.
+        def splits(spare, slots):
+            if slots == 1:
+                yield (spare,)
+            else:
+                for k in range(spare+1):
+                    for tail in splits(spare-k, slots-1):
+                        yield (k,) + tail
+        winners = []
+        for award, unit, minimum, changed, slack in cases:
+            groups = [changed] if changed or not slack else [(i,) for i in range(n)]
+            for group in groups:
+                for split in (splits(slack, len(group)) if group else [()]):
+                    counts = list(minimum)
+                    for i, value in zip(group, split):
+                        counts[i] += value
+                    cuts = tuple(unit*c - g for c,g in zip(counts, gross))
+                    require(min(cuts) >= 0 and sum(cuts) == award - sum(gross)
+                            and sum(v > 0 for v in cuts) == best)
+                    first = award - next((v for v in cuts if v), 0)
+                    winners.append((award, first))
+        return best, winners
+
+    keys = ('61077369414', '63107292670', '61067298418')
+    reference = {r['id']:r for r in read('stage_check')}
+    drafts = {r['id']:tuple(int(w[:-1]) for w in r['weights'].split())
+              for r in read('drafts')}
+    lines = read('amount_bounds')
+    require(set(drafts) == set(keys) == {r['id'] for r in lines})
+    omissions, relaxation = [], []
+    for key in keys:
+        blocks = [r for r in lines if r['id'] == key]
+        gross = tuple(int(r['chosen_satang']) for r in blocks)
+        n = len(blocks)
+        require([int(r['block']) for r in blocks] == list(range(1, n+1)))
+        require(min(gross) > 0 and min(drafts[key]) > 0 and sum(drafts[key]) == 100)
+        patterns = schedules(drafts[key], n)
+        for j in range(n):
+            shown = tuple((i,g) for i,g in enumerate(gross) if i != j)
+            best, fitted = mask_fit(shown, patterns)
+            starts = {a for a,p in fitted}
+            nominal = {a*p[j]//100 for a,p in fitted}
+            target = int(reference[key]['card_satang'])
+            truth = gross[j]
+            status = ('miss' if truth not in nominal else
+                      'sole' if len(nominal) == 1 else 'among_several')
+            omissions.append(dict(id=key,block=j+1,period=blocks[j]['period'],
+                                  changes_seen=best,best_fits=len(fitted),
+                                  awards=len(starts),award_match='yes' if starts == {target} else 'no',
+                                  gross_satang=truth,nominal_count=len(nominal),
+                                  nominal_satang=' '.join(map(str,sorted(nominal))),
+                                  recovery=status))
+        best, fitted = free_fit(gross)
+        ref = reference[key]
+        budget = int(ref['budget_satang'])
+        # The budget screen is a sensitivity test applied to the optimum.
+        # A surviving fit proves the constrained optimum has the same cost.
+        for rule in ('whole_percent', 'within_budget'):
+            choices = [(a,f) for a,f in fitted if rule == 'whole_percent' or a <= budget]
+            require(bool(choices))
+            starts = sorted({a for a,f in choices})
+            firsts = {f for a,f in choices}
+            dga_awards = sorted({a for a,f in choices if f == int(ref['dga_satang'])})
+            relaxation.append(dict(id=key,rule=rule,changes=best,best_fits=len(choices),
+                                   awards=len(starts),awards_satang=' '.join(map(str,starts)),
+                                   first_values=len(firsts),low_first_satang=min(firsts),
+                                   high_first_satang=max(firsts),
+                                   dga_fits=sum(f == int(ref['dga_satang']) for a,f in choices),
+                                   dga_awards_satang=' '.join(map(str,dga_awards)),
+                                   joint_fits=sum(f == int(ref['dga_satang']) and
+                                                  a == int(ref['card_satang']) for a,f in choices)))
+    return {'amount_relaxation':relaxation, 'amount_omissions':omissions}
+
+
+def verify_amount_sensitivity19():
+    import csv
+    from pathlib import Path
+    base = Path(__file__).resolve().parent
+    for stem, expected in amount_sensitivity19(base).items():
+        with (base / (stem + '.csv')).open(encoding='utf-8-sig', newline='') as file:
+            data = csv.DictReader(file)
+            if data.fieldnames != list(expected[0]) or list(data) != [
+                    {k:str(v) for k,v in row.items()} for row in expected]:
+                raise ValueError('Amount sensitivity mismatch in ' + stem)
+    print('Verified 23 masked amounts and six whole-percentage comparisons.')
+
+
+if __name__ == '__main__':
+    verify_amount_sensitivity19()
+
+def amount_subsets19(base):
+    """All non-empty proper subsets of previously derived gross amounts."""
+    import csv
+    from itertools import combinations
+    from collections import defaultdict
+
+    def read(stem):
+        with (base / (stem + '.csv')).open(encoding='utf-8-sig', newline='') as file:
+            return list(csv.DictReader(file))
+
+    def arrangements(values):
+        if not values:
+            yield ()
+        for i, v in enumerate(values):
+            if i and v == values[i-1]:
+                continue
+            for rest in arrangements(values[:i] + values[i+1:]):
+                yield (v,) + rest
+
+    def patterns(weights, n):
+        # Pairwise merges generate every partition. Track the group with
+        # the last stage separately, then permute the other groups.
+        groups = {(tuple(sorted(weights[:-1])), weights[-1])}
+        for _ in range(len(weights)-n):
+            new = set()
+            for before, last in groups:
+                for i, u in enumerate(before):
+                    other = before[:i] + before[i+1:]
+                    new.add((other, u+last))
+                    for j, v in enumerate(other):
+                        rest = other[:j] + other[j+1:] + (u+v,)
+                        new.add((tuple(sorted(rest)),last))
+            groups = new
+        for before, last in groups:
+            for order in arrangements(before):
+                yield order + (last,)
+
+    def solutions(gross, weights):
+        n = len(gross)
+        # Group models by the positions that permit a nonnegative cut
+        # and those that match exactly. A hidden value never disqualifies
+        # an award. A visible exact match is required to use an anchor.
+        models = defaultdict(set)
+        for shares in patterns(weights,n):
+            pairs = tuple((100*g,p) for g,p in zip(gross,shares))
+            for start in {v//p for v,p in pairs if v%p == 0}:
+                if any(start*p % 100 for p in shares):
+                    continue
+                allowed, exact = 0, 0
+                for i,(value,p) in enumerate(pairs):
+                    if start*p >= value:
+                        allowed |= 1 << i
+                    if start*p == value:
+                        exact |= 1 << i
+                models[allowed,exact].add(start)
+        for size in range(1,n):
+            for hidden in combinations(range(n),size):
+                shown = ((1 << n)-1) ^ sum(1 << i for i in hidden)
+                best, winners = 0, set()
+                for (allowed,exact), starts in models.items():
+                    if shown & ~allowed:
+                        continue
+                    score = bin(shown & exact).count('1')
+                    if not score or score < best:
+                        continue
+                    if score > best:
+                        best, winners = score, set()
+                    winners.update(starts)
+                yield size, winners
+
+    result = []
+    bounds = read('amount_bounds')
+    drafts = {r['id']:tuple(int(x[:-1]) for x in r['weights'].split()) for r in read('drafts')}
+    reference = {r['id']:int(r['card_satang']) for r in read('stage_check')}
+    for key in ('61077369414','63107292670','61067298418'):
+        gross = tuple(int(r['chosen_satang']) for r in bounds if r['id'] == key)
+        n = len(gross)
+        if not (1 < n <= len(drafts[key]) and sum(drafts[key]) == 100 and min(gross) > 0):
+            raise ValueError('Invalid subset inputs')
+        tally = {i:dict(id=key,omitted=i,retained=n-i,subsets=0,sole_match=0,
+                        tied_match=0,sole_other=0,tied_other=0,no_anchor=0)
+                 for i in range(1,n)}
+        for size, winners in solutions(gross, drafts[key]):
+            if winners:
+                field = ('sole_' if len(winners)==1 else 'tied_')
+                field += 'match' if reference[key] in winners else 'other'
+            else:
+                # No unchanged block is possible. All sufficiently large
+                # whole-baht starts can fit with every visible amount reduced.
+                field = 'no_anchor'
+            tally[size]['subsets'] += 1
+            tally[size][field] += 1
+        result.extend(tally.values())
+    return result
+
+
+def verify_amount_subsets19():
+    import csv
+    from pathlib import Path
+    base = Path(__file__).resolve().parent
+    expected = amount_subsets19(base)
+    with (base / 'amount_subsets.csv').open(encoding='utf-8-sig', newline='') as file:
+        data = csv.DictReader(file)
+        if data.fieldnames != list(expected[0]) or list(data) != [
+                {k:str(v) for k,v in row.items()} for row in expected]:
+            raise ValueError('Amount subset mismatch')
+    print('Verified 762 partial observations of three draft schedules.')
+
+
+if __name__ == '__main__':
+    verify_amount_subsets19()
+
+def evaluate_days20(dates):
+    """Take a split to mean 'later' on or after the cut. Examine all possible classifications."""
+    from collections import Counter
+    from datetime import date,timedelta
+    results=[]
+    for case,cut in [('toner','2023-05-12'),('sa_kaeo','2019-11-14')]:
+        for scope in ('exact','label'):
+            for f in ('signed','announced','transaction','scheduled_end'):
+                candidates=[t for t in dates if t['case_label']==case and (scope=='label' or t['key_match']=='yes')]
+                rows=[t for t in candidates if t[f]]
+                observed=sorted({r[f] for r in rows})
+                cuts=observed+[(date.fromisoformat(observed[-1])+timedelta(days=1)).isoformat()]
+                count=Counter((r[f],r['form'])for r in rows)
+                mixed=[v for v in observed if count[v,'former'] and count[v,'later']]
+                lower=sum(min(count[v,'former'],count[v,'later'])for v in mixed)
+                def bad(r,u):return (r[f]>=u)!=(r['form']=='later')
+                scores={u:sum(bad(r,u) for r in rows) for u in cuts}
+                changes=min(scores.values())
+                good=[i for i,t in enumerate(cuts)if scores[t]==changes]
+                known=wrong=tied=0
+                for tag in sorted({r['project_tag']for r in rows}):
+                    held=[t for t in rows if t['project_tag']==tag]
+                    reduced={u:v-sum(bad(r,u)for r in held)for u,v in scores.items()}
+                    best=min(reduced.values())
+                    lo=min(u for u,v in reduced.items()if v==best)
+                    hi=max(u for u,v in reduced.items()if v==best)
+                    for t in held:
+                        if lo<=t[f]<hi:tied+=1
+                        elif bad(t,lo):wrong+=1
+                        else:known+=1
+                results.append(dict(case_label=case,scope=scope,field=f,available=len(rows),missing=len(candidates)-len(rows),distinct_days=len(observed),mixed_days=len(mixed),date_only_floor=lower,registration_misses=sum(bad(r,cut)for r in rows),min_misses=changes,optimal_splits=len(good),held_correct=known,held_wrong=wrong,held_abstain=tied))
+    return results
+
+
+def check_public20():
+    from pathlib import Path
+    from collections import Counter
+    import csv
+    def table20(n):
+        with (Path(__file__).parent/(n+'.csv')).open(encoding='utf-8-sig',newline='')as f:r=list(csv.DictReader(f))
+        verify(all(None not in x and None not in x.values()for x in r),n+' shape')
+        return r
+    datefields=table20('date_fields');times=table20('form_timing')
+    def index(t):return tuple(t[c] for c in ['fy','part','source_row'])
+    base={index(t):t for t in times}
+    service={index(t):t for t in table20('service_sample') if t['part']}
+    verify(len(datefields)==len(base)==178 and set(map(index,datefields))==set(base),'clock coverage')
+    for t in datefields:
+        r=base[index(t)];u=service[index(t)]
+        verify(all(r[j]==t[j]for j in ('case_label','project_tag','form','signed'))and t['key_match']==u['key_agrees'],'dates and forms')
+    verify([{k:str(v)for k,v in t.items()}for t in evaluate_days20(datefields)]==table20('date_rules'),'cut and omission results')
+    old=[t for t in datefields if t['case_label']=='toner'and t['form']=='later'and t['signed']<'2023-05-12']
+    verify(len(old)==28 and sorted(Counter(t['agency']for t in old).values())==[2,26],'cohort')
+    verify({t['project_tag']for t in old if t['scheduled_end']<'2023-05-12'}=={'T68','T74'},'end dates')
+    wb=table20('buyer_review');pairs=table20('buyer_pairs')
+    verify([int(t['book_row'])for t in wb]==list(range(2,221)),'buyer rows')
+    unique=Counter(t['project_tag']for t in wb)
+    verify(len(unique)==180 and Counter(unique.values())=={1:151,2:19,3:10},'key multiplicity')
+    for t in wb:
+        n=unique[t['project_tag']]
+        verify(n==int(t['occurrences']) and t['state']==('repeated' if n>1 else 'one'if t['contracts']=='1'else'absent'),'eligibility')
+    verify(Counter(t['state']for t in wb)=={'repeated':68,'absent':72,'one':79},'buyer counts')
+    agree=[t for t in wb if t['state']=='one'and t['amount']==t['signing']=='same']
+    verify(len(agree)==21 and {t['book_row'] for t in agree if t['number']=='different'}=={'14','52','55'},'matching amounts and dates')
+    verify({v['project_tag']for v in pairs}=={'T56','T68','T74'}and len(pairs)==3,'document sample')
+    for p in pairs:
+        tag=p['project_tag'];z,=[r for r in old if r['project_tag']==tag]
+        verify(p['service_signed']==z['signed'] and p['service_end']==z['scheduled_end'],'document dates')
+        if tag=='T56':
+            verify(sum(int(p['lot'+str(j)+'_satang'])for j in range(1,7))==int(p['agreed_satang'])==299620000 and z['announced']<p['award_day']<z['signed'] and p['buyer_form']=='former_label','award_notice')
+        else:
+            t,=[r for r in agree if r['book_row']==p['locator']]
+            verify(t['number']==t['end_day']=='different' and p['buyer_signed']==z['signed']and p['buyer_end']!=z['scheduled_end']and p['buyer_form']=='former_key','workbook')
+    verify({t['provenance']for t in table20('buyer_sources')}=={'award_notice','education'},'source list')
+    print('PASS 178 contract dates, 16 date comparisons, 219 buyer rows, two workbook keys and a six-lot award total.')
+    print('The workbook and district notice require separate source checks. No bidder identity or original price is inferred.')
+check_public20()
+
+
+def amount_choices20(base):
+    """Recompute the account-choice tests, using integer satang and public CSVs only."""
+    import csv
+    from collections import Counter
+    from functools import lru_cache
+    from hashlib import sha256
+    from itertools import combinations, product
+
+    def require(value):
+        if not value:
+            raise ValueError("Unexpected office input, coverage or fit")
+
+    def read(stem):
+        with (base / (stem + '.csv')).open(encoding='utf-8-sig', newline='') as f:
+            return list(csv.DictReader(f))
+
+    def months(start, n):
+        y, m = map(int, start.split('-'))
+        return ['%04d-%02d' % (y+j//12, j%12+1) for j in range(m-1, m-1+n)]
+
+    @lru_cache(None)
+    def patterns(weights, n):
+        # Reserve the last stage for the last block. Equal weights exchange freely.
+        if n == 1:
+            return {(sum(weights),)}
+        out = set()
+        for size in range(1, len(weights)-n+2):
+            for group in set(combinations(weights[:-1], size)):
+                rest = list(weights)
+                for w in group:
+                    rest.remove(w)
+                for tail in patterns(tuple(rest), n-1):
+                    out.add((sum(group),)+tail)
+        return out
+
+    bua, ban, phi = '61077369414', '63107292670', '61067298418'
+    orders = {r['id']:r for r in read('drafts')}
+    ref = {r['id']:r for r in read('stage_check')}
+    reports = {(r['unit'], r['period']):r for r in read('office_periods')}
+    inputs = {(r['id'], r['item'], r['period']):r for r in read('stage_inputs')}
+    table = read('office_choices')
+    # This is a projection of area trial balances. It is not a project ledger.
+    require(sha256((base/'office_choices.csv').read_bytes().replace(b'\r\n',b'\n')).hexdigest() ==
+            'a42f620c1afb75cdf7a9d76ca9164e8d72947f10539209d481801274131b022e')
+    summaries, witnesses = [], []
+    for uid in (bua, ban, phi):
+        office = ban if uid==ban else bua
+        unit = 'Udon' if uid==ban else 'Khorat'
+        dates = months('2021-10' if uid==ban else '2018-10', 13 if uid==bua else 12)
+        matrix = {}
+        for row in table:
+            if row['id'] != office:
+                continue
+            require(row['start']==dates[0] and row['line'] not in matrix)
+            cells = [row['m%02d_satang'%i] for i in range(1,len(dates)+1)]
+            matrix[row['line']] = tuple(int(x) if x else None for x in cells)
+        for j, m in enumerate(dates):
+            report = reports[unit,m]
+            require(report['status']=='present' and report['source'].startswith('https://www.excise.go.th/'))
+            for side,field in [('D','debit_satang'),('C','credit_magnitude_satang')]:
+                require(matrix['g1211010101'+side][j] == int(report[field]))
+            require(sum((v[j] or 0) * (1 if k.endswith('D') else -1) for k,v in matrix.items()) == 0)
+
+        weights = tuple(int(w.rstrip('%')) for w in orders[uid]['weights'].split())
+        award = int(ref[uid]['card_satang'])
+        dga = int(ref[uid]['dga_satang'])
+        printed = int(ref[uid]['printed_satang'])
+        limit = 1 if uid==phi else 2
+        rate = 90 if uid==ban else 100
+        require(sum(weights)==100 and award*rate%10000==0)
+        unit_net = award*rate//10000
+        opening, fixed = None, ()
+        if uid==ban:
+            opening = int(inputs[ban,'construction','2021-10']['opening_satang'])
+            asset = int(inputs[ban,'other_assets','2021-10']['opening_satang'])
+            first = int(inputs[ban,'construction','2021-08']['debit_satang'])
+            fixed = (first, opening-asset-first)
+            require(matrix['g2112010199D'][-1]==int(inputs[ban,'other_guarantees','2022-09']['debit_satang']))
+        schedules = patterns(weights,7+len(fixed))
+
+        @lru_cache(None)
+        def possible(signature):
+            return [p for p in schedules if sum(x!=y for x,y in zip(p,signature))<=limit]
+
+        @lru_cache(None)
+        def model(observed):
+            # At the three recorded awards every 1% of nominal net is exact.
+            # A nonmultiple must consume at least one of the allowed reductions.
+            if sum(observed)>unit_net*100 or sum(x%unit_net!=0 for x in observed)>limit:
+                return frozenset()
+            signature = tuple(x//unit_net if x%unit_net==0 else -1 for x in observed)
+            out = set()
+            for shares in possible(signature):
+                if any(p*unit_net<x for p,x in zip(shares,observed)):
+                    continue
+                # Exact inverse of rounding the net half up to one satang.
+                ranges = [range((100*x-50+rate-1)//rate, (100*x+49)//rate+1) for x in observed]
+                for gross in product(*ranges):
+                    if uid==ban and sum(gross[:2])!=opening:
+                        continue
+                    cuts = tuple(award*p//100-g for p,g in zip(shares,gross))
+                    if min(cuts)<0 or sum(c>0 for c in cuts)>limit:
+                        continue
+                    out.add((award-next((c for c in cuts if c),0),sum(gross)))
+            return frozenset(out)
+
+        def paths():
+            for key,v in matrix.items():
+                if None not in v:
+                    yield key, '', '', v
+            for j in range(1,len(dates)):
+                left = [(k,v[:j]) for k,v in matrix.items() if None not in v[:j]]
+                right = [(k,v[j:]) for k,v in matrix.items() if None not in v[j:]]
+                for (a,x),(b,y) in product(left,right):
+                    if a!=b:
+                        yield a,b,dates[j],x+y
+
+        def endings(pairs):
+            # Keep all earlier selected movements. Replace only the terminal month.
+            key = 'g1205040102D' if uid==bua else 'g4307010104C'
+            prefix = matrix[key][:-1]
+            require(None not in prefix and sum(bool(x) for x in prefix)==6)
+            lines = [(k,v[-1]) for k,v in matrix.items() if v[-1]]
+            for a,x in lines:
+                if not pairs:
+                    yield a,'',dates[-1],prefix+(x,)
+                else:
+                    for b,y in lines:
+                        if x>y:
+                            yield a,b,dates[-1],prefix+(x-y,)
+
+        def score(rule, choices, deduction=0):
+            n = Counter()
+            fits, intermediates, totals, matches = set(),set(),set(),set()
+            for a,b,m,v in choices:
+                n['trials'] += 1
+                if v[-1]<deduction:
+                    continue
+                if deduction:
+                    v = v[:-1]+(v[-1]-deduction,)
+                n['nonnegative'] += 1
+                if len(v)-v.count(0)!=7:
+                    continue
+                n['seven'] += 1
+                result = model(fixed+tuple(filter(None,v)))
+                if not result:
+                    continue
+                n['fits'] += 1
+                fits.add(v)
+                if any(first==dga for first,total in result):
+                    intermediates.add(v)
+                if any(total==printed for first,total in result):
+                    totals.add(v)
+                if (dga,printed) not in result:
+                    continue
+                n['both'] += 1
+                label = (rule!='path' and rule!='adjusted') or v not in matches or uid!=phi
+                matches.add(v)
+                if label:
+                    witnesses.append(dict(id=uid,rule=rule,line_a=a,line_b=b,change_or_test_month=m,
+                        series=' '.join(str(x) for x in v),terminal_satang=v[-1]))
+            summaries.append(dict(id=uid,rule=rule,start=dates[0],end=dates[-1],max_cuts=limit,
+                deduction_satang=deduction,trials=n['trials'],nonnegative=n['nonnegative'],
+                seven_nonzero=n['seven'],draft_fits=n['fits'],both_matches=n['both'],
+                draft_series=len(fits),dga_series=len(intermediates),print_series=len(totals),
+                both_series=len(matches)))
+        score('path',paths())
+        if uid==ban:
+            score('adjusted',paths(),matrix['g2112010199D'][-1])
+        score('single',endings(False))
+        score('difference',endings(True))
+    return {'amount_choices':summaries,'amount_witnesses':witnesses}
+
+
+def verify_amount_choices20():
+    import csv
+    from pathlib import Path
+    base = Path(__file__).resolve().parent
+    for name,expected in amount_choices20(base).items():
+        with (base/(name+'.csv')).open(encoding='utf-8-sig',newline='') as f:
+            rows = csv.DictReader(f)
+            if rows.fieldnames!=list(expected[0]) or list(rows)!=[
+                    {k:str(v) for k,v in row.items()} for row in expected]:
+                raise ValueError('Account choice check failed in '+name)
+    print('Verified account choices, terminal alternatives and matching series.')
+
+if __name__ == '__main__':
+    verify_amount_choices20()
