@@ -1,24 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="628" viewBox="0 0 1344 628" role="img" aria-labelledby="h d"><title id="h">Two open contract differences</title><desc id="d">A budget calculation reproduces one e-GP figure. Neither DGA difference has a documented amendment history.</desc><rect width="1344" height="628" fill="#102e39"/>
-<text x="52" y="56" fill="#83dfbd" font-weight="700" font-family="Arial,sans-serif" font-size="18" text-anchor="start">PGE   /   PUBLIC PROCUREMENT REVIEW</text>
-<text x="1290" y="56" fill="#b8d2d5" font-weight="700" font-family="Arial,sans-serif" font-size="18" text-anchor="end">27 DEC 2026     /     v15.8</text>
-<path d="M52 87L1292 87" stroke="#516a74"/>
-<text x="52" y="190" fill="#fffaf1" font-weight="400" font-family="Georgia,serif" font-size="67" text-anchor="start">Two contracts,</text>
-<text x="52" y="268" fill="#fffaf1" font-weight="400" font-family="Georgia,serif" font-size="67" text-anchor="start">two open gaps</text>
-<text x="54" y="337" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="25" text-anchor="start">One budget calculation reproduces</text>
-<text x="54" y="375" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="25" text-anchor="start">the Ban Phue contract figure.</text>
-<text x="54" y="434" fill="#b8d2d5" font-weight="400" font-family="Arial,sans-serif" font-size="22" text-anchor="start">Both projects need a dated record</text>
-<text x="54" y="468" fill="#b8d2d5" font-weight="400" font-family="Arial,sans-serif" font-size="22" text-anchor="start">of the contract and any revisions.</text>
-<text x="678" y="139" fill="#b8d2d5" font-weight="700" font-family="Arial,sans-serif" font-size="16" text-anchor="start">DGA LESS E-GP CONTRACT VALUE</text>
-<text x="1288" y="139" fill="#b8d2d5" font-weight="700" font-family="Arial,sans-serif" font-size="16" text-anchor="end">THB</text>
-<text x="678" y="206" fill="#fffaf1" font-weight="600" font-family="Arial,sans-serif" font-size="25" text-anchor="start">Ban Phue</text>
-<text x="1290" y="206" fill="#ffcc96" font-weight="600" font-family="Arial,sans-serif" font-size="37" text-anchor="end">574,613.72</text>
-<rect x="679" y="231" width="609" height="18" fill="#31505c"/><rect x="679" y="231" width="583.2329" height="18" fill="#84dfbd"/>
-<text x="678" y="282" fill="#b8d2d5" font-weight="400" font-family="Arial,sans-serif" font-size="19" text-anchor="start">14,165,499.65  −  13,590,885.93</text>
-<text x="678" y="356" fill="#fffaf1" font-weight="600" font-family="Arial,sans-serif" font-size="25" text-anchor="start">Bua Yai</text>
-<text x="1290" y="356" fill="#ffcc96" font-weight="600" font-family="Arial,sans-serif" font-size="37" text-anchor="end">85,926.83</text>
-<rect x="679" y="381" width="609" height="18" fill="#31505c"/><rect x="679" y="381" width="87.2157" height="18" fill="#84dfbd"/>
-<text x="678" y="432" fill="#b8d2d5" font-weight="400" font-family="Arial,sans-serif" font-size="19" text-anchor="start">9,881,330.00  −  9,795,403.17</text>
-<path d="M52 521L1292 521" stroke="#516a74"/>
-<text x="52" y="577" fill="#83dfbd" font-weight="700" font-family="Arial,sans-serif" font-size="22" text-anchor="start">328 projects    /    336 contract rows checked</text>
-<text x="1292" y="577" fill="#b8d2d5" font-weight="400" font-family="Arial,sans-serif" font-size="20" text-anchor="end">Contract records cannot establish payments or loss.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="632" viewBox="0 0 1344 632" role="img" aria-labelledby="head desc"><title id="head">Two contract figures reproduced in office accounts</title><desc id="desc">Nakhon Ratchasima combines two contracts. Udon Thani matches a closing balance. Neither check identifies a project journal.</desc><rect width="1344" height="632" fill="#102e39"/>
+<text x="54" y="57" fill="#86e2bf" font-weight="700" font-family="Arial,sans-serif" font-size="18" text-anchor="start">PGE    /    PUBLIC PROCUREMENT REVIEW</text>
+<text x="1288" y="57" fill="#bdd2da" font-weight="700" font-family="Arial,sans-serif" font-size="18" text-anchor="end">27 DEC 2026     /     v15.9</text>
+<path d="M54 89H1290" stroke="#526c74"/>
+<text x="50" y="164" fill="#fffaf1" font-weight="400" font-family="Georgia,serif" font-size="59" text-anchor="start">Two matches in the office accounts</text>
+<text x="54" y="211" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="25" text-anchor="start">The arithmetic agrees. The office entries have no project identifiers.</text>
+<text x="54" y="282" fill="#86e2bf" font-weight="700" font-family="Arial,sans-serif" font-size="27" text-anchor="start">Bua Yai</text>
+<text x="628" y="282" fill="#bdd2da" font-weight="600" font-family="Arial,sans-serif" font-size="16" text-anchor="end">THB</text>
+<path d="M54 301H628" stroke="#526c74"/>
+<text x="54" y="335" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="20" text-anchor="start">Construction credit</text>
+<text x="628" y="335" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="24" text-anchor="end">16,127,884.17</text>
+<path d="M54 357H628" stroke="#526c74"/>
+<text x="54" y="391" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="20" text-anchor="start">Less Phimai</text>
+<text x="628" y="391" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="24" text-anchor="end">− 6,332,481.00</text>
+<path d="M54 413H628" stroke="#526c74"/>
+<text x="54" y="447" fill="#fffaf1" font-weight="600" font-family="Arial,sans-serif" font-size="20" text-anchor="start">e-GP contract</text>
+<text x="628" y="447" fill="#fffaf1" font-weight="700" font-family="Arial,sans-serif" font-size="24" text-anchor="end">9,795,403.17</text>
+<text x="54" y="505" fill="#ffd09d" font-weight="400" font-family="Arial,sans-serif" font-size="19" text-anchor="start">DGA difference</text>
+<text x="628" y="505" fill="#ffd09d" font-weight="700" font-family="Arial,sans-serif" font-size="24" text-anchor="end">85,926.83</text>
+<text x="712" y="282" fill="#86e2bf" font-weight="700" font-family="Arial,sans-serif" font-size="27" text-anchor="start">Ban Phue</text>
+<text x="1286" y="282" fill="#bdd2da" font-weight="600" font-family="Arial,sans-serif" font-size="16" text-anchor="end">THB</text>
+<path d="M712 301H1286" stroke="#526c74"/>
+<text x="712" y="335" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="20" text-anchor="start">September opening</text>
+<text x="1286" y="335" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="24" text-anchor="end">11,546,805.93</text>
+<path d="M712 357H1286" stroke="#526c74"/>
+<text x="712" y="391" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="20" text-anchor="start">Plus debit</text>
+<text x="1286" y="391" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="24" text-anchor="end">2,044,080.00</text>
+<path d="M712 413H1286" stroke="#526c74"/>
+<text x="712" y="447" fill="#fffaf1" font-weight="600" font-family="Arial,sans-serif" font-size="20" text-anchor="start">e-GP contract</text>
+<text x="1286" y="447" fill="#fffaf1" font-weight="700" font-family="Arial,sans-serif" font-size="24" text-anchor="end">13,590,885.93</text>
+<text x="712" y="505" fill="#ffd09d" font-weight="400" font-family="Arial,sans-serif" font-size="19" text-anchor="start">DGA difference</text>
+<text x="1286" y="505" fill="#ffd09d" font-weight="700" font-family="Arial,sans-serif" font-size="24" text-anchor="end">574,613.72</text>
+<path d="M54 548H1290" stroke="#526c74"/>
+<text x="54" y="594" fill="#86e2bf" font-weight="600" font-family="Arial,sans-serif" font-size="20" text-anchor="start">53 monthly reports checked   /   6 breaks in continuity</text>
+<text x="1291" y="594" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="20" text-anchor="end">No payment or loss is established.</text>
 </svg>
