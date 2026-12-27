@@ -1,41 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="632" viewBox="0 0 1344 632" role="img" aria-labelledby="head desc"><title id="head">Two measures of contract value</title><desc id="desc">Bua Yai and Ban Phue show different amounts between sources and within each progress chart.</desc><rect width="1344" height="632" fill="#102e39"/>
-<text x="54" y="54" fill="#86e2bf" font-weight="700" font-family="Arial,sans-serif" font-size="18" text-anchor="start">PGE   /   PUBLIC PROCUREMENT REVIEW</text>
-<text x="1289" y="54" fill="#bdd2da" font-weight="700" font-family="Arial,sans-serif" font-size="18" text-anchor="end">27 DEC 2026    /    v15.11</text>
-<path d="M54 80H1290" stroke="#526c74"/>
-<text x="50" y="146" fill="#fffaf1" font-weight="400" font-family="Georgia,serif" font-size="56" text-anchor="start">Contract prices and disbursement progress</text>
-<text x="54" y="192" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="23" text-anchor="start">Compare the two contract prices first. Then read the progress bar against the e-GP price alone.</text>
-<text x="54" y="256" fill="#fffaf1" font-weight="700" font-family="Arial,sans-serif" font-size="30" text-anchor="start">Bua Yai</text>
-<text x="638" y="256" fill="#bdd2da" font-weight="500" font-family="Arial,sans-serif" font-size="17" text-anchor="end">THB</text>
-<path d="M54 275H638" stroke="#526c74"/>
-<text x="54" y="305" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="20" text-anchor="start">DGA</text>
-<text x="638" y="305" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="22" text-anchor="end">9,881,330.00</text>
-<path d="M54 315H638" stroke="#526c74"/>
-<text x="54" y="345" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="20" text-anchor="start">e-GP</text>
-<text x="638" y="345" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="22" text-anchor="end">9,795,403.17</text>
-<path d="M54 355H638" stroke="#526c74"/>
-<text x="54" y="385" fill="#ffd09d" font-weight="600" font-family="Arial,sans-serif" font-size="20" text-anchor="start">Price difference</text>
-<text x="638" y="385" fill="#ffd09d" font-weight="700" font-family="Arial,sans-serif" font-size="22" text-anchor="end">85,926.83</text>
-<rect x="54" y="416" width="584" height="15" fill="#52717c"/><rect x="54" y="416" width="564.7280" height="15" fill="#86e2bf"/>
-<text x="54" y="470" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="20" text-anchor="start">e-GP progress   96.7%</text>
-<text x="638" y="470" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="22" text-anchor="end">9,472,154.97</text>
-<text x="54" y="510" fill="#86e2bf" font-weight="600" font-family="Arial,sans-serif" font-size="20" text-anchor="start">Chart remainder</text>
-<text x="638" y="510" fill="#86e2bf" font-weight="700" font-family="Arial,sans-serif" font-size="22" text-anchor="end">323,248.20</text>
-<text x="704" y="256" fill="#fffaf1" font-weight="700" font-family="Arial,sans-serif" font-size="30" text-anchor="start">Ban Phue</text>
-<text x="1288" y="256" fill="#bdd2da" font-weight="500" font-family="Arial,sans-serif" font-size="17" text-anchor="end">THB</text>
-<path d="M704 275H1288" stroke="#526c74"/>
-<text x="704" y="305" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="20" text-anchor="start">DGA</text>
-<text x="1288" y="305" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="22" text-anchor="end">14,165,499.65</text>
-<path d="M704 315H1288" stroke="#526c74"/>
-<text x="704" y="345" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="20" text-anchor="start">e-GP</text>
-<text x="1288" y="345" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="22" text-anchor="end">13,590,885.93</text>
-<path d="M704 355H1288" stroke="#526c74"/>
-<text x="704" y="385" fill="#ffd09d" font-weight="600" font-family="Arial,sans-serif" font-size="20" text-anchor="start">Price difference</text>
-<text x="1288" y="385" fill="#ffd09d" font-weight="700" font-family="Arial,sans-serif" font-size="22" text-anchor="end">574,613.72</text>
-<rect x="704" y="416" width="584" height="15" fill="#52717c"/><rect x="704" y="416" width="525.6000" height="15" fill="#86e2bf"/>
-<text x="704" y="470" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="20" text-anchor="start">e-GP progress   90%</text>
-<text x="1288" y="470" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="22" text-anchor="end">12,231,797.34</text>
-<text x="704" y="510" fill="#86e2bf" font-weight="600" font-family="Arial,sans-serif" font-size="20" text-anchor="start">Chart remainder</text>
-<text x="1288" y="510" fill="#86e2bf" font-weight="700" font-family="Arial,sans-serif" font-size="22" text-anchor="end">1,359,088.59</text>
-<path d="M54 544H1290" stroke="#526c74"/>
-<text x="54" y="591" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="23" text-anchor="start">Office entries match by amount only. Signed records are needed to verify the price differences.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="632" viewBox="0 0 1344 632" role="img" aria-labelledby="head desc"><title id="head">Construction price evidence</title><desc id="desc">The award price differs from each contract amount in two cases. The comparisons have no verified amendment.</desc><rect width="1344" height="632" fill="#102e39"/>
+<text x="54" y="55" fill="#86e2bf" font-weight="700" font-family="Arial,sans-serif" font-size="18" text-anchor="start">PGE   /   PUBLIC PROCUREMENT REVIEW</text>
+<text x="1289" y="55" fill="#bdd2da" font-weight="700" font-family="Arial,sans-serif" font-size="18" text-anchor="end">27 DEC 2026    /    v15.12</text>
+<path d="M54 81H1290" stroke="#526c74"/>
+<text x="50" y="150" fill="#fffaf1" font-weight="400" font-family="Georgia,serif" font-size="58" text-anchor="start">Two projects, three prices each</text>
+<text x="54" y="194" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="24" text-anchor="start">In both cases the project summary matches the award. The two contract records differ.</text>
+<text x="54" y="260" fill="#fffaf1" font-weight="700" font-family="Arial,sans-serif" font-size="30" text-anchor="start">Bua Yai</text>
+<text x="638" y="260" fill="#bdd2da" font-weight="500" font-family="Arial,sans-serif" font-size="17" text-anchor="end">THB</text>
+<path d="M54 277H638" stroke="#526c74"/>
+<text x="54" y="310" fill="#86e2bf" font-weight="400" font-family="Arial,sans-serif" font-size="21" text-anchor="start">Award</text>
+<text x="638" y="310" fill="#fffaf1" font-weight="600" font-family="Arial,sans-serif" font-size="24" text-anchor="end">10,136,000.00</text>
+<path d="M54 325H638" stroke="#526c74"/>
+<text x="54" y="358" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="21" text-anchor="start">DGA contract</text>
+<text x="638" y="358" fill="#fffaf1" font-weight="600" font-family="Arial,sans-serif" font-size="24" text-anchor="end">9,881,330.00</text>
+<path d="M54 373H638" stroke="#526c74"/>
+<text x="54" y="406" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="21" text-anchor="start">e-GP contract</text>
+<text x="638" y="406" fill="#fffaf1" font-weight="600" font-family="Arial,sans-serif" font-size="24" text-anchor="end">9,795,403.17</text>
+<path d="M54 429H638" stroke="#526c74"/>
+<text x="54" y="482" fill="#ffd09d" font-weight="700" font-family="Arial,sans-serif" font-size="22" text-anchor="start">DGA minus e-GP</text>
+<text x="638" y="487" fill="#ffd09d" font-weight="400" font-family="Georgia,serif" font-size="40" text-anchor="end">85,926.83</text>
+<text x="704" y="260" fill="#fffaf1" font-weight="700" font-family="Arial,sans-serif" font-size="30" text-anchor="start">Ban Phue</text>
+<text x="1288" y="260" fill="#bdd2da" font-weight="500" font-family="Arial,sans-serif" font-size="17" text-anchor="end">THB</text>
+<path d="M704 277H1288" stroke="#526c74"/>
+<text x="704" y="310" fill="#86e2bf" font-weight="400" font-family="Arial,sans-serif" font-size="21" text-anchor="start">Award</text>
+<text x="1288" y="310" fill="#fffaf1" font-weight="600" font-family="Arial,sans-serif" font-size="24" text-anchor="end">14,195,000.00</text>
+<path d="M704 325H1288" stroke="#526c74"/>
+<text x="704" y="358" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="21" text-anchor="start">DGA contract</text>
+<text x="1288" y="358" fill="#fffaf1" font-weight="600" font-family="Arial,sans-serif" font-size="24" text-anchor="end">14,165,499.65</text>
+<path d="M704 373H1288" stroke="#526c74"/>
+<text x="704" y="406" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="21" text-anchor="start">e-GP contract</text>
+<text x="1288" y="406" fill="#fffaf1" font-weight="600" font-family="Arial,sans-serif" font-size="24" text-anchor="end">13,590,885.93</text>
+<path d="M704 429H1288" stroke="#526c74"/>
+<text x="704" y="482" fill="#ffd09d" font-weight="700" font-family="Arial,sans-serif" font-size="22" text-anchor="start">DGA minus e-GP</text>
+<text x="1288" y="487" fill="#ffd09d" font-weight="400" font-family="Georgia,serif" font-size="40" text-anchor="end">574,613.72</text>
+<path d="M54 533H1290" stroke="#526c74"/>
+<text x="54" y="578" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="23" text-anchor="start">A numerical match alone cannot show whether any work changed.</text>
+<text x="54" y="608" fill="#86e2bf" font-weight="400" font-family="Arial,sans-serif" font-size="19" text-anchor="start">Signed variations and measurement records are still needed.</text>
 </svg>
