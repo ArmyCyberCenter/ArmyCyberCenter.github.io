@@ -14,6 +14,27 @@ For the toner purchase, one of two names remains unknown. An exact project searc
 
 [Row map](./v15.14/archived_slots.csv) · [Roles and duplicates](./v15.14/archived_roles.csv) · [Search coverage](./v15.14/archive_coverage.csv) · [Filings](https://opendata.actai.co/dataset/ds_001_007) · [Qualification](https://opendata.actai.co/dataset/ds_001_005) · [Collection](https://opendata.actai.co/dataset/ds_001_004)
 
+## Additional archive checks · 27 December 2026
+
+An expanded search for the toner project returned no matching project key in three ACT Open Data collections. The last column is a check on another project that appears in all three collections.
+
+| Archive | CSV files checked | Toner rows | Ban Phue rows |
+|---|---:|---:|---:|
+| [Filings](https://opendata.actai.co/dataset/ds_001_007) | 5,130 | 0 | 2 |
+| [Qualification](https://opendata.actai.co/dataset/ds_001_005) | 5,024 | 0 | 2 |
+| [Offers](https://opendata.actai.co/dataset/ds_001_003) | 4,913 | 0 | 3 |
+
+All 15,067 CSVs in the three inventories were checked, reusing verified results for unchanged object generations. The filing row includes the earlier 5,130 files. To repeat the search, compare the full document_id as text against the public project number across all folders. Count raw rows separately for each collection. The counts cannot be summed to obtain a number of bidders. Ban Phue has three names in its embedded filing list, while its separate filing export contains two rows with neither names nor company keys. Missing rows cannot rule out a submission.
+
+### What would resolve the remaining questions?
+
+The [Comptroller General’s Department service catalogue](https://process5.gprocurement.go.th/egp-ogpc01-web/service-catalog/webservice-list) documents how the fields are organized. The examples describe the format. They supply no new project records.
+
+* **Filings.** The EGPAPI204 example on pages 18–19 has two tenderers and one bidding entry. Row position cannot identify who submitted a particular offer. A confirmed quotation and a successful filing need a shared receipt reference or an explicit cross-reference from the records custodian.
+* **Contracts.** EGPAPI303 pages 15–16 and 28–29 show old and new amounts under an amendment identifier. Match both the contract control and improveId before comparing valueType O and N. Verify the reason and effective date against the signed instrument. Keep delivery, acceptance and payment separate.
+
+This follow-up leaves the published version tables and previous counts unchanged. The offline snapshot verifier checks the release tables. A fresh archive search requires the source files.
+
 ## Where the contract amounts diverge
 
 Contract control number, local reference, signing date and seller identifier agree between the archived contract detail and section 7 of the printed e-GP report in four comparisons. The Phimai and Sa Kaeo amounts agree across the compared fields.
