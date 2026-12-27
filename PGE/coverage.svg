@@ -1,33 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="632" viewBox="0 0 1344 632" role="img" aria-labelledby="head desc"><title id="head">One project, three contracts, four entries</title><desc id="desc">DGA responses for two fiscal years share the same December entry. Three contracts appear across four entries.</desc><rect width="1344" height="632" fill="#102e39"/>
-<text x="52" y="48" fill="#86e2bf" font-weight="700" font-family="Arial,sans-serif" font-size="18" text-anchor="start">PGE    /    PUBLIC PROCUREMENT REVIEW</text>
-<text x="1290" y="48" fill="#bdd2da" font-weight="700" font-family="Arial,sans-serif" font-size="18" text-anchor="end">27 DEC 2026    /    v15.15</text>
-<path d="M52 73H1290" stroke="#506973" stroke-width="1.5"/>
-<text x="50" y="144" fill="#fffaf1" font-weight="400" font-family="Georgia,serif" font-size="55" text-anchor="start">One project, three contracts, four entries</text>
-<text x="54" y="194" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="24" text-anchor="start">The same December contract appears under two fiscal years in the government spending service.</text>
-<text x="53" y="286" fill="#bdd2da" font-weight="700" font-family="Arial,sans-serif" font-size="18" text-anchor="start">DGA</text>
-<text x="53" y="319" fill="#fffaf1" font-weight="700" font-family="Arial,sans-serif" font-size="26" text-anchor="start">FY 2563</text>
-<text x="53" y="400" fill="#bdd2da" font-weight="700" font-family="Arial,sans-serif" font-size="18" text-anchor="start">DGA</text>
-<text x="53" y="433" fill="#fffaf1" font-weight="700" font-family="Arial,sans-serif" font-size="26" text-anchor="start">FY 2564</text>
-<rect x="221" y="246" width="253" height="96" rx="8" fill="#d5eee7"/>
-<text x="240" y="279" fill="#143439" font-weight="400" font-family="Arial,sans-serif" font-size="18" text-anchor="start">2020-07-10</text>
-<text x="240" y="320" fill="#143439" font-weight="700" font-family="Arial,sans-serif" font-size="32" text-anchor="start">Contract A</text>
-<rect x="489" y="246" width="253" height="96" rx="8" fill="#d5eee7"/>
-<text x="508" y="279" fill="#143439" font-weight="400" font-family="Arial,sans-serif" font-size="18" text-anchor="start">2020-07-10</text>
-<text x="508" y="320" fill="#143439" font-weight="700" font-family="Arial,sans-serif" font-size="32" text-anchor="start">Contract B</text>
-<rect x="757" y="246" width="253" height="96" rx="8" fill="#ffdbb4"/>
-<text x="776" y="279" fill="#512e1d" font-weight="400" font-family="Arial,sans-serif" font-size="18" text-anchor="start">2020-12-16</text>
-<text x="776" y="320" fill="#512e1d" font-weight="700" font-family="Arial,sans-serif" font-size="32" text-anchor="start">Contract C</text>
-<rect x="757" y="360" width="253" height="96" rx="8" fill="#ffdbb4"/>
-<text x="776" y="393" fill="#512e1d" font-weight="400" font-family="Arial,sans-serif" font-size="18" text-anchor="start">2020-12-16</text>
-<text x="776" y="434" fill="#512e1d" font-weight="700" font-family="Arial,sans-serif" font-size="32" text-anchor="start">Contract C</text>
-<path d="M1040 294 H1054 V408 H1040 M1054 351 H1081" stroke="#ffd09d" fill="none" stroke-width="2"/>
-<text x="1097" y="328" fill="#ffd09d" font-weight="700" font-family="Arial,sans-serif" font-size="24" text-anchor="start">Same entry</text>
-<text x="1097" y="361" fill="#ffd09d" font-weight="700" font-family="Arial,sans-serif" font-size="24" text-anchor="start">Count once</text>
-<text x="1097" y="396" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="21" text-anchor="start">16 Dec 2020</text>
-<text x="221" y="413" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="22" text-anchor="start">No other entries in this response</text>
-<path d="M53 493H1290" stroke="#506973" stroke-width="1.5"/>
-<text x="53" y="537" fill="#86e2bf" font-weight="700" font-family="Arial,sans-serif" font-size="17" text-anchor="start">PROJECT 63027145391</text>
-<text x="53" y="585" fill="#fffaf1" font-weight="700" font-family="Arial,sans-serif" font-size="36" text-anchor="start">3 distinct contracts</text>
-<text x="514" y="540" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="22" text-anchor="start">The annual files separate the contracts by year.</text>
-<text x="514" y="582" fill="#bdd2da" font-weight="400" font-family="Arial,sans-serif" font-size="22" text-anchor="start">The service responses overlap on contract C.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="648" viewBox="0 0 1344 648" role="img" aria-labelledby="title desc"><title id="title">The year fits more often than the full date</title><desc id="desc">A 57-year shift matches both years in 201 of 206 comparison rows, but both full dates in only 64 rows. Original values are preserved.</desc>
+<rect x="0" y="0" width="1344" height="648" rx="0" fill="#102e39"/>
+<text x="55" y="48" fill="#88e4be" font-weight="700" font-family="Arial,sans-serif" font-size="18" text-anchor="start">PGE    /    PROCUREMENT DATA REVIEW</text>
+<text x="1289" y="48" fill="#bcd2d7" font-weight="700" font-family="Arial,sans-serif" font-size="18" text-anchor="end">27 DEC 2026    /    v15.16</text>
+<rect x="55" y="74" width="1234" height="1" rx="0" fill="#2b4a56"/>
+<text x="51" y="145" fill="#fffaf1" font-weight="400" font-family="Georgia,serif" font-size="54" text-anchor="start">When the year fits but the dates disagree</text>
+<text x="55" y="194" fill="#bcd2d7" font-weight="400" font-family="Arial,sans-serif" font-size="24" text-anchor="start">Adding 57 years matched both dates on one purchase. We tested the rule on 206 other rows.</text>
+<rect x="55" y="241" width="370" height="299" rx="12" fill="#193e49"/>
+<text x="83" y="285" fill="#88e4be" font-weight="700" font-family="Arial,sans-serif" font-size="18" text-anchor="start">BOTH DATES MATCH</text>
+<text x="80" y="374" fill="#fffaf1" font-weight="700" font-family="Arial,sans-serif" font-size="84" text-anchor="start">64</text>
+<text x="201" y="374" fill="#bcd2d7" font-weight="700" font-family="Arial,sans-serif" font-size="45" text-anchor="start">/ 206</text>
+<text x="83" y="431" fill="#88e4be" font-weight="700" font-family="Arial,sans-serif" font-size="38" text-anchor="start">31.1%</text>
+<text x="83" y="483" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="21" text-anchor="start">The signing date and end date</text>
+<text x="83" y="513" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="21" text-anchor="start">must both agree.</text>
+<text x="473" y="264" fill="#bcd2d7" font-weight="700" font-family="Arial,sans-serif" font-size="17" text-anchor="start">OUTCOME AFTER THE SHIFT</text>
+<text x="1287" y="264" fill="#bcd2d7" font-weight="700" font-family="Arial,sans-serif" font-size="17" text-anchor="end">ROWS</text>
+<text x="473" y="320" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="23" text-anchor="start">Both dates</text>
+<rect x="708" y="299" width="496" height="25" rx="4" fill="#2b4a56"/>
+<rect x="708" y="299" width="154.1" height="25" rx="4" fill="#88e4be"/>
+<text x="1287" y="321" fill="#fffaf1" font-weight="700" font-family="Arial,sans-serif" font-size="24" text-anchor="end">64</text>
+<text x="473" y="382" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="23" text-anchor="start">End date only</text>
+<rect x="708" y="361" width="496" height="25" rx="4" fill="#2b4a56"/>
+<rect x="708" y="361" width="305.79" height="25" rx="4" fill="#9abecf"/>
+<text x="1287" y="383" fill="#fffaf1" font-weight="700" font-family="Arial,sans-serif" font-size="24" text-anchor="end">127</text>
+<text x="473" y="444" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="23" text-anchor="start">Signing date only</text>
+<rect x="708" y="423" width="496" height="25" rx="4" fill="#2b4a56"/>
+<rect x="708" y="423" width="16.85" height="25" rx="4" fill="#ffd09c"/>
+<text x="1287" y="445" fill="#fffaf1" font-weight="700" font-family="Arial,sans-serif" font-size="24" text-anchor="end">7</text>
+<text x="473" y="506" fill="#fffaf1" font-weight="400" font-family="Arial,sans-serif" font-size="23" text-anchor="start">Neither date</text>
+<rect x="708" y="485" width="496" height="25" rx="4" fill="#2b4a56"/>
+<rect x="708" y="485" width="19.26" height="25" rx="4" fill="#e69367"/>
+<text x="1287" y="507" fill="#fffaf1" font-weight="700" font-family="Arial,sans-serif" font-size="24" text-anchor="end">8</text>
+<rect x="55" y="570" width="1234" height="1" rx="0" fill="#2b4a56"/>
+<text x="55" y="614" fill="#fffaf1" font-weight="700" font-family="Arial,sans-serif" font-size="23" text-anchor="start">A year-only check would have counted 201 matches.</text>
+<text x="1287" y="614" fill="#bcd2d7" font-weight="400" font-family="Arial,sans-serif" font-size="20" text-anchor="end">Source values preserved</text>
 </svg>
