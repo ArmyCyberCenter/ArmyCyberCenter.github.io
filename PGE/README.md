@@ -10,6 +10,8 @@
 
 [![The 45 observed overlaps stay fixed. The reference rises from 9.05 across all eligible projects to 39.04 with budget bands. At exact budgets the grouping forces 45.](./coverage.svg)](https://probing.you/PGE/v15.22/#review22)
 
+The chart uses a pale line for feasible counts, an amber mark for the shuffle average and a green dot for the observed count. At exact budgets the marks coincide. The display correction keeps the final tick on one line in both languages. The tables and calculations are unchanged.
+
 Of 695 Excise projects, 64 list only one entry. The remaining **631** can show both labels. Among these, 68 lists include PGE and 84 include B. We count each project once, including the one with two fiscal years. A label records a name match. The records cannot establish that every list is complete.
 
 Take one group of 20 service purchases by unit U1 in fiscal 2562. All used selection, listed three entries and fell in the same budget band. PGE appears on 16 lists. Only four lists lack PGE, so at least 13 of B’s 17 appearances must share a list with PGE. **We observe exactly 13.** The possible range is 13 to 16. Placing B on any 17 lists with equal probability gives an average of 16 × 17 ÷ 20, or 13.6.
