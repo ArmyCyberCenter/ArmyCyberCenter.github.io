@@ -1,34 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="648" viewBox="0 0 1344 648" role="img" aria-labelledby="title desc"><title id="title">Which tenders repeat the toner pattern?</title><desc id="desc">Two of 2,978 two-row comparisons repeat the blank positions. Both are construction tenders. None of 1,012 goods comparisons matches.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="648" viewBox="0 0 1344 648" role="img" aria-labelledby="title desc"><title id="title">The same difference, two different rates</title><desc id="desc">The reference exceeds the award by 50,000 for each service. The gap is 0.175% for tanker monitoring and 0.562% for diesel tracking.</desc>
 <rect x="0" y="0" width="1344" height="648" rx="0" fill="#102e39"/>
 <text x="54" y="49" font-size="20" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="start">PGE    /    PUBLIC PROCUREMENT RECORDS</text>
-<text x="1287" y="49" font-size="19" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="end">10,105 TENDERS BEFORE FILTERING    /    v15.27</text>
+<text x="1287" y="49" font-size="19" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="end">BUYER PRICING FORMS    /    v15.28</text>
 <rect x="54" y="71" width="1235" height="2" rx="0" fill="#365561"/>
-<text x="51" y="154" font-size="58" font-family="Georgia,serif" font-weight="400" fill="#fffaf1" text-anchor="start">Which tenders repeat the toner pattern?</text>
-<text x="55" y="211" font-size="26" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">First name blank on the filing list, second name blank on the qualification list.</text>
-<text x="55" y="274" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="start">TWO ROWS PER LIST</text>
-<text x="410" y="274" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="start">TENDERS WITH A BLANK ON BOTH LISTS</text>
-<text x="1285" y="274" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#ffd09c" text-anchor="end">SAME ORDER</text>
-<text x="55" y="332" font-size="29" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">All categories</text>
-<text x="55" y="364" font-size="21" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">2,978 tenders</text>
-<rect x="412" y="312" width="42" height="42" rx="21" fill="#ffd09c"/>
-<rect x="474" y="312" width="42" height="42" rx="21" fill="#ffd09c"/>
-<rect x="536" y="312" width="42" height="42" rx="6" fill="#69909A"/>
-<rect x="598" y="312" width="42" height="42" rx="6" fill="#69909A"/>
-<rect x="660" y="312" width="42" height="42" rx="6" fill="#69909A"/>
-<rect x="722" y="312" width="42" height="42" rx="6" fill="#69909A"/>
-<rect x="784" y="312" width="42" height="42" rx="6" fill="#69909A"/>
-<rect x="846" y="312" width="42" height="42" rx="6" fill="#69909A"/>
-<rect x="908" y="312" width="42" height="42" rx="6" fill="#69909A"/>
-<rect x="970" y="312" width="42" height="42" rx="6" fill="#69909A"/>
-<text x="1284" y="348" font-size="45" font-family="Arial,sans-serif" font-weight="700" fill="#ffd09c" text-anchor="end">2</text>
-<rect x="55" y="391" width="1230" height="1" rx="0" fill="#365561"/>
-<text x="55" y="440" font-size="29" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Goods only</text>
-<text x="55" y="472" font-size="21" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">1,012 tenders</text>
-<rect x="412" y="420" width="42" height="42" rx="6" fill="#69909A"/>
-<rect x="474" y="420" width="42" height="42" rx="6" fill="#69909A"/>
-<rect x="536" y="420" width="42" height="42" rx="6" fill="#69909A"/>
-<text x="1284" y="456" font-size="45" font-family="Arial,sans-serif" font-weight="700" fill="#ffd09c" text-anchor="end">0</text>
-<rect x="55" y="499" width="1230" height="1" rx="0" fill="#365561"/>
-<text x="54" y="559" font-size="34" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Both matches were construction tenders.</text>
-<text x="55" y="606" font-size="23" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">Each mark represents one tender with paired blanks. Circles show a matching order.</text>
+<text x="51" y="154" font-size="59" font-family="Georgia,serif" font-weight="400" fill="#fffaf1" text-anchor="start">The same difference, two different rates</text>
+<text x="55" y="211" font-size="25" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">Both awards were 50,000 below the reference on the pricing form. Amounts in Thai baht.</text>
+<text x="55" y="276" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="start">SERVICE</text>
+<text x="606" y="276" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="end">REFERENCE</text>
+<text x="884" y="276" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="end">AWARD</text>
+<text x="1285" y="276" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="end">DIFFERENCE AS % OF REFERENCE</text>
+<text x="55" y="344" font-size="28" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Tanker monitoring</text>
+<text x="55" y="375" font-size="20" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">12 months on form</text>
+<text x="606" y="348" font-size="30" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="end">28,500,000</text>
+<text x="884" y="348" font-size="30" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="end">28,450,000</text>
+<rect x="935" y="331" width="212" height="16" rx="5" fill="#365561"/>
+<rect x="935" y="331" width="61.99" height="16" rx="5" fill="#ffd09c"/>
+<text x="1285" y="349" font-size="30" font-family="Arial,sans-serif" font-weight="700" fill="#ffd09c" text-anchor="end">0.175%</text>
+<rect x="55" y="395" width="1230" height="1" rx="0" fill="#365561"/>
+<text x="55" y="452" font-size="28" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Diesel tracking</text>
+<text x="55" y="483" font-size="20" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">6 months on form</text>
+<text x="606" y="456" font-size="30" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="end">8,889,996</text>
+<text x="884" y="456" font-size="30" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="end">8,839,996</text>
+<rect x="935" y="439" width="212" height="16" rx="5" fill="#365561"/>
+<rect x="935" y="439" width="198.73" height="16" rx="5" fill="#ffd09c"/>
+<text x="1285" y="457" font-size="30" font-family="Arial,sans-serif" font-weight="700" fill="#ffd09c" text-anchor="end">0.562%</text>
+<rect x="55" y="503" width="1230" height="1" rx="0" fill="#365561"/>
+<text x="54" y="559" font-size="32" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">The March workbook uses the award itself as the reference.</text>
+<text x="55" y="606" font-size="23" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">The difference describes prices at two stages. It cannot establish how bidders acted.</text>
 </svg>

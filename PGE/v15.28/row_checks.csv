@@ -1,0 +1,8 @@
+case_ref,filings,priced,offer_order,same_position,selected_in_offers,selected_same_position
+Toner,2,1,0 1,0,no,unknown
+Sa_Kaeo,8,7,0 6 5 4 1 7 3 2,1,no,unknown
+C1,2,2,2 1,0,yes,no
+C2,3,3,3 1 2,0,yes,no
+C3,3,3,3 2 1,1,yes,no
+C4,6,6,6 4 1 3 2 5,0,yes,no
+C5,7,7,5 4 2 7 1 6 3,1,yes,no
