@@ -1,0 +1,16 @@
+id,filter,all_counts,all_differ,all_pass,equal,differ,singleton
+,pooled,124,10,91,84,7,
+,works,60,1,37,37,0,
+,goods,23,0,21,21,0,
+,service,40,9,33,26,7,
+,rent,1,0,0,0,0,
+62087576777,count,4,0,2,2,0,
+62087576777,count_first,0,0,0,0,0,
+62087576777,count_first_kind,0,0,0,0,0,
+62087576777,count_first_unit,0,0,0,0,0,
+62087576777,count_first_year,0,0,0,0,0,
+66037298094,count,47,4,42,39,3,
+66037298094,count_first,34,3,30,28,2,
+66037298094,count_first_kind,11,0,10,10,0,
+66037298094,count_first_unit,10,0,9,9,0,
+66037298094,count_first_year,1,0,1,1,0,65087304870
