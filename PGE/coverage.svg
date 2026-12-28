@@ -1,28 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="648" viewBox="0 0 1344 648" role="img" aria-labelledby="title desc"><title id="title">Two months, one possible explanation</title><desc id="desc">The August credit equals one housing bid security plus one modeled contract security. The September debit equals the bid security alone.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="648" viewBox="0 0 1344 648" role="img" aria-labelledby="title desc"><title id="title">The winning offer was on the second row</title><desc id="desc">Order 118. The seller was listed first in the monthly workbook, where the offer was malformed. The official e-GP result gives 76,600,000 on row two.</desc>
 <rect x="0" y="0" width="1344" height="648" rx="0" fill="#102e39"/>
 <text x="54" y="49" font-size="20" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="start">PGE    /    PUBLIC PROCUREMENT RECORDS</text>
-<text x="1287" y="49" font-size="19" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="end">UDON    /    GUARANTEES    /    v15.29</text>
+<text x="1287" y="49" font-size="19" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="end">ORDER 118    /    v15.30</text>
 <rect x="54" y="71" width="1235" height="2" rx="0" fill="#365561"/>
-<text x="51" y="151" font-size="61" font-family="Georgia,serif" font-weight="400" fill="#fffaf1" text-anchor="start">Two months, one possible explanation</text>
-<text x="55" y="206" font-size="25" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">A separate housing tender fits both entries in the office accounts. Amounts in Thai baht.</text>
-<text x="55" y="288" font-size="24" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">August 2026</text>
-<text x="55" y="319" font-size="19" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">Recorded credit</text>
-<rect x="295" y="262" width="771" height="70" rx="7" fill="#365561"/>
-<rect x="295" y="262" width="399" height="70" rx="5" fill="#88e4be"/>
-<text x="494.5" y="290" font-size="15" font-family="Arial,sans-serif" font-weight="700" fill="#102e39" text-anchor="middle">BID SECURITY</text>
-<text x="494.5" y="316" font-size="23" font-family="Arial,sans-serif" font-weight="700" fill="#102e39" text-anchor="middle">1,416,300</text>
-<rect x="697" y="262" width="369" height="70" rx="5" fill="#ffd09c"/>
-<text x="880.0" y="290" font-size="15" font-family="Arial,sans-serif" font-weight="700" fill="#102e39" text-anchor="middle">5% OF THE AWARD</text>
-<text x="880.0" y="316" font-size="23" font-family="Arial,sans-serif" font-weight="700" fill="#102e39" text-anchor="middle">1,319,500</text>
-<text x="1287" y="308" font-size="36" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="end">2,735,800</text>
-<text x="55" y="411" font-size="24" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">September 2026</text>
-<text x="55" y="442" font-size="19" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">Recorded debit</text>
-<rect x="295" y="385" width="771" height="70" rx="7" fill="#365561"/>
-<rect x="295" y="385" width="399" height="70" rx="5" fill="#88e4be"/>
-<text x="494.5" y="413" font-size="15" font-family="Arial,sans-serif" font-weight="700" fill="#102e39" text-anchor="middle">BID SECURITY</text>
-<text x="494.5" y="439" font-size="23" font-family="Arial,sans-serif" font-weight="700" fill="#102e39" text-anchor="middle">1,416,300</text>
-<text x="1287" y="431" font-size="36" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="end">1,416,300</text>
-<rect x="55" y="495" width="1230" height="1" rx="0" fill="#365561"/>
-<text x="55" y="550" font-size="31" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">The journal would need a project reference to confirm the match.</text>
-<text x="55" y="604" font-size="22" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">This scenario assumes both securities were posted in August and the bid security returned in September.</text>
+<text x="52" y="151" font-size="57" font-family="Georgia,serif" font-weight="400" fill="#fffaf1" text-anchor="start">The winning offer was on the second row</text>
+<text x="55" y="206" font-size="25" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">Matching bidder labels across the two sources reverses their displayed positions.</text>
+<text x="55" y="270" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="start">SEPTEMBER WORKBOOK   /   G9</text>
+<text x="848" y="270" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="start">OFFICIAL e-GP RESULT   /   BAHT</text>
+<rect x="55" y="298" width="441" height="81" rx="6" fill="#ffd09c"/>
+<text x="73" y="345" font-size="17" font-family="Arial,sans-serif" font-weight="700" fill="#102e39" text-anchor="start">1   SELLER</text>
+<text x="475" y="351" font-size="33" font-family="Arial,sans-serif" font-weight="700" fill="#102e39" text-anchor="end">76,6000,000</text>
+<rect x="55" y="403" width="441" height="81" rx="6" fill="#2A4D57"/>
+<text x="73" y="450" font-size="17" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">2</text>
+<text x="475" y="456" font-size="33" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="end">76,730,000</text>
+<rect x="848" y="298" width="441" height="81" rx="6" fill="#2A4D57"/>
+<text x="866" y="345" font-size="17" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">1</text>
+<text x="1268" y="351" font-size="33" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="end">76,730,000</text>
+<rect x="848" y="403" width="441" height="81" rx="6" fill="#ffd09c"/>
+<text x="866" y="450" font-size="17" font-family="Arial,sans-serif" font-weight="700" fill="#102e39" text-anchor="start">2   SELLER</text>
+<text x="1268" y="456" font-size="33" font-family="Arial,sans-serif" font-weight="700" fill="#102e39" text-anchor="end">76,600,000</text>
+<path d="M505 443 C655 443, 688 338, 836 338" stroke="#102e39" stroke-width="13" fill="none"/>
+<path d="M505 443 C655 443, 688 338, 836 338" stroke="#bcd2d7" stroke-width="5" fill="none"/>
+<path d="M838 338 l-16 -9 v18z" fill="#bcd2d7"/>
+<path d="M505 338 C655 338, 688 443, 836 443" stroke="#102e39" stroke-width="13" fill="none"/>
+<path d="M505 338 C655 338, 688 443, 836 443" stroke="#ffd09c" stroke-width="5" fill="none"/>
+<path d="M838 443 l-16 -9 v18z" fill="#ffd09c"/>
+<rect x="54" y="506" width="1235" height="1" rx="0" fill="#365561"/>
+<text x="54" y="556" font-size="31" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">The workbook entry is preserved exactly as printed.</text>
+<text x="55" y="605" font-size="23" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">The separate agreement cell and award notice both confirm the 76,600,000 total.</text>
 </svg>
