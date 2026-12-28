@@ -1,47 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="648" viewBox="0 0 1344 648" role="img" aria-labelledby="title desc"><title id="title">The same 45 overlaps, four comparisons</title><desc id="desc">The two supplier labels appear on the same 45 lists in every comparison. The mean under shuffling rises from 9.05 to 39.04 as we add controls. With exact budgets the count is fixed, leaving no variation.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="648" viewBox="0 0 1344 648" role="img" aria-labelledby="title desc"><title id="title">Which date sets the appeal procedure?</title><desc id="desc">Excise tender 35 · FY 2569. Check whether a qualifying draft or invitation was published before the October transition. The bid deadline and award date do not determine the route.</desc>
 <rect x="0" y="0" width="1344" height="648" rx="0" fill="#102e39"/>
-<text x="54" y="47" font-size="20" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="start">PGE    /    PROCUREMENT RECORDS</text>
-<text x="1288" y="47" font-size="19" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="end">695 PROJECTS    /    631 MULTI-ENTRY LISTS    /    v15.22</text>
-<rect x="54" y="72" width="1235" height="2" rx="0" fill="#365561"/>
-<text x="51" y="151" font-size="62" font-family="Georgia,serif" font-weight="400" fill="#fffaf1" text-anchor="start">The same 45 overlaps, four comparisons</text>
-<text x="55" y="205" font-size="26" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">Match method, buying unit, type, list size and year before adding budget controls.</text>
-<text x="55" y="274" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="start">PROJECT GROUPS</text>
-<text x="452" y="274" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="end">SHUFFLE MEAN</text>
-<text x="535" y="274" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="middle">0</text>
-<text x="895" y="274" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="middle">45 OBSERVED</text>
-<text x="1095" y="274" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="middle">70</text>
-<text x="1285" y="274" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="end">VARIABLE¹</text>
-<rect x="54" y="295" width="1235" height="1" rx="0" fill="#365561"/>
-<rect x="894" y="301" width="2" height="214" rx="0" fill="#88e4be"/>
-<text x="55" y="332" font-size="22" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">All eligible lists</text>
-<text x="451" y="333" font-size="25" font-family="Arial,sans-serif" font-weight="700" fill="#ffd09c" text-anchor="end">9.05</text>
-<rect x="535" y="321" width="560" height="8" rx="3" fill="#365561"/>
-<rect x="535" y="320" width="544" height="10" rx="3" fill="#bcd2d7"/>
-<rect x="604.42" y="309" width="6" height="32" rx="1" fill="#ffd09c"/>
-<circle cx="895" cy="325" r="10" fill="#88e4be" stroke="#102e39" stroke-width="3"/>
-<text x="1285" y="333" font-size="23" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="end">631 / 631</text>
-<text x="55" y="387" font-size="22" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Five matching fields</text>
-<text x="451" y="388" font-size="25" font-family="Arial,sans-serif" font-weight="700" fill="#ffd09c" text-anchor="end">24.46</text>
-<rect x="535" y="376" width="560" height="8" rx="3" fill="#365561"/>
-<rect x="607" y="375" width="368" height="10" rx="3" fill="#bcd2d7"/>
-<rect x="727.66" y="364" width="6" height="32" rx="1" fill="#ffd09c"/>
-<circle cx="895" cy="380" r="10" fill="#88e4be" stroke="#102e39" stroke-width="3"/>
-<text x="1285" y="388" font-size="23" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="end">232 / 631</text>
-<text x="55" y="442" font-size="22" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Add budget bands</text>
-<text x="451" y="443" font-size="25" font-family="Arial,sans-serif" font-weight="700" fill="#ffd09c" text-anchor="end">39.04</text>
-<rect x="535" y="431" width="560" height="8" rx="3" fill="#365561"/>
-<rect x="775" y="430" width="176" height="10" rx="3" fill="#bcd2d7"/>
-<rect x="844.33" y="419" width="6" height="32" rx="1" fill="#ffd09c"/>
-<circle cx="895" cy="435" r="10" fill="#88e4be" stroke="#102e39" stroke-width="3"/>
-<text x="1285" y="443" font-size="23" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="end">79 / 631</text>
-<text x="55" y="497" font-size="22" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Exact budget</text>
-<text x="451" y="498" font-size="25" font-family="Arial,sans-serif" font-weight="700" fill="#ffd09c" text-anchor="end">45.00</text>
-<rect x="535" y="486" width="560" height="8" rx="3" fill="#365561"/>
-<rect x="895" y="485" width="1" height="10" rx="3" fill="#bcd2d7"/>
-<rect x="892.0" y="474" width="6" height="32" rx="1" fill="#ffd09c"/>
-<circle cx="895" cy="490" r="10" fill="#88e4be" stroke="#102e39" stroke-width="3"/>
-<text x="1285" y="498" font-size="23" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="end">0 / 631</text>
-<rect x="54" y="530" width="1235" height="1" rx="0" fill="#365561"/>
-<text x="54" y="576" font-size="29" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">At exact budgets, the grouping itself forces all 45 overlaps.</text>
-<text x="54" y="615" font-size="22" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">¹ Projects in groups where overlap can change. The pale line shows the feasible range.</text>
+<text x="55" y="48" font-size="20" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="start">PGE   /   PROCUREMENT RECORDS</text>
+<text x="1288" y="48" font-size="19" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="end">EXCISE     /     E-BID  35 · FY 2569     /     v15.23</text>
+<rect x="54" y="73" width="1235" height="2" rx="0" fill="#365561"/>
+<text x="51" y="155" font-size="62" font-family="Georgia,serif" font-weight="400" fill="#fffaf1" text-anchor="start">Which date sets the appeal procedure?</text>
+<text x="55" y="211" font-size="28" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">One tender, four dates in 2026. The award came after the rules changed.</text>
+<rect x="55" y="294" width="1230" height="3" rx="0" fill="#365561"/>
+<circle cx="65" cy="295" r="11" fill="#88e4be"/>
+<text x="59" y="375" font-size="50" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">29 Sep</text>
+<text x="60" y="420" font-size="26" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="start">Invitation</text>
+<text x="60" y="456" font-size="22" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">Date on notice</text>
+<rect x="363" y="284" width="22" height="22" rx="2" fill="#ffd09c"/>
+<text x="368" y="375" font-size="50" font-family="Arial,sans-serif" font-weight="700" fill="#ffd09c" text-anchor="start">01 Oct</text>
+<text x="369" y="420" font-size="26" font-family="Arial,sans-serif" font-weight="700" fill="#ffd09c" text-anchor="start">Circular W715</text>
+<text x="369" y="456" font-size="22" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">Appeals transition</text>
+<circle cx="683" cy="295" r="11" fill="#88e4be"/>
+<text x="677" y="375" font-size="50" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">20 Oct</text>
+<text x="678" y="420" font-size="26" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="start">Offers due</text>
+<text x="678" y="456" font-size="22" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">Scheduled deadline</text>
+<circle cx="992" cy="295" r="11" fill="#88e4be"/>
+<text x="986" y="375" font-size="50" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">11 Nov</text>
+<text x="987" y="420" font-size="26" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="start">Award</text>
+<text x="987" y="456" font-size="22" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">Date on notice</text>
+<rect x="55" y="509" width="1233" height="1" rx="0" fill="#365561"/>
+<text x="54" y="564" font-size="32" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Check the e-GP publication record first.</text>
+<text x="55" y="611" font-size="23" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">A qualifying earlier publication preserves the earlier procedure. The agency listing alone cannot confirm it.</text>
 </svg>

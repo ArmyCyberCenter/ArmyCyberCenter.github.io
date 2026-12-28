@@ -1,14 +1,114 @@
 # PGE · Public procurement records
 
-[Thai and English report](https://probing.you/PGE/v15.22/) · [Compare bidder lists](https://probing.you/PGE/v15.22/#review22) · [Read the toner survey](https://probing.you/PGE/v15.22/#toner22) · [Test posting dates](https://probing.you/PGE/v15.22/#posting22) · [Compare two workbook rows](https://probing.you/PGE/v15.22/#review21)
+[Thai and English report](https://probing.you/PGE/v15.23/) · [Which rules apply?](https://probing.you/PGE/v15.23/#review23) · [Read the Excise notices](https://probing.you/PGE/v15.23/#notices23) · [Check the balances](https://probing.you/PGE/v15.23/#balance23)
+
+[Compare bidder lists](https://probing.you/PGE/v15.23/#review22) · [Read the toner survey](https://probing.you/PGE/v15.23/#toner22) · [Test posting dates](https://probing.you/PGE/v15.23/#posting22) · [Compare two workbook rows](https://probing.you/PGE/v15.23/#review21)
+
+## What changed in v15.23 · 28 December 2026
+
+### Which date puts a purchase under the new procedure?
+
+**Excise electronic bid 35 of fiscal year 2569 spans two fiscal years.** The [department’s index](https://excise.go.th/excise2017/NEWS/BID_NEWS/AUCTION_NEWS/index.htm) lists a consultation draft on 21 September 2026. The [notice](https://excise.go.th/cs/groups/public/documents/document/dwnt/njcw/~edisp/uatucm670515.pdf) is dated 29 September, the [terms](https://excise.go.th/cs/groups/public/documents/document/dwnt/njcw/~edisp/uatucm670516.pdf#page=7) set 20 October for offers and the [award](https://excise.go.th/cs/groups/public/documents/document/dwnt/njc2/~edisp/uatucm676801.pdf) is dated 11 November.
+
+The earlier appeals procedure would continue if the qualifying draft or notice and invitation documents appeared in e-GP, Thailand’s electronic procurement system, before 1 October. Neither the department index nor the dated notice proves that publication. A deadline cannot identify filers. An award cannot date a call to sign.
+
+A separate [ACT archive](https://actai.co/) check linked the draft and final packages by project and subject. Only the final document shows the tender number. Both contain the same terms-of-reference attachment and already specify 120 days of bid validity. The generated tender documents carry September creation dates, 21 and 29 respectively. The archive reports 29 September for the announcement. File creation and a mirror date cannot authenticate the e-GP publication time.
+
+[![35 · FY 2569 crossed 1 October between its 29 September notice and 20 October offer deadline. The award followed on 11 November.](./coverage.svg)](https://probing.you/PGE/v15.23/#review23)
+
+### What should every Excise unit check?
+
+Amounts are in Thai baht. Fiscal year 2570 began on 1 October 2026. Check each method, legal ground and event separately. This process review makes no ruling on any supplier or unit.
+
+**Filing by selection (คัดเลือก) or the specific method (เฉพาะเจาะจง).** The procurement interpretation committee (กวจ) signed [กค (กวจ) 0405.4/ว 714](https://sub.led.go.th/financial/p/2815/) on 16 September. Sections 4 and 5 make 1 October the transition across agencies subject to Thailand’s 2017 procurement Act. An invitation letter already sent under the earlier procedure keeps that procedure. Electronic bidding follows its own filing rules.
+
+For Excise, the earlier procedure could already be electronic. [ว 299, pages 1–2](./v15.23/instruments.csv) describes a Ministry of Finance pilot under ว 196 from 1 April **2025** for selection and specific procurement over 500,000. The next phase began on 5 May **2026** under ว 299. Its carryover test asks whether both invitation and filing had already occurred. ว 714 replaced ว 299 on 1 October.
+
+See the [signed text, pages 2–3](https://sub.led.go.th/financial/wp-content/uploads/2026/09/ว-714-16-กันยายน-2569-แนวทางปฏิบัติการยื่นข้อเสน.pdf#page=2), §5.2. Check any individual waiver and these exclusions.
+
+* Selection under §56 paragraph one (1)(ฉ), specific procurement under (2)(ข), (ช) and the (ซ) cases in ministerial regulation clauses 2(3) and 2(7), and Chapters 7–8 on consultancy and construction design or supervision.
+* §5.2.2(2) concerns specific procurement under §56 paragraph one (2)(ค). §5.2.2(3) concerns overseas agencies or overseas activity using selection or specific procurement under §56 paragraph three. Both require a bidder incorporated abroad without a representative in Thailand or a non-Thai individual.
+
+1. **Before inviting.** Keep the scope, reference price, approval and invitation list. For selection, invite at least three qualified suppliers unless fewer qualify. Check shared interests. The minimum concerns invitations. Fewer filings alone cannot establish a breach. For the covered specific method, invite one qualified supplier to offer or negotiate.
+2. **At filing.** Use e-GP for invitations, submissions and receipt. Keep original filings. For selection, choose one system-time window (09:00–12:00, 13:00–16:00 or 08:30–16:30). Each invitee may submit once. Record actual filers separately. Check any expressly permitted later samples or documents against the stated conditions.
+3. **At review.** Preserve opening records and each original price. Record shared-interest checks, qualifications, scores, reasons, any negotiation and revised quotation separately. Compare the committee report with approval, publication and notification to bidders. See the attached manual §§2.1.4–2.1.8 and 2.2.4–2.2.8.
+
+**Appeals for covered electronic bids and selection.** [กวจ ว 715](https://www.moc.go.th/file/get/1.202609173685bac9cbc5397c0ee736f255f2bad5092318.pdf#page=3), also signed 16 September, replaces ว 298 from 1 October. The May 2026 expansion covered Finance Ministry agencies. Check the pilot record for earlier projects. Under §5.2, any earlier publication of a consultation draft, publication of the notice and invitation documents, or issue of an invitation letter preserves the earlier process. Check §5.3 exclusions and [กอร ว 753](https://acr.cgd.go.th/th/laws/22580) of 30 September for the forms. It points to ว 209 for appeals in excluded cases.
+
+Under the new procedure the bidder has seven working days from publication of the result on the Comptroller General’s Department (CGD) network. Complete อธ 1 in e-GP by 16:30 system time on the last day. Only a CGD-announced final-day appeal outage permits direct written or email filing by the same deadline. The agency receipt stamp controls for paper. The agency has a separate seven working days from receipt to decide. If it disagrees in whole or part, it sends อธ 2 and supporting documents through e-GP.
+
+The [81 scenarios](./v15.23/event_routes.csv) test these two procedures separately. In case 31, a qualifying consultation before 1 October and a selection invitation on or after it give the new filing process and the earlier appeals process. Check exclusions independently for each circular. In case 33, missing draft history leaves the appeals process open.
+
+**Offer validity and the call to sign.** The [signed ว 777](https://www.moc.go.th/file/get/1.202610083f64fdd62317ab7342d25c16beb8068f153721.pdf) dated 8 October gives 0405.4. The [Ministry of Commerce listing](https://www.moc.go.th/th/content/category/detail/id/36/iid/10577) gives 0405.2. The letter covers Chapters 6–8 and gives no separate 1 October start or standard number of days. Set a period suited to the plan. For selection and specific procurement check both the invitation or terms and the quotation wording.
+
+Call the winner in writing to sign within validity. If more time is needed, ask all bidders in writing before expiry and require replies within validity. Silence or refusal leaves the original period intact. Under §2.3 a winner or next-ranked bidder called after expiry who declines to sign is released from that obligation. That refusal alone cannot support a default designation under §109 paragraph one (1). Check any bid-security return request separately.
+
+### What do the later notices show?
+
+* All four [sampled electronic tenders](./v15.23/excise_notices.csv) specify at least 120 days from the offer date. That includes 35 · FY 2569, which predates ว 777. [12 · FY 2570](https://excise.go.th/cs/groups/public/documents/document/dwnt/njgw/~edisp/uatucm680883.pdf#page=7) and [20 · FY 2570](https://excise.go.th/cs/groups/public/documents/document/dwnt/njg1/~edisp/uatucm685244.pdf#page=7) give 120 and 240 days for delivery respectively, counting from the day after signing. Their offer deadlines, 11 and 8 January 2027 respectively, were still ahead at review. Clause 4.8 of 20 · FY 2570 calls for shared-interest and competition checks. Their outcome is unknown.
+* Selection awards cover stamp printing (95,158,800) and water systems (2,400,000). Specific-method awards cover a vehicle lease (3,055,600) and digital authentication (480,000). The stamp award is dated 12 November and listed on 13 November. These awards leave the budget, invitation date, statutory basis, filing channel and unsuccessful bidders unverified.
+
+### What else changes the review?
+
+The [circular register](./v15.23/instruments.csv) gives issuers (KWC means กวจ), dates, pages, links and hashes. Blank start dates mean no separate date recorded. Coverage through 28 December may be incomplete.
+
+* **Starting work.** For qualifying continuous leases or services, ว 630 allows retroactive effect under its conditions. Check selection and authorization before year-end, the reason signing could not occur on time and actual commencement. For services by individuals, ว 727 addresses deliverables, independence, acceptance and specific penalty and security exceptions.
+* **Choosing a method.** CGD ว 739 adds vehicles to the e-market catalogue. It cannot classify a lease. Under the voluntary ว 831 green route, check suitability, the Pollution Control Department list and supplier count. Eligible purchases may use the specific method with one seller or selection with two or more. Open invitation remains possible. Green materials alone cannot justify restricting a works or service purchase.
+* **Termination and relief.** After termination under §103 paragraph one (2)–(4), ว 755 separates security, usable work, unfinished scope, replacement procurement and actual damages. A price gap proves none of these. [ว 1005, attachment pages 2–3](https://yst.cgd.go.th/th/circulars/28296), signed 9 December, withdrew ว 242 from 14 December. Earlier notifications may still support review for penalty relief or extensions. Preserve the notification and evidence.
+* **Publication.** CGD ว 966 describes project CSVs, supplier searches, statistics and the Data Gateway. The old web service ends on 30 September 2027. Public data access cannot guarantee a complete roster or a key connecting a filing to an offer.
+
+### How many historical records cross 1 October?
+
+All [713 contract lines](./v15.23/service_contracts.csv) show signing by 30 September 2026. **45 lines on 41 projects** show a scheduled finish on or after 1 October. Only one of these projects, an electronic bid, also has both PGE and B on its list. The **45 shared lists** in v15.22 cover all dates.
+
+By [signing date](./v15.23/calendar_windows.csv), 37 selection projects fall between 1 April 2025 and 4 May 2026, one with both labels. Two more fall between 5 May and 30 September 2026, neither with both. Scheduled finishes cannot establish performance.
+
+The [cumulative sets](./v15.23/comparison_sets.csv) keep each project’s earliest signing and full year label. Both names occur on 43 of 535 eligible lists before 1 April 2025, 44 of 605 before 5 May 2026 and 45 of 631 overall. Signing dates cannot identify the procedure or measure the October change.
+
+### Can an award fill in a missing offer?
+
+The file hashes in the [source register](./v15.23/instruments.csv) and manual table refer to the reviewed PDFs, including where the link opens an agency page. The CGD [goods manual](./v15.23/goods_manual.csv), revised 10 April 2023, shows filing documents and evaluation summaries on PDF pages 94–96. [The manual on page 110](https://infocenter.oic.go.th/cgd_mdh/topic-detail.php?conid=5786766) gives equal offered and agreed prices in separate columns.
+
+In complete single-lot electronic bids with at least two filings, hide the marked offer. Keep cases where the agreed price falls below every remaining offer, as in both open cases. In [124 such comparisons](./v15.23/filing_controls.csv), **ten marked prices differ from the agreed price**. Among 91 cases with equal filed and passed counts, seven differ, all for services.
+
+* **Sa Kaeo.** Two comparisons have eight filings and eight passes. The selected filers were fifth and seventh. Neither tests the idea that the blank first row represents the selected offer. The 2023 goods manual cannot establish how this 2019 works tender operated.
+* **Toner.** Of 42 comparisons with two filings and two passes, 30 selected the first filer. Two of those 30 prices differ, both for services. Restrict those 30 to goods and ten remain. Nine also match the buying unit. Only one also matches the fiscal year. Its offer was filed on 3 October 2022, before the manual revision. The toner filing on 10 May 2023 came after it. A shared interface remains unverified.
+
+Both cases still need an original receipt linking a filing to its offer and opening record. Matching a name, a position or an amount cannot supply that link.
+
+### Could a single shared credit change the Bua Yai result?
+
+The earlier test assigned all Khorat investment credits to Phimai. Now allow part of [January 2019’s credit](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/mzm3/~edisp/uatucm337154.xls) to cover other activity. Extend the credit window through September 2019 and require it to cover every Phimai stage. Keep stages whole and allow up to one month for a credit.
+
+The four accounts together rose 16,127,884.17 from October 2018 opening to October 2019 closing. Subtracting 6,332,481.00 in investment credits leaves the printed Bua Yai amount. Each satang assigned outside Phimai raises the modelled Bua Yai total and lowers Phimai’s by one satang.
+
+| January credit outside Phimai (THB) | Bua Yai total (THB) | Phimai total (THB) |
+|---:|---:|---:|
+| 0.00 | 9,795,403.17 (print) | 6,332,481.00 |
+| 85,926.83 | 9,881,330.00 (DGA) | 6,246,554.17 |
+| 254,670.00 | 10,050,073.17 (upper bound) | 6,077,811.00 |
+
+The upper bound comes from 37 earlier allocation cases. The [monthly schedule](./v15.23/credit_share.csv) admits all **25,467,001** satang values between the endpoints. The DGA example puts Phimai 85,926.83 below its published figure. It also pools [two December lines](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/mzm3/~edisp/uatucm337156.xls) that separately support the printed split. Fixing Phimai’s figure or keeping those lines project-specific rules out that example. The ledger lacks project keys.
+
+### Can the same balances support different reductions at Ban Phue?
+
+Fix the October 2021 opening and September 2022 closing. At each internal boundary, try the closing or next opening with or without signed clearing. Use each draft stage once, last stage last, with at most two reduced groups. Of [384 distinct balance sequences](./v15.23/boundary_tests.csv), twelve fit. With different stage assignments they yield 16 schedules. Using only closings leaves none.
+
+[Cases 9 and 10](./v15.23/boundary_paths.csv) use identical balances. Swapping an 18% and a 22% share between the opening and June changes the amount after the first reduction from 14,165,499.65 (DGA) to 13,597,699.65. Both already use the printed final amount as an input.
+
+Assume 10% retention and allow a credit in the same or following month. All 16 schedules fit if monthly increases may split. Eight fit if each increase must stay together, all eight matching DGA after the first reduction. Neither case 9 nor case 10 survives that restriction. The records cannot establish retention, timing or which project received a credit.
+
+**All four cases remain open.** The construction cases need signed changes, executed stage terms and project records that connect acceptance to postings, reversals and settlement. These comparisons cannot establish payment, loss or coordination.
 
 ## What changed in v15.22 · 28 December 2026
+
+The following sections summarize the [v15.22 report](https://probing.you/PGE/v15.22/) and earlier work. The previous guide is `PGE/README.md` at commit `35b1fcd483d8c3856e1a22247b01972f99222d21`. Table links open the same data in v15.23.
 
 ### How much overlap do the list counts already imply?
 
 **PGE and B appear together on 45 bidder lists, all from one buying unit.** Selection accounts for 41 of those lists and electronic bidding for four. The observed count stays at 45 as we change which projects we compare. The room for a different result shrinks.
 
-[![The 45 observed overlaps stay fixed. The reference rises from 9.05 across all eligible projects to 39.04 with budget bands. At exact budgets the grouping forces 45.](./coverage.svg)](https://probing.you/PGE/v15.22/#review22)
+[See the v15.22 chart](https://probing.you/PGE/v15.22/#review22) · The 45 observed overlaps stay fixed. The reference rises from 9.05 across all eligible projects to 39.04 with budget bands. At exact budgets the grouping forces 45.
 
 The chart uses a pale line for feasible counts, an amber mark for the shuffle average and a green dot for the observed count. At exact budgets the marks coincide. The display correction keeps the final tick on one line in both languages. The tables and calculations are unchanged.
 
@@ -34,13 +134,13 @@ We tried 16 starting thresholds from one million to one million nine hundred thi
 
 The reference ranges from **36.3048 to 39.0571** overall, 33.1381 to 35.3190 for selection and 2.8333 to 4.0000 for electronic bidding. These are descriptive comparisons. Uniform rearrangement assumes every placement within a cell is equally available. We lack evidence that suppliers faced those choices. The exercise gives no significance test or inference about conduct.
 
-Join [grouping inputs](./v15.22/overlap_inputs.csv) to the [bidder lists](./v15.22/benchmark.csv) on `id`. Keep the full fiscal year label. In the [seven grouping rules](./v15.22/overlap_checks.csv) and [16 threshold tests](./v15.22/overlap_stress.csv), divide `reference_1e4` by 10,000. SEL denotes selection and EB denotes electronic bidding.
+Join [grouping inputs](./v15.23/overlap_inputs.csv) to the [bidder lists](./v15.23/benchmark.csv) on `id`. Keep the full fiscal year label. In the [seven grouping rules](./v15.23/overlap_checks.csv) and [16 threshold tests](./v15.23/overlap_stress.csv), divide `reference_1e4` by 10,000. SEL denotes selection and EB denotes electronic bidding.
 
 ### Does the toner survey give a unique price per box?
 
 Open [page 2 of the Excise reference form](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/ndkw/~edisp/uatucm490003.pdf#page=2), section 5.2. **Item 3 prints the same amount twice beside one quantity. Item 4 gives a higher amount in words than in digits.** Count the pink line once and keep both readings of yellow. Using words moves the second quotation above the third. The first quotation still gives the lowest total and matches the reference amount. The form leaves the calculation rule unstated.
 
-The [12 survey lines](./v15.22/survey_lines.csv) cover three quotations, each with 700 black boxes and 650 each of cyan, pink and yellow. A, B and C here refer to sections 5.1, 5.2 and 5.3. They carry no bidder identity. The tender’s wording rule concerns a proposed bid total. It leaves the survey line unresolved.
+The [12 survey lines](./v15.23/survey_lines.csv) cover three quotations, each with 700 black boxes and 650 each of cyan, pink and yellow. A, B and C here refer to sections 5.1, 5.2 and 5.3. They carry no bidder identity. The tender’s wording rule concerns a proposed bid total. It leaves the survey line unresolved.
 
 Start with the first quotation. Keep the quantities fixed and allow each price per box to stay the same or fall. How many combinations reach the award or the one visible offer?
 
@@ -51,11 +151,11 @@ Start with the first quotation. Keep the quantities fixed and allow each price p
 | Single satang, three colours equal | 64 | 55 |
 | Single satang, colours independent | 230,307,424 | 146,075,380 |
 
-The [eight price models](./v15.22/price_models.csv) treat black separately throughout. Zero means the target is unreachable under that rule. The single solution depends on both restrictions. Recovering the original survey requires the quotation or an authenticated correction. These calculations cannot recover a missing bid.
+The [eight price models](./v15.23/price_models.csv) treat black separately throughout. Zero means the target is unreachable under that rule. The single solution depends on both restrictions. Recovering the original survey requires the quotation or an authenticated correction. These calculations cannot recover a missing bid.
 
 ### Can posting dates distinguish the construction totals?
 
-We compared earlier month-end schedules with October through August credits to an office investment-budget revenue account. The [54 timing tests](./v15.22/amount_timing.csv) allow a credit in the recognition month or up to one or two months later. The table counts distinct amounts still possible by August with a two-month limit.
+We compared earlier month-end schedules with October through August credits to an office investment-budget revenue account. The [54 timing tests](./v15.23/amount_timing.csv) allow a credit in the recognition month or up to one or two months later. The table counts distinct amounts still possible by August with a two-month limit.
 
 | Amount compared | Split at any satang | Keep draft stages whole | Keep each increase whole |
 |---|---:|---:|---:|
@@ -67,257 +167,128 @@ We compared earlier month-end schedules with October through August credits to a
 
 **Ban Phue.** We assumed a 10% retention to work back from Udon credits to gross amounts. Keeping stages whole leaves one value after the first reduction under either account definition. It matches DGA. The construction-only fit omits June through August 2022, so the late dates are weakly constrained. The September closing already fixes the printed amount.
 
-Use the [100 surviving ranges](./v15.22/timing_checks.csv) with the earlier schedules by project, rule and case. Merge overlapping ranges before counting values. The office ledger lacks project keys. The account and earlier schedules were chosen with the outcomes in view. A match cannot establish a contractor payment.
+Use the [100 surviving ranges](./v15.23/timing_checks.csv) with the earlier schedules by project, rule and case. Merge overlapping ranges before counting values. The office ledger lacks project keys. The account and earlier schedules were chosen with the outcomes in view. A match cannot establish a contractor payment.
 
 ### What changed at the sources?
 
-The [20 repeat searches](./v15.22/search_refresh.csv) cover two procedures in fiscal years 2561–2570. All 696 project-year records agreed on the fields compared, including budget, agreed amount, dates and title digest. The [27 case checks](./v15.22/case_refresh.csv) also matched earlier file hashes across four DGA responses, 16 ACT responses and seven buyer documents. The timing tests use archived office reports. Requests for the January and July examples returned HTTP 403.
+The [20 repeat searches](./v15.23/search_refresh.csv) cover two procedures in fiscal years 2561–2570. All 696 project-year records agreed on the fields compared, including budget, agreed amount, dates and title digest. The [27 case checks](./v15.23/case_refresh.csv) also matched earlier file hashes across four DGA responses, 16 ACT responses and seven buyer documents. The timing tests use archived office reports. Requests for the January and July examples returned HTTP 403.
 
 **All four cases remain open.** Sa Kaeo and toner need filing receipts linked to offers. Bua Yai and Ban Phue need signed changes, executed installment terms and project records linking acceptance to postings, reversals and settlement.
 
-## What changed in v15.21 · 28 December 2026
+## Earlier findings and data
 
-The following sections summarize the [v15.21 report](https://probing.you/PGE/v15.21/) and earlier work. The previous guide is `PGE/README.md` at commit `307388f3115ecf0303a5c26a3e1afe7526076a58`. Table links open the same data in v15.22.
+The [archived v15.22 report](https://probing.you/PGE/v15.22/) preserves the earlier comparisons, definitions and source limitations. All 95 previous tables remain byte-identical. The current report includes the earlier interactive checks below the new review.
 
-### Which purchase does the record describe?
+<details>
+<summary>Browse the tables used in earlier sections</summary>
 
-Rows 14 and 61 in the [education buyer workbook](https://bict.moe.go.th/wp-content/uploads/2024/04/รายงานสรุปผลการจัดซื้อจัดจ้างหรือการจัดหาพัสดุ.xls) share a signing date and amount. One candidate in the [annual files](https://data.go.th/dataset/cdg-contract-2566) fits both. In part 1, count 178,337 records after the header to find C41. Its project number agrees with row 14. Its supplier number, label and subject agree with row 61. Neither scheduled end date agrees. The [DGA spending service](https://govspending.data.go.th/search) shows one contract line for that project, signing date and amount.
+**Which purchase does the record describe?**
 
-Across 15,315 agency records, 97 workbook rows have no candidate, 121 have one and one has three. Among single matches, 25 agree on supplier number, normalized supplier label and full subject despite a different project number. Only row 63 also agrees on end date. The comparisons leave the original rows unchanged.
+[agency parts](./v15.23/agency_parts.csv) · [pair candidates](./v15.23/pair_candidates.csv) · [selection controls](./v15.23/selection_controls.csv)
 
-[Annual file coverage](./v15.22/agency_parts.csv) · [All 219 rows](./v15.22/selection_controls.csv) · [All 124 pairings](./v15.22/pair_candidates.csv)
+**Does a wider year search help?**
 
-### Does a wider year search help?
+[window controls](./v15.23/window_controls.csv) · [year window](./v15.23/year_window.csv)
 
-The [year search](./v15.22/year_window.csv) found 105 of 180 workbook project numbers in fiscal 2566 and another 51 in neighboring years. Of 48 additional comparisons with one workbook row and one contract line, eight agree on amount and none on signing date. The [workbook outcomes](./v15.22/window_controls.csv) track repeated numbers and missing results. Fiscal years follow the Buddhist calendar. Full dates use the Gregorian calendar.
+**Do month-end balances determine the amount?**
 
-### Do month-end balances determine the amount?
+[amount stocks](./v15.23/amount_stocks.csv) · [office stocks](./v15.23/office_stocks.csv) · [stock paths](./v15.23/stock_paths.csv)
 
-For Bua Yai and Phimai, 23 paired schedules fit all 13 monthly closings under the draft-stage assumptions. Assigning reductions to projects gives 37 cases. In cases 27–29, changing the split of one December shortfall preserves every combined balance and spans 41,018,901 Bua Yai totals. Both displays fit. Prohibiting shared reductions leaves 24 totals and excludes both displays.
+**Which supplier number appears on the same purchase?**
 
-Ban Phue fits at most nine of twelve closings for construction alone and ten with clearing. All three best combined schedules omit March and either June or July. The September closing fixes the printed amount.
+[buyer pairs](./v15.23/buyer_pairs.csv) · [buyer review](./v15.23/buyer_review.csv) · [buyer sources](./v15.23/buyer_sources.csv)
 
-[Balance readings](./v15.22/office_stocks.csv) · [Monthly sources](./v15.22/office_periods.csv) · [Schedules](./v15.22/stock_paths.csv) · [Twelve tests](./v15.22/amount_stocks.csv)
+**Can a date predict the displayed name?**
 
-## What changed in v15.20 · 28 December 2026
+[date fields](./v15.23/date_fields.csv) · [date rules](./v15.23/date_rules.csv)
 
-### Which supplier number appears on the same purchase?
+**How much does an exact total narrow the search?**
 
-In the fiscal 2566 education workbook, 21 of 79 single-row, single-contract comparisons agree on signing date and amount. Of these, 18 also agree on supplier number. The exceptions are rows 14, 52 and 55.
+[amount choices](./v15.23/amount_choices.csv) · [amount witnesses](./v15.23/amount_witnesses.csv) · [office choices](./v15.23/office_choices.csv)
 
-Two software purchases, rows 52 and 55, carry the earlier registration number in the workbook and the later one in DGA. Both signing dates and all four scheduled end dates precede the later registration on 12 May 2023. Scheduled dates cannot confirm delivery.
+**Does the name shown today date back to signing?**
 
-A [six-lot notice](https://drive.google.com/file/d/1kBdtj8YU5ZIZ3SpeX3NuzuqntsKl1Mhm/preview) dated 3 April 2023 uses the earlier name. The buyer, subject, invitation date and total agree with the DGA record showing the later number. The notice lacks a central project number and supplier number. These purchases cannot identify the unnamed toner filer.
+[display groups](./v15.23/display_groups.csv) · [fiscal review](./v15.23/fiscal_review.csv) · [form timing](./v15.23/form_timing.csv) · [service sample](./v15.23/service_sample.csv)
 
-[Workbook rows](./v15.22/buyer_review.csv) · [Three comparisons](./v15.22/buyer_pairs.csv) · [Sources and hashes](./v15.22/buyer_sources.csv)
+**Can two starting amounts reproduce both published totals?**
 
-### Can a date predict the displayed name?
+[amount relaxation](./v15.23/amount_relaxation.csv)
 
-Of 147 toner comparison rows with a verified name and number pairing, 13 signing days show both names. Even a separate majority choice for each day misses at least 15 rows. The best single cutoff misses 31. Using the registration date misses 33.
+**Does recovering the award recover a missing amount?**
 
-Holding out one project-year at a time and abstaining when the best cutoffs disagree gives 89 correct, 54 wrong and four abstentions. Sa Kaeo gives 28 correct and two abstentions. These selected records cannot measure nationwide accuracy.
+[amount omissions](./v15.23/amount_omissions.csv) · [amount subsets](./v15.23/amount_subsets.csv)
 
-[Four date fields](./v15.22/date_fields.csv) · [Results with and without the number check](./v15.22/date_rules.csv)
+**Can an award tell us the missing offer price?**
 
-### How much does an exact total narrow the search?
+[document checks](./v15.23/document_checks.csv) · [hidden prices](./v15.23/hidden_prices.csv)
 
-We followed one debit or credit line with at most one switch, required seven positive months and assigned each draft stage once. We knew the comparison amounts when choosing the rules.
+**Can row order identify a filer?**
 
-At Bua Yai, 120 monthly series fit the draft and reproduce DGA. One also matches print. At Ban Phue, a fit requires an unverified guarantee deduction in September 2022. At Phimai, two series match both totals with different final months. These tests follow individual account movements. The v15.21 tests combine balances across accounts.
+[position checks](./v15.23/position_checks.csv)
 
-[Monthly entries](./v15.22/office_choices.csv) · [Ten account tests](./v15.22/amount_choices.csv) · [Matching examples](./v15.22/amount_witnesses.csv)
+**Can the office accounts reproduce the three published amounts?**
 
-## What changed in v15.19 · 28 December 2026
+[amount bounds](./v15.23/amount_bounds.csv) · [amount replay](./v15.23/amount_replay.csv) · [office refresh](./v15.23/office_refresh.csv)
 
-### Does the name shown today date back to signing?
+**Can a monthly report tell us how many offers were filed?**
 
-**Of 96 rows showing the later toner supplier name, 28 predate its registration.** The earlier name also appears after that date in five rows. Sa Kaeo has two such rows.
+[agency scan](./v15.23/agency_scan.csv) · [monthly reading](./v15.23/monthly_reading.csv) · [schedule index](./v15.23/schedule_index.csv)
 
-| Comparison | Later registration | Name shown | Signed before | Signed after |
-|---|---|---|---:|---:|
-| Toner | 2023-05-12 | Earlier | 47 | 5 |
-| Toner | 2023-05-12 | Later | 28 | 68 |
-| Sa Kaeo | 2019-11-14 | Earlier | 19 | 2 |
-| Sa Kaeo | 2019-11-14 | Later | 0 | 9 |
+**What if one digit differs?**
 
-No signing fell on the registration day. These **178 contract rows cover 174 project-year pairs**. We searched for four known names within selected fiscal years. The results cannot describe all projects.
+[key checks](./v15.23/key_checks.csv)
 
-The [31 annual file parts](./v15.22/fiscal_review.csv) contain 14,572,799 records. We excluded 39 with a different fiscal year. A new request for [registry data](https://opendata.dbd.go.th/th/dataset/dataset_11_03) returned HTTP 403. We used files verified on 27 December 2026.
+**How far do the construction files reach?**
 
-Rounding the earlier toner number to the nearest million gives a value shared by 284 other labels. Within each project-year, signing date and amount located one service line per row. The full number and normalized name agreed with a registry entry in 177 rows. One row dated 2023-03-23 agreed on name alone and remains unattributed. Shared sources cannot date a name change.
+[cost bids](./v15.23/cost_bids.csv)
 
-[Project-year tags](./v15.22/form_timing.csv) · [Service lines](./v15.22/service_sample.csv) · [Rounded numbers](./v15.22/display_groups.csv)
+**One successful date adjustment fails on most other rows**
 
-### Can two starting amounts reproduce both published totals?
+[date pairs](./v15.23/date_pairs.csv) · [selection log](./v15.23/selection_log.csv)
 
-Bua Yai and Ban Phue each fit both the award and twice the award when arbitrary positive whole percentages sum to 100. Both doubled awards exceed budget. Among fits with the fewest reduced groups, the budget limit leaves only the award.
+**A company name and registration number can describe different dates**
 
-[Percentage tests](./v15.22/amount_relaxation.csv)
+[construction files](./v15.23/construction_files.csv) · [legal forms](./v15.23/legal_forms.csv)
 
-### Does recovering the award recover a missing amount?
+**What changed in v15.15**
 
-The award was the sole best start in all 23 single and 78 paired omissions. For a single hidden share, eight answers were uniquely correct, ten included the answer in a tie and five missed. Among 762 partial sets, 650 uniquely recovered the award, 105 tied and six missed. One lacked an unchanged visible group.
+[annual lines](./v15.23/annual_lines.csv) · [service returns](./v15.23/service_returns.csv) · [source checks](./v15.23/source_checks.csv) · [source parts](./v15.23/source_parts.csv)
 
-[Single omissions](./v15.22/amount_omissions.csv) · [All partial sets](./v15.22/amount_subsets.csv)
+**Earlier roster evidence**
 
-## What changed in v15.18 · 28 December 2026
+[archive coverage](./v15.23/archive_coverage.csv) · [archived roles](./v15.23/archived_roles.csv) · [archived slots](./v15.23/archived_slots.csv)
 
-### Can an award tell us the missing offer price?
+**Where the contract amounts diverge**
 
-**Winning offers equalled awards in 39 of 42 bids and exceeded them in three.** Every award fell below the other offer.
+[contract fields](./v15.23/contract_fields.csv) · [source files](./v15.23/source_files.csv)
 
-Toner has two qualifying filings and one visible offer. In 42 complete single-lot electronic bids with two qualifiers, we hid the marked winner’s price and compared the award with both prices. Selection may matter. The missing toner offer remains unknown.
+**How much can a numerical match tell us?**
 
-A wider check hid the winning price on 245 comparable projects. In 219, the award was below every remaining offer. The hidden offer exceeded the award in 28 of those 219. The displayed offer may differ from the initial quotation.
+[candidate prices](./v15.23/candidate_prices.csv) · [collector checks](./v15.23/collector_checks.csv) · [direction checks](./v15.23/direction_checks.csv) · [drafts](./v15.23/drafts.csv) · [estimate lines](./v15.23/estimate_lines.csv) · [nearby](./v15.23/nearby.csv) · [opening pairs](./v15.23/opening_pairs.csv) · [quantity tests](./v15.23/quantity_tests.csv) · [stage blocks](./v15.23/stage_blocks.csv) · [stage inputs](./v15.23/stage_inputs.csv) · [stage order](./v15.23/stage_order.csv) · [whole fits](./v15.23/whole_fits.csv)
 
-[Price comparisons](./v15.22/hidden_prices.csv) · [Source documents and hashes](./v15.22/document_checks.csv)
-
-### Can row order identify a filer?
-
-Of 42 electronic bids, 12 matched the filing order and 30 matched the reverse. Across 249 projects with multiple filers, matching by position found 268 of 955 rows in order and 293 in reverse. A random order would average 249. Neither rule reliably links an offer to a filing.
-
-[Row comparisons for all 274 registers](./v15.22/position_checks.csv)
-
-### Can the office accounts reproduce the three published amounts?
-
-For Bua Yai and Ban Phue, a first reduction from the award reproduces DGA and a second gives print. Reversing the reductions misses DGA. Phimai has one reduction. Allowing increases or rounding changes the number of tied solutions. Of 27 office reports checked again, 19 matched byte for byte and eight agreed through the last table.
-
-[Reconstruction](./v15.22/amount_replay.csv) · [Rounding bounds for 23 groups](./v15.22/amount_bounds.csv) · [Office report checks](./v15.22/office_refresh.csv)
-
-## What changed in v15.17 · 28 December 2026
-
-### Can a monthly report tell us how many offers were filed?
-
-**Six monthly rows show one offer name each, repeated under selection. Registers list two or three filings each.** Neither column shows separate prices or receipt links. Counts cannot establish missing bids. Toner row 94 leaves the date-only filer unknown.
-
-Ten of 21 electronic bidding rows in the [buyer workbook](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/ntm5/~edisp/uatucm539068.xlsx) have project numbers in the filing register. Excluding two with a shared key and two with multiple amounts leaves six. Of the 15 listed entries, 14 passed.
-
-In the [December report, page 11](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/ndkz/~edisp/uatucm493179.pdf#page=11), line 40 names one supplier for workbook row 65. The register lists three filings and marks two as passed. Four monthly reports show signing one day later than the service. The other two scans are less legible.
-
-[Six page readings](./v15.22/monthly_reading.csv) · [All 12 reports and 61 pages](./v15.22/schedule_index.csv) · [Agency records by annual file](./v15.22/agency_scan.csv)
-
-### What if one digit differs?
-
-Of 218 unique workbook keys, 207 have exact matches and six of those also have one-digit alternatives with different amounts. Among the other 11, only row 26 has a one-digit alternative. Subject, method and amount agree. Matching the dates requires adding 57 years. The reference in the December report occurs 24 times in agency records. We leave row 26 unmatched.
-
-[All 218 comparisons](./v15.22/key_checks.csv)
-
-### How far do the construction files reach?
-
-None of the 695 service project numbers appears in nine [CoST bidder files](https://data.go.th/dataset/egpcost-bidder). Only 561 have a response within the fiscal range. CoST covers a subset of construction work and these files lack filing receipts.
-
-[CoST file counts and sources](./v15.22/cost_bids.csv)
-
-## What changed in v15.16 · 27 December 2026
-
-### One successful date adjustment fails on most other rows
-
-The toner workbook displays 1966-06-22 and 1966-07-22 on row 94. The service and annual records show 2023-06-22 and 2023-07-22. We tested adding 57 years without changing the cells. Excluding row 94, which suggested the test, gives 206 comparisons. Year alone agrees for 201. Only 64 agree on both full dates.
-
-| Purchasing method | Both dates | End only | Signing only | Neither |
-|---|---:|---:|---:|---:|
-| E-bidding | 7 | 4 | 3 | 2 |
-| Selection | 27 | 3 | 4 | 0 |
-| Specific | 29 | 120 | 0 | 6 |
-| E-market | 1 | 0 | 0 | 0 |
-
-No pair matched unchanged or after adding 56 or 58 years. Of 207 amounts including row 94, 198 matched, six differed and three cells held multiple figures.
-
-[Date pairs and source positions](./v15.22/date_pairs.csv) · [Row selection](./v15.22/selection_log.csv) · [Twelve file hashes](./v15.22/annual_parts.csv)
-
-### A company name and registration number can describe different dates
-
-At Sa Kaeo the e-GP report pairs an earlier partnership number with a company name registered 55 days after the contract. No direct succession link was available. For toner, the public company registered two days after bidding. The award uses the earlier form. The printed contract shows the later name and number.
-
-Neither Bua Yai nor Ban Phue appeared by project or contract control in 18 CoST project and contract files for fiscal years 2559–2567. Absence from those files cannot rule out a change.
-
-[Registration timeline](./v15.22/legal_forms.csv) · [Construction source files](./v15.22/construction_files.csv)
-
-The verifier checks dates and totals. Authentication requires source records.
-
-## What changed in v15.15 · 27 December 2026
-
-The service returned 713 contracts for 696 project-years across 695 projects. One project appears in two years and repeats its last contract. For three consortium projects, the two member amounts sum to the project total. Adding both levels counts the same value twice.
-
-[Service responses](./v15.22/service_returns.csv) · [Contract entries](./v15.22/service_contracts.csv) · [Annual rows](./v15.22/annual_lines.csv) · [Seventeen source files](./v15.22/source_parts.csv) · [Document locators](./v15.22/source_checks.csv)
-
-### How the results depend on the fields used
-
-Among 562 project-year combinations in scope, 560 appeared in the annual files. Signing dates and amounts agreed in 559, falling to 400 when we also required the literal contract reference. Formatting may explain some differences. Of 657 responses marked *In Progress*, 627 had only end dates earlier than retrieval. The label cannot establish performance or acceptance.
-
-The [2019 report, page 90](https://webdev.excise.go.th/annual-reports/2019/Resource/eBook/files/extfile/DownloadURL.pdf#page=90) and [2022 report, page 124](https://webdev.excise.go.th/annual-reports/2022/files/extfile/DownloadURL.pdf#page=124) contain possible matches by work, office and time. Their lists omit contract control numbers.
-
-## Earlier roster evidence
-
-The [ACT project archive](https://opendata.actai.co/dataset/ds_001_002) supplies a name for each of the eight Sa Kaeo filings. Row 1 matches the selected seller in the archived contract and the first name on the qualification list. The other seven names match seven printed offers, five with a matching identifier and two by displayed name alone. Repeated exports of the same filings count once.
-
-The first public filing row shows only a date. The archive still leaves the offer link open. One toner filer remains unknown. Both cases need original filing logs and quotations linked by receipt.
-
-[Row map](./v15.22/archived_slots.csv) · [Roles and duplicates](./v15.22/archived_roles.csv) · [Search coverage](./v15.22/archive_coverage.csv) · [Filings](https://opendata.actai.co/dataset/ds_001_007) · [Qualification](https://opendata.actai.co/dataset/ds_001_005) · [Collection](https://opendata.actai.co/dataset/ds_001_004)
-
-## Additional archive checks · 27 December 2026
-
-Three ACT collections lack the toner project key. Ban Phue provides a comparison.
-
-| Archive | CSV files checked | Toner rows | Ban Phue rows |
-|---|---:|---:|---:|
-| [Filings](https://opendata.actai.co/dataset/ds_001_007) | 5,130 | 0 | 2 |
-| [Qualification](https://opendata.actai.co/dataset/ds_001_005) | 5,024 | 0 | 2 |
-| [Offers](https://opendata.actai.co/dataset/ds_001_003) | 4,913 | 0 | 3 |
-
-We checked 15,067 CSVs including the earlier filing search, reusing verified unchanged versions. Compare full document_id as text across folders. Count rows separately by collection. Ban Phue lists three embedded filers and two exported rows lacking names and keys. Row counts cannot establish participation.
-
-### What would resolve the remaining questions?
-
-The [service catalogue](https://process5.gprocurement.go.th/egp-ogpc01-web/service-catalog/webservice-list) illustrates formats only.
-
-* **Filings.** EGPAPI204 pages 18–19 show two tenderers and one bid. Linking requires a shared receipt or custodian cross-reference.
-* **Contracts.** EGPAPI303 pages 15–16 and 28–29 pair old and new amounts. Match contract control and improveId before comparing valueType O and N. Check signed reasons and dates. Distinguish delivery, acceptance and payment.
-
-Repeating the search requires archive files.
-
-## Where the contract amounts diverge
-
-Contract control number, local reference, signing date and seller identifier agree between the archived contract detail and section 7 of the printed e-GP report in four comparisons. The Phimai and Sa Kaeo amounts agree across the compared fields.
-
-* **Bua Yai.** One archived project record contains both totals. Its summary matches DGA. The contract detail inside the same record matches the lower printed figure. The detail has no retrieval date.
-* **Ban Phue.** The archived detail matches DGA to the satang. The retrieval date was 4 April 2022 in Thailand. The printed report shows completed delivery and a lower figure. The summary is slightly above the archived detail. That difference is separate from the gap between DGA and print.
-
-Shared feeds cannot establish cause, approval, payment or effective date. Check signed changes, history and acceptance records.
-
-[Field amounts in satang](./v15.22/contract_fields.csv) · [Source file manifest](./v15.22/source_files.csv) · [Combined archive](https://opendata.actai.co/dataset/ds_001_001) · [Awards](https://opendata.actai.co/dataset/ds_001_006)
-
-## How much can a numerical match tell us?
-
-We used office entries, draft shares and awards. Both contract totals were excluded from computation and known at selection.
-
-All six Bua Yai patterns match print because selected debits sum to it. Ban Phue’s rounded net fits two gross totals one satang apart. October’s opening reuses data to select one. With minimum reductions and this opening check, the first reduction reproduces each DGA figure. Payments remain unverified.
-
-[Candidate values](./v15.22/candidate_prices.csv) · [Opening balances](./v15.22/opening_pairs.csv) · [Drafts](./v15.22/drafts.csv) · [Estimate lines](./v15.22/estimate_lines.csv) · [Quantity checks](./v15.22/quantity_tests.csv)
-
-[Schedule inputs](./v15.22/stage_inputs.csv) · [Groups](./v15.22/stage_blocks.csv) · [Order](./v15.22/stage_order.csv) · [Direction](./v15.22/direction_checks.csv) · [Whole units](./v15.22/whole_fits.csv) · [Nearby amounts](./v15.22/nearby.csv) · [Collection controls](./v15.22/collector_checks.csv)
+</details>
 
 ## Reproduce the checks
 
-Keep all 95 CSVs and [check_snapshot.py](./v15.22/check_snapshot.py) together. Python 3.10 or later runs the checks offline. The first command includes the schedule search and whole-unit checks. The second includes finer quantity grids, the sensitivity panels and the earlier exhaustive offset search.
+Keep all 105 CSVs and [check_snapshot.py](./v15.23/check_snapshot.py) together. Python 3.10 or later runs the checks offline. The first command includes the schedule search and whole-unit checks. The second includes finer quantity grids, the sensitivity panels and the earlier exhaustive offset search.
 
 ```sh
 python3 check_snapshot.py
 python3 check_snapshot.py --quantities --controls --all-subsets
 ```
 
-[File hashes](./v15.22/SHA256SUMS.txt) · [Price stages](./v15.22/stage_check.csv) · [Row order](./v15.22/row_order.csv) · [Monthly indices](./v15.22/k_months.csv) · [Formulas](./v15.22/k_rules.csv) · [Ranges](./v15.22/k_ranges.csv)
+[File hashes](./v15.23/SHA256SUMS.txt) · [Price stages](./v15.23/stage_check.csv) · [Row order](./v15.23/row_order.csv) · [Monthly indices](./v15.23/k_months.csv) · [Formulas](./v15.23/k_rules.csv) · [Ranges](./v15.23/k_ranges.csv)
 
-[Printed reports](./v15.22/report_check.csv) · [Filing controls](./v15.22/row_checks.csv) · [Progress charts](./v15.22/progress.csv) · [Office traces](./v15.22/office_trace.csv) · [Attachments](./v15.22/attachment_checks.csv) · [Offset limits](./v15.22/offset_limits.csv) · [Account changes](./v15.22/account_checks.csv) · [Monthly observations](./v15.22/office_periods.csv)
+[Printed reports](./v15.23/report_check.csv) · [Filing controls](./v15.23/row_checks.csv) · [Progress charts](./v15.23/progress.csv) · [Office traces](./v15.23/office_trace.csv) · [Attachments](./v15.23/attachment_checks.csv) · [Offset limits](./v15.23/offset_limits.csv) · [Account changes](./v15.23/account_checks.csv) · [Monthly observations](./v15.23/office_periods.csv)
 
-[Benchmark](./v15.22/benchmark.csv) · [Details](./v15.22/verified.csv) · [Decisions](./v15.22/recovery.csv) · [Coded filings](./v15.22/bids.csv) · [Disputes](./v15.22/conflicts.csv) · [Context](./v15.22/context.csv) · [List gaps](./v15.22/gaps.csv) · [Register](./v15.22/registers.csv) · [Annual comparison](./v15.22/annual.csv) · [Agreements](./v15.22/agreements.csv) · [Four open cases](./v15.22/followup.csv) · [Archive comparison](./v15.22/field_audit.csv)
+[Benchmark](./v15.23/benchmark.csv) · [Details](./v15.23/verified.csv) · [Decisions](./v15.23/recovery.csv) · [Coded filings](./v15.23/bids.csv) · [Disputes](./v15.23/conflicts.csv) · [Context](./v15.23/context.csv) · [List gaps](./v15.23/gaps.csv) · [Register](./v15.23/registers.csv) · [Annual comparison](./v15.23/annual.csv) · [Agreements](./v15.23/agreements.csv) · [Four open cases](./v15.23/followup.csv) · [Archive comparison](./v15.23/field_audit.csv)
 
-All 86 earlier tables are unchanged from v15.21. The new checks use the published comparison fields. Repeating the extraction requires the workbook, annual files, service responses, buyer documents and office reports. Recomputing these checks establishes internal consistency. Source authentication requires the underlying records.
+All 95 earlier tables are unchanged from v15.22. The new checks use the published comparison fields. Repeating the extraction requires the workbook, annual files, service responses, buyer documents and office reports. Recomputing these checks establishes internal consistency. Source authentication requires the underlying records.
 
 For a separate source check, place the 20 ACT files named in the manifest in one directory named ACT. Run `python3 check_snapshot.py --act-dir ACT` from the version folder. The verifier checks file hashes before reading the archived records. Record numbers start at one after the header. Keep source downloads private. This optional check covers the selected archive files only. It cannot verify a native receipt or reproduce the full search for an absent project.
 
-To check the annual sources locally, place all 12 original [fiscal 2566 CSVs](https://data.go.th/dataset/cdg-contract-2566) in a folder named `FY2566` inside the version folder. Keep the filenames listed in the [annual file index](./v15.22/annual_parts.csv). Run `python3 check_snapshot.py --fiscal-dir FY2566` from the version folder. This checks file hashes, recounts the Excise records and tests the six contract references and the row 26 alternative. It does not repeat the education workbook search. Checking the visual readings still requires the scanned pages.
+To check the annual sources locally, place all 12 original [fiscal 2566 CSVs](https://data.go.th/dataset/cdg-contract-2566) in a folder named `FY2566` inside the version folder. Keep the filenames listed in the [annual file index](./v15.23/annual_parts.csv). Run `python3 check_snapshot.py --fiscal-dir FY2566` from the version folder. This checks file hashes, recounts the Excise records and tests the six contract references and the row 26 alternative. It does not repeat the education workbook search. Checking the visual readings still requires the scanned pages.
 
 ## Versions
 
-[15.0](./v15.0/) · [15.1](./v15.1/) · [15.2](./v15.2/) · [15.3](./v15.3/) · [15.4](./v15.4/) · [15.5](./v15.5/) · [15.6](./v15.6/) · [15.7](./v15.7/) · [15.8](./v15.8/) · [15.9](./v15.9/) · [15.10](./v15.10/) · [15.11](./v15.11/) · [15.12](./v15.12/) · [15.13](./v15.13/) · [15.14](./v15.14/) · [15.15](./v15.15/) · [15.16](./v15.16/) · [15.17](./v15.17/) · [15.18](./v15.18/) · [15.19](./v15.19/) · [15.20](./v15.20/) · [15.21](./v15.21/) · [15.22](./v15.22/)
+[15.0](./v15.0/) · [15.1](./v15.1/) · [15.2](./v15.2/) · [15.3](./v15.3/) · [15.4](./v15.4/) · [15.5](./v15.5/) · [15.6](./v15.6/) · [15.7](./v15.7/) · [15.8](./v15.8/) · [15.9](./v15.9/) · [15.10](./v15.10/) · [15.11](./v15.11/) · [15.12](./v15.12/) · [15.13](./v15.13/) · [15.14](./v15.14/) · [15.15](./v15.15/) · [15.16](./v15.16/) · [15.17](./v15.17/) · [15.18](./v15.18/) · [15.19](./v15.19/) · [15.20](./v15.20/) · [15.21](./v15.21/) · [15.22](./v15.22/) · [15.23](./v15.23/)
