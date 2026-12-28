@@ -1,0 +1,3 @@
+sequence,tender,invitation,bid_day,valid_days,valid_page,bid_page,security_satang,contract_page,contract_pct,scenario_satang,bid_to_award,bid_to_dga,second_satang,first_token
+114,25,2026-05-12,2026-06-15,120,8,10,449000000,13,5,427500000,46,77,8560310000,readable
+118,35,2026-07-03,2026-08-06,120,9,11,383900000,14,5,383000000,25,53,7673000000,malformed
