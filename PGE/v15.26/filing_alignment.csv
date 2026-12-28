@@ -1,0 +1,9 @@
+stratum,id,blank_pairs,same_position,different_position,first_filing,first_qualified,first_both,sole_match
+all,,25,10,15,8,4,3,
+equal_sizes,,9,4,5,1,1,0,
+unequal_sizes,,16,6,10,7,3,3,
+first_filing,,8,3,5,8,3,3,
+target_sizes,62087576777,0,0,0,0,0,0,
+target_order,62087576777,0,0,0,0,0,0,
+target_sizes,66037298094,4,2,2,1,1,0,
+target_order,66037298094,1,0,1,1,0,0,60036134899

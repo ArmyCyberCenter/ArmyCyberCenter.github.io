@@ -1,0 +1,5 @@
+source_file,projects,electronic,four_lists,multiple,one_contract,targets,controls,equal_sizes,seller_once_recipient,seller_missing_filing,seller_missing_qualified,seller_missing_both,blank_pairs
+act_document_2018_split_755.csv,1280,829,825,671,641,0,641,461,641,1,1,1,1
+act_document_2018_split_843.csv,233,166,165,137,132,0,132,85,132,1,1,1,1
+act_document_2019_split_49.csv,2211,1589,1548,1323,1262,1,1261,892,1261,6,6,6,6
+act_document_2021_split_348.csv,3833,2491,2275,1975,1877,0,1877,1247,1869,18,18,18,17

@@ -1,227 +1,241 @@
 # PGE · Public procurement records
 
-[Thai and English report](https://probing.you/PGE/v15.25/) · [Compare two lists](https://probing.you/PGE/v15.25/#review25) · [Test the accounts](https://probing.you/PGE/v15.25/#accounts25) · [Check award documents](https://probing.you/PGE/v15.25/#documents25)
+[Thai and English report](https://probing.you/PGE/v15.26/) · [Compare bidder lists](https://probing.you/PGE/v15.26/#review26) · [Test the accounts](https://probing.you/PGE/v15.26/#accounts26) · [Trace award notices](https://probing.you/PGE/v15.26/#records26)
+
+## What changed in v15.26 · 28 December 2026
+
+**Four questions remain open in the Thai Excise Department records.** Two tenders have a filing with no name and an offer missing from the printed list. In two construction projects, the printed contract total falls below the annual figure. The [four records](./v15.26/followup.csv) show where the sources agree and what still needs checking.
+
+| Purchase | Original gap | New evidence |
+| --- | --- | --- |
+| Sa Kaeo repairs | Eight filings and seven visible offers. The lowest visible offer exceeds the opening minimum by 71,400. | The archive places the seller first on both lists. No comparison with paired blanks has eight rows on each list. |
+| Toner | Two filings and one visible offer, 2,450 above the opening minimum. | Another tender shows the same pattern, with the first filing name and the second qualification name blank. |
+| Bua Yai | The printed total is 85,926.83 lower. | If a fine reduces only the payable, the final work implied by the annual total exceeds the November limit by 7,853.44. Changing the assumed withholding base removes that excess. |
+| Ban Phue | The printed total is 574,613.72 lower. | Under four different accounting assumptions, the final three months have room for only 161,182 of the difference. |
+
+Amounts are in Thai baht. The [opening summaries](./v15.26/opening_floor.csv) and [printed reports](./v15.26/report_check.csv) come from Thailand’s electronic procurement system (e-GP). The Digital Government Development Agency (DGA) supplies the annual figures.
+
+### Do blanks appear in the same position on both lists?
+
+**The blanks line up in 10 tenders and fall in different positions in 15.** Nine tenders have lists of equal length with the same visible names. The blanks line up in four of those nine and differ in five. A row number alone cannot identify the unnamed bidder.
+
+[![Of 25 tenders with a blank in both lists, 10 have blanks in the same position and 15 in different positions. Among nine equal-length pairs, four positions agree and five differ.](./coverage.svg)](https://probing.you/PGE/v15.26/#review26)
+
+The [comparison](./v15.26/filing_controls26.csv) starts with 7,557 projects from four [ACT procurement files](https://opendata.actai.co/dataset/ds_001_002). It keeps electronic tenders under method code 16 with one list each for recipients, filings, qualifications and contracts, at least two filings, and one contract row naming a seller. Excluding the historical Sa Kaeo record leaves 3,911 tenders. Toner is absent from these files.
+
+[25 of the 3,911 tenders](./v15.26/filing_views.csv) have one empty name on each list and the same filing date in both blank rows. The contract seller’s name appears once among recipients and nowhere among the visible filers or qualified bidders. In one other tender all rows have names, yet none matches the seller’s exact wording. A missing text match alone cannot establish a blank. The four files cover selected projects and may share upstream records. These counts cannot estimate how often such blanks occur elsewhere.
+
+* **Sa Kaeo.** The [earlier register](./v15.26/archived_roles.csv) names all eight filers. After the seller, the qualification order agrees with the seven [printed offers](./v15.26/archived_slots.csv). Both [later lists](./v15.26/row_order.csv) start with a blank.
+* **Toner.** Of four [comparisons](./v15.26/filing_alignment.csv) with two rows in each list and paired blanks, one repeats the toner order exactly. The qualification list shows the second filer followed by a blank. That tender had three recipients. Toner had nine.
+
+The [Sa Kaeo award](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/mzyx/~edisp/uatucm361057.pdf#page=1) and [toner award](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/ndk3/~edisp/uatucm497367.pdf#page=1) name the sellers. Verifying either blank still requires a common reference linking a successful submission receipt, its quotation and the committee’s offer list.
+
+### Bua Yai · Could a fine explain the November entries?
+
+Keep the [earlier work](./v15.26/clearing_flows.csv) through September 2019 at 6,840,530.00. The printed total of 9,795,403.17 then leaves 2,954,873.17 for the final work. DGA’s total of 9,881,330.00 leaves 3,040,800.00. A [government accounting example, pages 25–26](https://www.fpo.go.th/main/getattachment/Department/Internal-Audit-Group/แนวทางการปฏิบัติ/9345/การบันทึกรายการบัญชี.pdf.aspx#page=25) shows how a fine can reduce a payable. The [November office report, pages 4–5](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/nda4/~edisp/uatucm408424.pdf#page=4) lists 323,248.20 in other fines without a project reference.
+
+The [three tests](./v15.26/posting_offsets.csv) give this project the full available amounts in three office accounts. They use debits for goods and invoice receipts, credits for external trade payables and credits for corporate withholding. The last two tests assign the full fine to this project as a hypothetical offset.
+
+| How the fine enters the test | Largest final group | Printed group | DGA group |
+| --- | ---: | ---: | ---: |
+| No offset | 2,882,843.59 | 72,029.58 over | 157,956.41 over |
+| Reduce the payable only | 3,032,946.56 | Fits | 7,853.44 over |
+| Reduce both payable and withholding base | 3,073,673.17 | Fits | Fits |
+
+The [monthly limits](./v15.26/posting_limits.csv) assume one amount including 7% VAT and 1% withholding on the amount excluding VAT, rounded once to the nearest satang with halves rounded up. The middle row’s excess is in gross work units. It corresponds to 73.40 in withholding. Moving 85,926.83 from Phimai to Bua Yai in [December 2018](./v15.26/line_tests.csv) would make the DGA group fit that test too, but would break the match with Phimai’s published price. The [October construction debit](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/nda4/~edisp/uatucm408430.pdf#page=3) remains a separate constraint.
+
+### Ban Phue · How far back would the difference have to reach?
+
+An estimated opening amount of 2,273,039.69 and twelve months of investment credits give the printed total of 13,590,885.93. DGA reports 14,165,499.65. Reserve the monthly transfers against the same three accounts. Then allow extra work from a hypothetical separate funding source. Receipt debits leave room for just 48,828 in [July](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/ndyz/~edisp/uatucm463601.pdf#page=4), 42,000 in [August](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/ndy5/~edisp/uatucm469099.pdf#page=4) and 70,354 in [September 2022](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/ndcx/~edisp/uatucm471028.pdf#page=4). **That leaves 413,431.72 outside those months.**
+
+Extend the [comparison period](./v15.26/posting_windows.csv) back one month at a time, always ending in September 2022. The first period with enough room depends on the assumption.
+
+| Requirements | Latest start that works | Room for extra work |
+| --- | --- | ---: |
+| All three limits in each month | December 2021 | 600,399.30 |
+| Receipts and payables only in each month | March 2022 | 763,493.50 |
+| Pool each account across the period | April 2022 | 639,537.17 |
+| All three limits, only in months with investment credits | None | 242,019.00 over the full year |
+
+The office totals cover many projects. These assumptions cannot establish a payment or date an amendment. Resolving either construction total requires signed changes and acceptance records linked to project journals, deductions, reversals and payments.
+
+### What did the four-drive purchase link to?
+
+[Row 515](./v15.26/award_rows.csv) of the [Excise award index](https://excise.go.th/excise2017/NEWS/BID_NEWS/ANNOUNCE_PURCHASE/index.htm) lists four drives on 21 May 2024. Its link opens the [laboratory repair notice](https://excise.go.th/excise2017/NEWS/BID_NEWS/ANNOUNCE_PURCHASE/UATUCM544192) also linked from row 514. The [May procurement report, pages 3–5](https://excise.go.th/cs/groups/public/documents/document/dwnt/ntuw/~edisp/uatucm550934.pdf#page=3) separates three orders from fiscal year 2567.
+
+| Index row | Monthly entry | Date in May 2024 | Order | Agreed amount |
+| --- | --- | --- | ---: | ---: |
+| 517 | [HPLC repair](https://excise.go.th/excise2017/NEWS/BID_NEWS/ANNOUNCE_PURCHASE/UATUCM543585), page 4 | 20 May | 25 | 10,058 |
+| 515 | Four drives, page 3 | 21 May | 40 | 10,486 |
+| 514 | HPLC repair, page 5 | 23 May | 27 | 240,108 |
+
+The index says “1 TH” and the monthly report says “1 TB”. The [DGA record](./v15.26/project_checks.csv) agrees with the monthly report on the drive order number, date and amount. This corroborates the purchase. The original notice for row 515 remains unverified.
+
+### Are the four missing links recoverable from monthly reports?
+
+The [nine-row table](./v15.26/monthly_crosswalk.csv) covers the four unlinked rows, row 515 and four linked rows for comparison. All four unlinked rows have possible matches in fiscal year 2569. **No original attachment was restored.** The [November report](https://excise.go.th/cs/groups/public/documents/document/dwnt/njuz/~edisp/uatucm653277.pdf#page=2) and [December report](https://excise.go.th/cs/groups/public/documents/document/dwnt/njuz/~edisp/uatucm653284.pdf#page=1) give order or contract dates, which can differ from the index dates.
+
+| Unlinked row | Index date in 2025 | Candidate in the monthly report | Amount |
+| --- | --- | --- | ---: |
+| 214 | 10 November | Paper counter repair, 10 November | 41,195 |
+| 212 | 12 November | Backup and VPN maintenance, 28 November | 1,479,000 |
+| 211 | 12 November | DC/DR facilities maintenance, 28 November | 25,660,000 |
+| 195 | 18 December | Two 50-seat coaches, 18 December | 66,000 |
+
+Two checks show why a candidate needs more evidence. [Row 210](https://excise.go.th/excise2017/NEWS/BID_NEWS/ANNOUNCE_PURCHASE/UATUCM618029) and row 211 use different spellings for the same DC/DR subject on 12 November and point to one possible contract. [Row 197](https://excise.go.th/excise2017/NEWS/BID_NEWS/ANNOUNCE_PURCHASE/UATUCM621944) concerns three coaches on 11 December. Each coach order totals 66,000. For rows 197 and 517, the DGA records also agree with the monthly reports on the date, order sequence and amount.
+
+The [November](https://excise.go.th/cs/groups/public/documents/document/dwnt/njuz/~edisp/uatucm653276.xlsx) and [December](https://excise.go.th/cs/groups/public/documents/document/dwnt/njuz/~edisp/uatucm653285.xlsx) spreadsheets contain [45 entries](./v15.26/monthly_pool.csv) in all. A [within-month check](./v15.26/candidate_checks.csv) finds 25 rows sharing a printed item number and 19 sharing an order sequence. Combining date and amount distinguishes all 42 rows with valid dates. Three print the year as 25688. Those entries keep the original text and an empty date, so only tests requiring a date exclude them. Month, worksheet and physical row locate all 45 entries in the [original files](./v15.26/order_sources.csv). A unique location cannot authenticate a missing link.
+
+These checks establish neither coordinated conduct nor financial loss.
 
 ## What changed in v15.25 · 28 December 2026
 
-**Four questions remain open in the Thai Excise Department records.** In two purchases a price is missing from one list and a name from another. In two construction projects the public contract totals disagree. The [four records](./v15.25/followup.csv) show what each source reports.
+The [archived v15.25 report](https://probing.you/PGE/v15.25/) hid names and offers in 93 complete tenders. Of 341 same-position tests, 84 passed the price test. In 64 of those 84, the hidden name and offer belonged to different filings. The [earlier account tests](./v15.26/paired_paths.csv) examined construction balances and rounding. The [award review](./v15.26/link_review.csv) found five documents each serving two index rows, including two pairs with different subjects.
 
-| Purchase | What the records show | What would settle it |
-| --- | --- | --- |
-| Sa Kaeo repairs | Eight filings, seven visible offers. Five offer links have matching keys in the archive. | A receipt tying the unnamed filing to a quotation and the committee’s offer list. |
-| Toner | Two filings, one visible offer. The award gives a total. | The same link from receipt to quotation to offer list. |
-| Bua Yai | The printed total is 85,926.83 below the annual figure. | Project entries showing how the final work passed through the October and November accounts. |
-| Ban Phue | The printed total is 574,613.72 below the annual figure. | Signed stage changes, acceptance dates and the amounts held back and released. |
+## Scope and reproduction
 
-Amounts are in Thai baht. The annual figures come from the Digital Government Development Agency (DGA). The printed figures come from [contract reports](./v15.25/report_check.csv) in Thailand’s electronic procurement system (e-GP).
+In the [wider historical Excise sample](./v15.26/overlap_checks.csv), 631 of 695 projects list at least two entries. The labels PGE and B appear together on 45 lists. These name matches cannot establish list completeness or explain bidder conduct.
 
-### Can the first filing and the first offer belong to different bidders?
-
-Yes. Imagine two filings in order A, B and their offers in order B, A. Hide the first name and the first offer. If B offered the unique minimum and the agreement equals it, the price test succeeds. Yet the missing name is A and the missing offer is B’s. Compare the remaining labels and the problem becomes visible. Only B remains on the filing list and only A on the offer list.
-
-[![Of 341 tests hiding the same position, 84 passed the price test. The two omissions belonged to the same filing in 20 and to different filings in 64.](./coverage.svg)](https://probing.you/PGE/v15.25/#review25)
-
-The [comparison](./v15.25/filing_replay.csv) uses 93 complete single-lot electronic bids with at least two priced filings, all of which passed qualification. Hide one filing label and one offer. Count a price match when the agreement equals the full table’s minimum and falls below every remaining offer. The full table supplies the minimum here. The comparison projects have no separately verified opening summaries in this test.
-
-| Positions hidden | Pairs tested | Price matches | Same filing | Different filings |
-| --- | ---: | ---: | ---: | ---: |
-| Same position in both lists | 341 | 84 | 20 | 64 |
-| First position in both lists | 93 | 28 | 13 | 15 |
-| First filing and any offer | 341 | 84 | 46 | 38 |
-| Any filing and any offer | 1,829 | 312 | 84 | 228 |
-
-Every price match hid the selected offer. Among the 84 matches in the first row, comparing the remaining labels caught all 64 mismatches. A single wrong label could conceal any one of them. The tests overlap and larger projects contribute more pairs. These counts describe hypothetical omissions and give no probability for a real filing.
-
-### What can we establish for Sa Kaeo and toner?
-
-Both [opening summaries](./v15.25/opening_floor.csv) give a minimum equal to the award. It falls below the lowest visible offer by **71,400.00 for Sa Kaeo** and **2,450.00 for toner**. Assume one offer is missing and each visible price comes from a different offer. Suppose every price increase was strictly smaller than the gap. Under these assumptions the omitted offer was the minimum. The [first filing in each register](./v15.25/row_order.csv) has a date but no name. Connecting the two omissions requires another assumption.
-
-* **Keep every visible link.** Assume both lists cover the same round, with one offer per filing. If every visible offer points to the correct filing, only the blank remains for the missing offer.
-* **Allow one link to change.** Set aside seller identity. Move any visible offer to the blank and put the missing offer in its place. Counting the unchanged assignment too, [all eight Sa Kaeo positions and both toner positions](./v15.25/filing_bounds.csv) are possible.
-* **Keep the five archive matches.** For Sa Kaeo, [five links match by key and two by name alone](./v15.25/archived_slots.csv). Carry the five into the current register and allow one name-only link to change. Three destinations remain. The [archive places the seller first](./v15.25/archived_roles.csv), but no receipt connects that historical position to the blank in the later register. Toner lacks comparable archive matches.
-
-Two [later circulars](./v15.25/filing_sources.csv) describe why a published minimum can appear without names. Circular 510 announced a stop to the summaries from 2 September 2024. Circular 536 withdrew that instruction on 6 September and directed continued publication, with no separate restart date. They give different years for a storage change. Neither identifies how the earlier filings were processed. A common reference across the receipt, quotation and committee list could resolve the link even with names redacted.
-
-### Bua Yai · Can the last group of work fit the accounts?
-
-Hold the first twelve months at **6,840,530.00** in [structures clearing debits](./v15.25/line_tests.csv). This fixes the disputed December allocation. Subtract that amount from each possible total to obtain the final group.
-
-| Source | Total | Final group | Excess over October construction debit | Excess over November payable credits |
-| --- | ---: | ---: | ---: | ---: |
-| Printed report | 9,795,403.17 | 2,954,873.17 | 0.00 | 72,029.58 |
-| DGA | 9,881,330.00 | 3,040,800.00 | 85,926.83 | 157,956.41 |
-
-In [October 2019](./v15.25/clearing_inputs.csv), Khorat recorded 5,995,673.17 on each side of structures clearing. Suppose part cancels through the goods receipt and invoice receipt account and the rest remains in that account at month end. The [offset test](./v15.25/clearing_flows.csv) allows either final group. Requiring the group to fit the October construction debit leaves only the printed figure.
-
-Now require the whole group to pass through external trade payables the next month. Even assigning all 2,882,843.59 in November credits to this project leaves the differences in the last column. Those differences measure how far the assumed route falls short. Other posting dates, routes or earlier allocations could change the result. The office totals cannot show how much anyone owes.
-
-### Ban Phue · Which stage schedules fit the retained amounts?
-
-Compare [16 schedules](./v15.25/boundary_paths.csv) with the [Udon office balances](./v15.25/paired_balances.csv) at eleven month ends from October 2021 through August 2022. For each boundary take both gross work and the amount held back from the same closing report or the next opening report. Estimate the hold by subtracting 90% of cumulative gross, rounded half up to a satang, from gross.
-
-The test assigns an initial 90,050.00 in guarantees to unrelated activity, then lowers that baseline for two debits of 300.00 and 1,500.00. The remaining guarantees track the other-assets balance, so the two lines count as one check. The listed [September 2021 attachment](https://www.excise.go.th/cs/groups/public/documents/document/dwnt/ndm0/~edisp/uatucm434106.pdf) describes a different office. Udon’s September entries remain unknown.
-
-**Eight schedules fit all eleven comparisons.** They are the same eight that passed the earlier [whole-stage test](./v15.25/opening_tests.csv) with at most two reduced stages. Each gives DGA’s **14,165,499.65** after the opening reduction. All sixteen already assume the printed closing amount of **13,590,885.93**. The other eight miss June by 254,828.63. Round the 10% hold directly instead and none fits every month. The actual rounding rule remains unknown.
-
-A [separate check](./v15.25/paired_paths.csv) asks whether the goods receipt and invoice receipt balance could cover gross work less estimated net funding. Assign all monthly investment credits to the project. At the March 2022 closing and April opening every schedule still needs **593,239.96** against a zero balance. Counting negative construction clearing as additional capacity closes the gap exactly. That account already contributes to the gross model. Only project journals could show whether the two balances serve the same purpose.
-
-For both projects the [office reports](./v15.25/office_periods.csv) cover shared activity. A reconciliation needs signed amendments and acceptance records linked to journal entries, reversals, retentions and payments.
-
-### Does a link lead to the award named beside it?
-
-The [Excise award index](https://excise.go.th/excise2017/NEWS/BID_NEWS/ANNOUNCE_PURCHASE/index.htm) contained [764 data rows](./v15.25/award_rows.csv) with displayed dates from 2023 through 2026. These are the rows on the captured page. Four had no link. The other 760 led to [755 distinct targets](./v15.25/document_times.csv), including 753 PDFs with a standard header, one PDF missing its header and one XDW file. Count each row once even if its date repeats the same link. Ignore links with no visible text.
-
-[Five targets](./v15.25/link_review.csv) each served two rows. Three pairs have related headings. In two pairs the subjects differ. Row numbers start at one and include the rows without links.
-
-* **Rows 95 and 97, 21 September 2026.** The [shared PDF](https://excise.go.th/excise2017/NEWS/BID_NEWS/ANNOUNCE_PURCHASE/UATUCM669332) concerns mobile enforcement, matching row 95. Row 97 describes a tax exemption and refund system. Row 104 repeats that heading and date and leads to the [matching document](https://excise.go.th/excise2017/NEWS/BID_NEWS/ANNOUNCE_PURCHASE/UATUCM669322).
-* **Rows 514 and 515, May 2024.** The [shared PDF](https://excise.go.th/excise2017/NEWS/BID_NEWS/ANNOUNCE_PURCHASE/UATUCM544192) concerns the laboratory repair listed on 23 May. The equipment purchase listed on 21 May still lacks a matching document in this pair.
-
-### Which date does the file support?
-
-For the [758 rows linking to standard PDFs](./v15.25/archive_checks.csv), compare the index day with the server’s `Last-Modified` day in Bangkok. Repeated links count once per row. The server date matched the index in **521 rows**, came later in **235** and came earlier in **two**.
-
-We [read the dates in twelve scans](./v15.25/date_audit.csv) where the server day came earlier or more than 180 days later. Eleven differed from the index. Eight had the same day and month in the following year, two were four days earlier and one showed November in place of May. In row 674 the document and index both say 31 August 2023, while the server reports 13 May 2024, 256 days later.
-
-We checked two other dates separately. An image embedded in the XDW file at row 126 reads 31 August 2026. A repaired copy of the PDF at row 306 reads 4 August 2025. Both match the index. Reading these dates does not establish full recovery of either file. Neither enters the 758 comparisons.
-
-The twelve scans were selected for unusual gaps. Their results cannot estimate the frequency of errors across the page. The server timestamp alone cannot establish first public access. These checks leave the four procurement questions open and establish neither coordinated conduct nor financial loss.
-
-## What changed in v15.24 · 28 December 2026
-
-The [archived v15.24 report](https://probing.you/PGE/v15.24/) tested how changes to a visible price affect the missing minimum. It also checked how a December allocation in Bua Yai and a split stage in Ban Phue affect the totals, and compared printed dates against server dates for 64 distinct PDFs.
-
-In the wider historical Excise sample, 631 of 695 projects list at least two entries. The labels PGE and B appear together on 45 lists. These are name matches. The lists alone cannot establish completeness or explain bidder conduct.
-
-## Reproduce the checks
-
-Keep all 130 CSVs, the [verification script](./v15.25/check_snapshot.py) and the [hash list](./v15.25/SHA256SUMS.txt) in the version folder. Use Python 3.10 or later. Run the first command there to check the tables offline. The second adds finer quantity grids, sensitivity checks and the exhaustive search over subsets.
+The first three groups below contain eleven new tables. The 130 tables from v15.25 are unchanged. Fields ending in `_satang` use integer satang. Keep all 141 CSVs, the [verification script](./v15.26/check_snapshot.py) and the [hash list](./v15.26/SHA256SUMS.txt) in the version folder. Use Python 3.10 or later and run the first command there for an offline check. The second adds finer quantity grids, sensitivity checks and the exhaustive search over subsets.
 
 ```sh
 python3 check_snapshot.py
 python3 check_snapshot.py --quantities --controls --all-subsets
 ```
 
-The 118 tables from v15.24 are unchanged. The first three groups below contain the twelve additions. Fields ending in `_satang` use integer satang, with one hundred to a baht. A successful replay checks consistency with the recorded inputs. Verifying the source readings requires the original documents.
+A successful replay checks consistency with the recorded inputs. Verifying source readings requires the originals. Two optional checks compare local copies against recorded hashes.
 
-Optional checks on local copies of the source files compare hashes before reading the records.
-
-* Place the 20 files from the [ACT file index](./v15.25/source_files.csv) in a folder named `ACT` and run `python3 check_snapshot.py --act-dir ACT`. Record numbers start at one after the header.
-* Place the 12 [fiscal 2566 files](https://data.go.th/dataset/cdg-contract-2566) in `FY2566` with the names in the [annual file index](./v15.25/annual_parts.csv). Run `python3 check_snapshot.py --fiscal-dir FY2566`.
+* Place the 20 files from the [ACT file index](./v15.26/source_files.csv) in a folder named `ACT` and run `python3 check_snapshot.py --act-dir ACT`. Record numbers start at one after the header.
+* Place the 12 [fiscal 2566 files](https://data.go.th/dataset/cdg-contract-2566) in `FY2566` with the names in the [annual file index](./v15.26/annual_parts.csv). Run `python3 check_snapshot.py --fiscal-dir FY2566`.
 
 ## Table index
 
+### Blank names in filing and qualification lists
+
+[filing controls26](./v15.26/filing_controls26.csv) · [filing views](./v15.26/filing_views.csv) · [filing alignment](./v15.26/filing_alignment.csv)
+
+### Monthly accounts and possible deductions
+
+[posting limits](./v15.26/posting_limits.csv) · [posting offsets](./v15.26/posting_offsets.csv) · [posting windows](./v15.26/posting_windows.csv)
+
+### Monthly reports, contract dates and index links
+
+[monthly crosswalk](./v15.26/monthly_crosswalk.csv) · [monthly pool](./v15.26/monthly_pool.csv) · [order sources](./v15.26/order_sources.csv) · [project checks](./v15.26/project_checks.csv)
+
+[candidate checks](./v15.26/candidate_checks.csv)
+
 ### Filing links and disclosure circulars
 
-[filing replay](./v15.25/filing_replay.csv) · [filing bounds](./v15.25/filing_bounds.csv) · [filing sources](./v15.25/filing_sources.csv)
+[filing replay](./v15.26/filing_replay.csv) · [filing bounds](./v15.26/filing_bounds.csv) · [filing sources](./v15.26/filing_sources.csv)
 
 ### Construction balances and accounting assumptions
 
-[clearing inputs](./v15.25/clearing_inputs.csv) · [clearing flows](./v15.25/clearing_flows.csv) · [paired balances](./v15.25/paired_balances.csv) · [paired paths](./v15.25/paired_paths.csv)
+[clearing inputs](./v15.26/clearing_inputs.csv) · [clearing flows](./v15.26/clearing_flows.csv) · [paired balances](./v15.26/paired_balances.csv) · [paired paths](./v15.26/paired_paths.csv)
 
 ### Award index, shared documents and dates
 
-[award rows](./v15.25/award_rows.csv) · [document times](./v15.25/document_times.csv) · [link review](./v15.25/link_review.csv) · [archive checks](./v15.25/archive_checks.csv)
+[award rows](./v15.26/award_rows.csv) · [document times](./v15.26/document_times.csv) · [link review](./v15.26/link_review.csv) · [archive checks](./v15.26/archive_checks.csv)
 
-[date audit](./v15.25/date_audit.csv)
+[date audit](./v15.26/date_audit.csv)
 
 ### Opening prices, omissions and supplier guides
 
-[opening floor](./v15.25/opening_floor.csv) · [mask tests](./v15.25/mask_tests.csv) · [mask cases](./v15.25/mask_cases.csv) · [filing guides](./v15.25/filing_guides.csv)
+[opening floor](./v15.26/opening_floor.csv) · [mask tests](./v15.26/mask_tests.csv) · [mask cases](./v15.26/mask_cases.csv) · [filing guides](./v15.26/filing_guides.csv)
 
 ### Ledger comparisons and stage allocations
 
-[line tests](./v15.25/line_tests.csv) · [line matches](./v15.25/line_matches.csv) · [opening tests](./v15.25/opening_tests.csv) · [opening matches](./v15.25/opening_matches.csv)
+[line tests](./v15.26/line_tests.csv) · [line matches](./v15.26/line_matches.csv) · [opening tests](./v15.26/opening_tests.csv) · [opening matches](./v15.26/opening_matches.csv)
 
 ### Publication dates and procedural changes
 
-[date checks](./v15.25/date_checks.csv) · [outage index](./v15.25/outage_index.csv) · [source clocks](./v15.25/source_clocks.csv) · [package clocks](./v15.25/package_clocks.csv)
+[date checks](./v15.26/date_checks.csv) · [outage index](./v15.26/outage_index.csv) · [source clocks](./v15.26/source_clocks.csv) · [package clocks](./v15.26/package_clocks.csv)
 
-[transition sources](./v15.25/transition_sources.csv)
+[transition sources](./v15.26/transition_sources.csv)
 
 ### Filing and appeal procedures
 
-[instruments](./v15.25/instruments.csv) · [excise notices](./v15.25/excise_notices.csv) · [calendar windows](./v15.25/calendar_windows.csv) · [event routes](./v15.25/event_routes.csv)
+[instruments](./v15.26/instruments.csv) · [excise notices](./v15.26/excise_notices.csv) · [calendar windows](./v15.26/calendar_windows.csv) · [event routes](./v15.26/event_routes.csv)
 
-[comparison sets](./v15.25/comparison_sets.csv) · [goods manual](./v15.25/goods_manual.csv)
+[comparison sets](./v15.26/comparison_sets.csv) · [goods manual](./v15.26/goods_manual.csv)
 
 ### Project lists and recovery decisions
 
-[benchmark](./v15.25/benchmark.csv) · [verified](./v15.25/verified.csv) · [recovery](./v15.25/recovery.csv) · [bids](./v15.25/bids.csv)
+[benchmark](./v15.26/benchmark.csv) · [verified](./v15.26/verified.csv) · [recovery](./v15.26/recovery.csv) · [bids](./v15.26/bids.csv)
 
-[gaps](./v15.25/gaps.csv) · [conflicts](./v15.25/conflicts.csv) · [context](./v15.25/context.csv) · [registers](./v15.25/registers.csv)
+[gaps](./v15.26/gaps.csv) · [conflicts](./v15.26/conflicts.csv) · [context](./v15.26/context.csv) · [registers](./v15.26/registers.csv)
 
-[annual](./v15.25/annual.csv) · [agreements](./v15.25/agreements.csv) · [followup](./v15.25/followup.csv) · [field audit](./v15.25/field_audit.csv)
+[annual](./v15.26/annual.csv) · [agreements](./v15.26/agreements.csv) · [followup](./v15.26/followup.csv) · [field audit](./v15.26/field_audit.csv)
 
 ### Comparisons of bidder lists
 
-[overlap inputs](./v15.25/overlap_inputs.csv) · [overlap checks](./v15.25/overlap_checks.csv) · [overlap stress](./v15.25/overlap_stress.csv)
+[overlap inputs](./v15.26/overlap_inputs.csv) · [overlap checks](./v15.26/overlap_checks.csv) · [overlap stress](./v15.26/overlap_stress.csv)
 
 ### Row positions and selected prices
 
-[report check](./v15.25/report_check.csv) · [row checks](./v15.25/row_checks.csv) · [row order](./v15.25/row_order.csv) · [collector checks](./v15.25/collector_checks.csv)
+[report check](./v15.26/report_check.csv) · [row checks](./v15.26/row_checks.csv) · [row order](./v15.26/row_order.csv) · [collector checks](./v15.26/collector_checks.csv)
 
-[position checks](./v15.25/position_checks.csv) · [hidden prices](./v15.25/hidden_prices.csv) · [filing controls](./v15.25/filing_controls.csv) · [archived roles](./v15.25/archived_roles.csv)
+[position checks](./v15.26/position_checks.csv) · [hidden prices](./v15.26/hidden_prices.csv) · [filing controls](./v15.26/filing_controls.csv) · [archived roles](./v15.26/archived_roles.csv)
 
-[archived slots](./v15.25/archived_slots.csv)
+[archived slots](./v15.26/archived_slots.csv)
 
 ### Archived sources and repeat checks
 
-[source files](./v15.25/source_files.csv) · [source parts](./v15.25/source_parts.csv) · [archive coverage](./v15.25/archive_coverage.csv) · [source checks](./v15.25/source_checks.csv)
+[source files](./v15.26/source_files.csv) · [source parts](./v15.26/source_parts.csv) · [archive coverage](./v15.26/archive_coverage.csv) · [source checks](./v15.26/source_checks.csv)
 
-[document checks](./v15.25/document_checks.csv) · [attachment checks](./v15.25/attachment_checks.csv) · [search refresh](./v15.25/search_refresh.csv) · [case refresh](./v15.25/case_refresh.csv)
+[document checks](./v15.26/document_checks.csv) · [attachment checks](./v15.26/attachment_checks.csv) · [search refresh](./v15.26/search_refresh.csv) · [case refresh](./v15.26/case_refresh.csv)
 
 ### Annual files and contract references
 
-[service contracts](./v15.25/service_contracts.csv) · [service returns](./v15.25/service_returns.csv) · [service sample](./v15.25/service_sample.csv) · [annual lines](./v15.25/annual_lines.csv)
+[service contracts](./v15.26/service_contracts.csv) · [service returns](./v15.26/service_returns.csv) · [service sample](./v15.26/service_sample.csv) · [annual lines](./v15.26/annual_lines.csv)
 
-[annual parts](./v15.25/annual_parts.csv) · [agency scan](./v15.25/agency_scan.csv) · [agency parts](./v15.25/agency_parts.csv) · [fiscal review](./v15.25/fiscal_review.csv)
+[annual parts](./v15.26/annual_parts.csv) · [agency scan](./v15.26/agency_scan.csv) · [agency parts](./v15.26/agency_parts.csv) · [fiscal review](./v15.26/fiscal_review.csv)
 
-[construction files](./v15.25/construction_files.csv) · [cost bids](./v15.25/cost_bids.csv) · [contract fields](./v15.25/contract_fields.csv)
+[construction files](./v15.26/construction_files.csv) · [cost bids](./v15.26/cost_bids.csv) · [contract fields](./v15.26/contract_fields.csv)
 
 ### Buyer records and matching choices
 
-[buyer review](./v15.25/buyer_review.csv) · [buyer pairs](./v15.25/buyer_pairs.csv) · [buyer sources](./v15.25/buyer_sources.csv) · [selection log](./v15.25/selection_log.csv)
+[buyer review](./v15.26/buyer_review.csv) · [buyer pairs](./v15.26/buyer_pairs.csv) · [buyer sources](./v15.26/buyer_sources.csv) · [selection log](./v15.26/selection_log.csv)
 
-[selection controls](./v15.25/selection_controls.csv) · [pair candidates](./v15.25/pair_candidates.csv) · [key checks](./v15.25/key_checks.csv) · [year window](./v15.25/year_window.csv)
+[selection controls](./v15.26/selection_controls.csv) · [pair candidates](./v15.26/pair_candidates.csv) · [key checks](./v15.26/key_checks.csv) · [year window](./v15.26/year_window.csv)
 
-[window controls](./v15.25/window_controls.csv)
+[window controls](./v15.26/window_controls.csv)
 
 ### Dates, names and legal forms
 
-[date fields](./v15.25/date_fields.csv) · [date pairs](./v15.25/date_pairs.csv) · [date rules](./v15.25/date_rules.csv) · [form timing](./v15.25/form_timing.csv)
+[date fields](./v15.26/date_fields.csv) · [date pairs](./v15.26/date_pairs.csv) · [date rules](./v15.26/date_rules.csv) · [form timing](./v15.26/form_timing.csv)
 
-[legal forms](./v15.25/legal_forms.csv) · [display groups](./v15.25/display_groups.csv)
+[legal forms](./v15.26/legal_forms.csv) · [display groups](./v15.26/display_groups.csv)
 
 ### Monthly schedules and construction records
 
-[monthly reading](./v15.25/monthly_reading.csv) · [schedule index](./v15.25/schedule_index.csv) · [progress](./v15.25/progress.csv) · [drafts](./v15.25/drafts.csv)
+[monthly reading](./v15.26/monthly_reading.csv) · [schedule index](./v15.26/schedule_index.csv) · [progress](./v15.26/progress.csv) · [drafts](./v15.26/drafts.csv)
 
-[stage check](./v15.25/stage_check.csv) · [stage inputs](./v15.25/stage_inputs.csv) · [stage blocks](./v15.25/stage_blocks.csv) · [stage order](./v15.25/stage_order.csv)
+[stage check](./v15.26/stage_check.csv) · [stage inputs](./v15.26/stage_inputs.csv) · [stage blocks](./v15.26/stage_blocks.csv) · [stage order](./v15.26/stage_order.csv)
 
-[direction checks](./v15.25/direction_checks.csv)
+[direction checks](./v15.26/direction_checks.csv)
 
 ### Prices, quantities and adjustment formulas
 
-[survey lines](./v15.25/survey_lines.csv) · [price models](./v15.25/price_models.csv) · [estimate lines](./v15.25/estimate_lines.csv) · [quantity tests](./v15.25/quantity_tests.csv)
+[survey lines](./v15.26/survey_lines.csv) · [price models](./v15.26/price_models.csv) · [estimate lines](./v15.26/estimate_lines.csv) · [quantity tests](./v15.26/quantity_tests.csv)
 
-[whole fits](./v15.25/whole_fits.csv) · [nearby](./v15.25/nearby.csv) · [k rules](./v15.25/k_rules.csv) · [k months](./v15.25/k_months.csv)
+[whole fits](./v15.26/whole_fits.csv) · [nearby](./v15.26/nearby.csv) · [k rules](./v15.26/k_rules.csv) · [k months](./v15.26/k_months.csv)
 
-[k ranges](./v15.25/k_ranges.csv) · [candidate prices](./v15.25/candidate_prices.csv)
+[k ranges](./v15.26/k_ranges.csv) · [candidate prices](./v15.26/candidate_prices.csv)
 
 ### Office accounts and posting periods
 
-[office periods](./v15.25/office_periods.csv) · [office refresh](./v15.25/office_refresh.csv) · [office trace](./v15.25/office_trace.csv) · [office choices](./v15.25/office_choices.csv)
+[office periods](./v15.26/office_periods.csv) · [office refresh](./v15.26/office_refresh.csv) · [office trace](./v15.26/office_trace.csv) · [office choices](./v15.26/office_choices.csv)
 
-[office stocks](./v15.25/office_stocks.csv) · [account checks](./v15.25/account_checks.csv) · [offset limits](./v15.25/offset_limits.csv) · [opening pairs](./v15.25/opening_pairs.csv)
+[office stocks](./v15.26/office_stocks.csv) · [account checks](./v15.26/account_checks.csv) · [offset limits](./v15.26/offset_limits.csv) · [opening pairs](./v15.26/opening_pairs.csv)
 
 ### Balance paths and credit allocations
 
-[stock paths](./v15.25/stock_paths.csv) · [credit share](./v15.25/credit_share.csv) · [boundary tests](./v15.25/boundary_tests.csv) · [boundary paths](./v15.25/boundary_paths.csv)
+[stock paths](./v15.26/stock_paths.csv) · [credit share](./v15.26/credit_share.csv) · [boundary tests](./v15.26/boundary_tests.csv) · [boundary paths](./v15.26/boundary_paths.csv)
 
-[timing checks](./v15.25/timing_checks.csv) · [amount stocks](./v15.25/amount_stocks.csv) · [amount timing](./v15.25/amount_timing.csv)
+[timing checks](./v15.26/timing_checks.csv) · [amount stocks](./v15.26/amount_stocks.csv) · [amount timing](./v15.26/amount_timing.csv)
 
 ### Sensitivity to amounts and omitted entries
 
-[amount replay](./v15.25/amount_replay.csv) · [amount bounds](./v15.25/amount_bounds.csv) · [amount relaxation](./v15.25/amount_relaxation.csv) · [amount omissions](./v15.25/amount_omissions.csv)
+[amount replay](./v15.26/amount_replay.csv) · [amount bounds](./v15.26/amount_bounds.csv) · [amount relaxation](./v15.26/amount_relaxation.csv) · [amount omissions](./v15.26/amount_omissions.csv)
 
-[amount subsets](./v15.25/amount_subsets.csv) · [amount choices](./v15.25/amount_choices.csv) · [amount witnesses](./v15.25/amount_witnesses.csv)
+[amount subsets](./v15.26/amount_subsets.csv) · [amount choices](./v15.26/amount_choices.csv) · [amount witnesses](./v15.26/amount_witnesses.csv)
