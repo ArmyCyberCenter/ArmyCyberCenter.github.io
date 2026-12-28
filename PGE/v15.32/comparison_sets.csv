@@ -1,0 +1,10 @@
+period,method,projects,eligible,first_lists,second_lists,joint,cells,low,high,free,reference_1e4
+all,ALL,695,631,68,84,45,416,30,52,79,390417
+all,EB,404,387,12,28,4,319,3,5,6,40000
+all,SEL,291,244,56,56,41,97,27,47,73,350417
+before_expansion,ALL,667,605,66,80,44,397,30,51,76,383750
+before_expansion,EB,378,361,10,24,3,300,3,4,3,33333
+before_expansion,SEL,289,244,56,56,41,97,27,47,73,350417
+before_pilot,ALL,589,535,64,75,43,354,30,50,73,377083
+before_pilot,EB,337,322,9,21,3,270,3,4,3,33333
+before_pilot,SEL,252,213,55,54,40,84,27,46,70,343750
