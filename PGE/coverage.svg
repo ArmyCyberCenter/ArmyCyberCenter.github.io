@@ -1,34 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="648" viewBox="0 0 1344 648" role="img" aria-labelledby="title desc"><title id="title">Which supplier number appears on the record?</title><desc id="desc">For two software purchases, project number, signing date and amount agree. The buyer workbook shows the earlier registration number. The spending service shows the later one. Both signing dates are earlier than 12 May 2023.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="648" viewBox="0 0 1344 648" role="img" aria-labelledby="title desc"><title id="title">Same date, same amount. Which row fits?</title><desc id="desc">One agency candidate matches two workbook rows on date and amount. Its project number matches row 14. Its supplier details and subject support row 61. Neither end date matches.</desc>
 <rect x="0" y="0" width="1344" height="648" rx="0" fill="#102e39"/>
 <text x="54" y="47" font-size="20" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="start">PGE    /    PROCUREMENT RECORDS</text>
-<text x="1288" y="47" font-size="19" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="end">BUYER WORKBOOK    /    DGA    /    v15.20</text>
+<text x="1288" y="47" font-size="20" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="end">CROSS-CHECK    /    v15.21</text>
 <rect x="54" y="72" width="1235" height="2" rx="0" fill="#365561"/>
-<text x="51" y="151" font-size="55" font-family="Georgia,serif" font-weight="400" fill="#fffaf1" text-anchor="start">Which supplier number appears on the record?</text>
-<text x="55" y="203" font-size="26" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">For each purchase, both sources agree on project number, signing date and amount.</text>
-<text x="55" y="280" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="start">SOURCE ROW</text>
-<text x="290" y="280" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="start">SIGNED</text>
-<text x="564" y="280" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="start">AGREED  ·  THB</text>
-<text x="838" y="280" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="start">BUYER RECORD</text>
-<text x="1092" y="280" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="start">DGA RECORD</text>
-<rect x="55" y="307" width="1234" height="1" rx="0" fill="#365561"/>
-<text x="55" y="356" font-size="29" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Row 52</text>
-<text x="55" y="387" font-size="19" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">Annual licence</text>
-<text x="290" y="364" font-size="29" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">2023-03-20</text>
-<text x="564" y="364" font-size="29" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">394,830.00</text>
-<rect x="838" y="338" width="6" height="33" rx="2" fill="#88e4be"/>
-<text x="859" y="364" font-size="28" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="start">Earlier ID</text>
-<rect x="1092" y="338" width="6" height="33" rx="2" fill="#ffd09c"/>
-<text x="1113" y="364" font-size="28" font-family="Arial,sans-serif" font-weight="700" fill="#ffd09c" text-anchor="start">Later ID</text>
-<rect x="55" y="416" width="1234" height="1" rx="0" fill="#365561"/>
-<text x="55" y="465" font-size="29" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Row 55</text>
-<text x="55" y="496" font-size="19" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">Office software</text>
-<text x="290" y="473" font-size="29" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">2023-03-22</text>
-<text x="564" y="473" font-size="29" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">144,864.09</text>
-<rect x="838" y="447" width="6" height="33" rx="2" fill="#88e4be"/>
-<text x="859" y="473" font-size="28" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="start">Earlier ID</text>
-<rect x="1092" y="447" width="6" height="33" rx="2" fill="#ffd09c"/>
-<text x="1113" y="473" font-size="28" font-family="Arial,sans-serif" font-weight="700" fill="#ffd09c" text-anchor="start">Later ID</text>
-<rect x="55" y="525" width="1234" height="1" rx="0" fill="#365561"/>
-<text x="55" y="574" font-size="31" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">The later registration came 53 and 51 days after signing.</text>
-<text x="55" y="615" font-size="23" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">These comparisons cannot identify the filer on the missing toner receipt.</text>
+<text x="51" y="156" font-size="64" font-family="Georgia,serif" font-weight="400" fill="#fffaf1" text-anchor="start">Same date, same amount. Which row fits?</text>
+<text x="55" y="206" font-size="26" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">One record in 15,315 matches both workbook rows on signing date and amount.</text>
+<text x="356" y="294" font-size="22" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="middle">Project number</text>
+<rect x="265" y="323" width="184" height="75" rx="7" fill="#88e4be"/>
+<text x="357" y="370" font-size="26" font-family="Arial,sans-serif" font-weight="700" fill="#102e39" text-anchor="middle">Agrees</text>
+<rect x="265" y="416" width="184" height="75" rx="7" fill="#254652"/>
+<text x="357" y="463" font-size="26" font-family="Arial,sans-serif" font-weight="700" fill="#fae2ca" text-anchor="middle">Differs</text>
+<text x="565" y="294" font-size="22" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="middle">Supplier number</text>
+<rect x="474" y="323" width="184" height="75" rx="7" fill="#254652"/>
+<text x="566" y="370" font-size="26" font-family="Arial,sans-serif" font-weight="700" fill="#fae2ca" text-anchor="middle">Differs</text>
+<rect x="474" y="416" width="184" height="75" rx="7" fill="#88e4be"/>
+<text x="566" y="463" font-size="26" font-family="Arial,sans-serif" font-weight="700" fill="#102e39" text-anchor="middle">Agrees</text>
+<text x="774" y="294" font-size="22" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="middle">Supplier name</text>
+<rect x="683" y="323" width="184" height="75" rx="7" fill="#254652"/>
+<text x="775" y="370" font-size="26" font-family="Arial,sans-serif" font-weight="700" fill="#fae2ca" text-anchor="middle">Differs</text>
+<rect x="683" y="416" width="184" height="75" rx="7" fill="#88e4be"/>
+<text x="775" y="463" font-size="26" font-family="Arial,sans-serif" font-weight="700" fill="#102e39" text-anchor="middle">Agrees</text>
+<text x="983" y="294" font-size="22" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="middle">Subject in title</text>
+<rect x="892" y="323" width="184" height="75" rx="7" fill="#254652"/>
+<text x="984" y="370" font-size="26" font-family="Arial,sans-serif" font-weight="700" fill="#fae2ca" text-anchor="middle">Differs</text>
+<rect x="892" y="416" width="184" height="75" rx="7" fill="#88e4be"/>
+<text x="984" y="463" font-size="26" font-family="Arial,sans-serif" font-weight="700" fill="#102e39" text-anchor="middle">Agrees</text>
+<text x="1192" y="294" font-size="22" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="middle">End date</text>
+<rect x="1101" y="323" width="184" height="75" rx="7" fill="#254652"/>
+<text x="1193" y="370" font-size="26" font-family="Arial,sans-serif" font-weight="700" fill="#fae2ca" text-anchor="middle">Differs</text>
+<rect x="1101" y="416" width="184" height="75" rx="7" fill="#254652"/>
+<text x="1193" y="463" font-size="26" font-family="Arial,sans-serif" font-weight="700" fill="#fae2ca" text-anchor="middle">Differs</text>
+<text x="55" y="354" font-size="30" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Row 14</text>
+<text x="55" y="386" font-size="21" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">Short film</text>
+<text x="55" y="447" font-size="30" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Row 61</text>
+<text x="55" y="479" font-size="21" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">Campaign media</text>
+<rect x="55" y="527" width="1234" height="1" rx="0" fill="#365561"/>
+<text x="54" y="578" font-size="30" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">The project number points to row 14. Supplier evidence points to row 61.</text>
+<text x="55" y="616" font-size="23" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">Both end dates differ from the agency record. The original project numbers remain unchanged.</text>
 </svg>
