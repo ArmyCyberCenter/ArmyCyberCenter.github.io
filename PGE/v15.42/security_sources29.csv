@@ -1,0 +1,9 @@
+record,date,locator,measure,value,unit,source,file_sha256
+invitation,2026-07-13,1,reference,2842200000,satang,https://www.excise.go.th/cs/groups/พื้นที่อุดรธานี/documents/tendernews/dwnt/nju4/~edisp/uatucm658507.pdf#page=1,fa33eeba8a3e6bd42eb8e670e490660ed88443648777014305d721b2c87c3849
+invitation,2026-07-13,1,submission,2026-08-04,date,https://www.excise.go.th/cs/groups/พื้นที่อุดรธานี/documents/tendernews/dwnt/nju4/~edisp/uatucm658507.pdf#page=1,fa33eeba8a3e6bd42eb8e670e490660ed88443648777014305d721b2c87c3849
+terms,2026-07-13,9,bid_security,141630000,satang,https://www.excise.go.th/cs/groups/พื้นที่อุดรธานี/documents/tendernews/dwnt/nju4/~edisp/uatucm658508.pdf#page=9,fb9349c2685a91606cfbe3340ae28d2244d3653c35f2914426f6fd499155463e
+terms,2026-07-13,10,bid_return,conditional,terms,https://www.excise.go.th/cs/groups/พื้นที่อุดรธานี/documents/tendernews/dwnt/nju4/~edisp/uatucm658508.pdf#page=10,fb9349c2685a91606cfbe3340ae28d2244d3653c35f2914426f6fd499155463e
+terms,2026-07-13,12,contract_security,5,percent,https://www.excise.go.th/cs/groups/พื้นที่อุดรธานี/documents/tendernews/dwnt/nju4/~edisp/uatucm658508.pdf#page=12,fb9349c2685a91606cfbe3340ae28d2244d3653c35f2914426f6fd499155463e
+award,2026-08-10,1,award,2639000000,satang,https://www.excise.go.th/cs/groups/พื้นที่อุดรธานี/documents/tendernews/dwnt/njy0/~edisp/uatucm664406.pdf#page=1,d129883336aabd7ad1653ee7b20d7afbb6fc52a12b5afe4c5c1610c5d435d89e
+province_index,2025-10-01,1,office,other,category,https://www.excise.go.th/cs/groups/public/documents/document/dwnt/nje5/~edisp/uatucm619002.pdf#page=1,9f64dbaf80b12d0e3d94f49982f753d87104bc6ee1f725e1cfe3b8081b81edf6
+region_index,2025-10-01,1,office,other,category,https://www.excise.go.th/cs/groups/public/documents/document/dwnt/njcy/~edisp/uatucm672905.pdf#page=1,b0758419625b88e1e7abc1fe00525f4df982c40583c1023ba4c7a3fe26b2f526

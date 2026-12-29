@@ -1,129 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="648" viewBox="0 0 1344 648" role="img" aria-labelledby="title desc"><title id="title">A blank field can hide a recorded change</title><desc id="desc">Across 113 shared project IDs, 13 have change entries only in CoST. Seven of those list different prices.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="648" viewBox="0 0 1344 648" role="img" aria-labelledby="title desc"><title id="title">Where do the two services disagree?</title><desc id="desc">DGA and ACT disagree more often in the selected projects with a matched contract summary.</desc>
 <rect x="0" y="0" width="1344" height="648" rx="0" fill="#102e39"/>
 <text x="54" y="50" font-size="20" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="start">PGE    /    PUBLIC PROCUREMENT RECORDS</text>
-<text x="1288" y="50" font-size="19" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="end">THAILAND    /    AGREEMENTS    /    v15.41</text>
+<text x="1288" y="50" font-size="19" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="end">THAILAND    /    AGREEMENTS    /    v15.42</text>
 <rect x="54" y="74" width="1235" height="2" rx="0" fill="#365561"/>
-<text x="52" y="150" font-size="52" font-family="Georgia,serif" font-weight="400" fill="#fffaf1" text-anchor="start">A blank field can hide a recorded change</text>
-<text x="56" y="211" font-size="19" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="start">113 PROJECTS FOUND IN BOTH SOURCES</text>
-<rect x="55" y="240" width="44" height="29" rx="4" fill="#ffd09c"/>
-<rect x="109" y="240" width="44" height="29" rx="4" fill="#ffd09c"/>
-<rect x="163" y="240" width="44" height="29" rx="4" fill="#ffd09c"/>
-<rect x="217" y="240" width="44" height="29" rx="4" fill="#ffd09c"/>
-<rect x="271" y="240" width="44" height="29" rx="4" fill="#ffd09c"/>
-<rect x="325" y="240" width="44" height="29" rx="4" fill="#ffd09c"/>
-<rect x="379" y="240" width="44" height="29" rx="4" fill="#ffd09c"/>
-<rect x="433" y="240" width="44" height="29" rx="4" fill="#88e4be"/>
-<rect x="487" y="240" width="44" height="29" rx="4" fill="#88e4be"/>
-<rect x="541" y="240" width="44" height="29" rx="4" fill="#88e4be"/>
-<rect x="595" y="240" width="44" height="29" rx="4" fill="#88e4be"/>
-<rect x="649" y="240" width="44" height="29" rx="4" fill="#88e4be"/>
-<rect x="703" y="240" width="44" height="29" rx="4" fill="#88e4be"/>
-<rect x="757" y="240" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="811" y="240" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="865" y="240" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="919" y="240" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="973" y="240" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="1027" y="240" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="1081" y="240" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="1135" y="240" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="1189" y="240" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="1243" y="240" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="55" y="279" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="109" y="279" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="163" y="279" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="217" y="279" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="271" y="279" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="325" y="279" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="379" y="279" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="433" y="279" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="487" y="279" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="541" y="279" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="595" y="279" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="649" y="279" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="703" y="279" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="757" y="279" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="811" y="279" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="865" y="279" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="919" y="279" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="973" y="279" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="1027" y="279" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="1081" y="279" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="1135" y="279" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="1189" y="279" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="1243" y="279" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="55" y="318" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="109" y="318" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="163" y="318" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="217" y="318" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="271" y="318" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="325" y="318" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="379" y="318" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="433" y="318" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="487" y="318" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="541" y="318" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="595" y="318" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="649" y="318" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="703" y="318" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="757" y="318" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="811" y="318" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="865" y="318" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="919" y="318" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="973" y="318" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="1027" y="318" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="1081" y="318" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="1135" y="318" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="1189" y="318" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="1243" y="318" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="55" y="357" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="109" y="357" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="163" y="357" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="217" y="357" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="271" y="357" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="325" y="357" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="379" y="357" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="433" y="357" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="487" y="357" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="541" y="357" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="595" y="357" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="649" y="357" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="703" y="357" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="757" y="357" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="811" y="357" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="865" y="357" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="919" y="357" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="973" y="357" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="1027" y="357" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="1081" y="357" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="1135" y="357" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="1189" y="357" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="1243" y="357" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="55" y="396" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="109" y="396" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="163" y="396" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="217" y="396" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="271" y="396" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="325" y="396" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="379" y="396" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="433" y="396" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="487" y="396" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="541" y="396" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="595" y="396" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="649" y="396" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="703" y="396" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="757" y="396" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="811" y="396" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="865" y="396" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="919" y="396" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="973" y="396" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="1027" y="396" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="1081" y="396" width="44" height="29" rx="4" fill="#365561"/>
-<rect x="1135" y="396" width="44" height="29" rx="4" fill="#365561"/>
-<text x="54" y="510" font-size="42" font-family="Arial,sans-serif" font-weight="700" fill="#ffd09c" text-anchor="start">7</text>
-<text x="54" y="550" font-size="25" font-family="Arial,sans-serif" font-weight="400" fill="#fffaf1" text-anchor="start">Different prices</text>
-<text x="415" y="510" font-size="42" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="start">6</text>
-<text x="415" y="550" font-size="25" font-family="Arial,sans-serif" font-weight="400" fill="#fffaf1" text-anchor="start">Same price</text>
-<text x="827" y="510" font-size="42" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="start">100</text>
-<text x="827" y="550" font-size="25" font-family="Arial,sans-serif" font-weight="400" fill="#fffaf1" text-anchor="start">No change list in either</text>
-<rect x="55" y="581" width="1232" height="1" rx="0" fill="#365561"/>
-<text x="56" y="624" font-size="25" font-family="Arial,sans-serif" font-weight="400" fill="#fffaf1" text-anchor="start">All 113 procurement fields were empty. CoST supplied 13 change lists.</text>
+<text x="52" y="150" font-size="52" font-family="Georgia,serif" font-weight="400" fill="#fffaf1" text-anchor="start">Where do the two services disagree?</text>
+<text x="55" y="206" font-size="19" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="start">78 PROJECTS WITH A RECORDED PRICE CHANGE</text>
+<text x="54" y="273" font-size="30" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">With a matched summary</text>
+<text x="1040" y="273" font-size="28" font-family="Arial,sans-serif" font-weight="400" fill="#fffaf1" text-anchor="end">24 of 29 differ</text>
+<text x="1288" y="273" font-size="36" font-family="Arial,sans-serif" font-weight="700" fill="#ffd09c" text-anchor="end">82.76%</text>
+<rect x="54" y="296" width="1234" height="40" rx="4" fill="#88e4be"/>
+<rect x="54" y="296" width="1021" height="40" rx="4" fill="#ffd09c"/>
+<text x="54" y="410" font-size="30" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Without a matched summary</text>
+<text x="1040" y="410" font-size="28" font-family="Arial,sans-serif" font-weight="400" fill="#fffaf1" text-anchor="end">3 of 49 differ</text>
+<text x="1288" y="410" font-size="36" font-family="Arial,sans-serif" font-weight="700" fill="#ffd09c" text-anchor="end">6.12%</text>
+<rect x="54" y="433" width="1234" height="40" rx="4" fill="#88e4be"/>
+<rect x="54" y="433" width="76" height="40" rx="4" fill="#ffd09c"/>
+<rect x="54" y="523" width="22" height="22" rx="3" fill="#ffd09c"/>
+<text x="89" y="543" font-size="24" font-family="Arial,sans-serif" font-weight="400" fill="#fffaf1" text-anchor="start">Different amounts</text>
+<rect x="353" y="523" width="22" height="22" rx="3" fill="#88e4be"/>
+<text x="388" y="543" font-size="24" font-family="Arial,sans-serif" font-weight="400" fill="#fffaf1" text-anchor="start">Same amount</text>
+<rect x="54" y="577" width="1235" height="1" rx="0" fill="#365561"/>
+<text x="54" y="621" font-size="23" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">The summary group accounts for 24 of the 27 differences between DGA and ACT.</text>
 </svg>
