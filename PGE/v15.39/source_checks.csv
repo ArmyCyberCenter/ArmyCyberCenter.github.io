@@ -1,0 +1,6 @@
+id,source_kind,document_url,pdf_page,clause_or_cutoff_page,period_end,delivery_view,open_item,file_sha256
+61077369414,annual_candidate,https://webdev.excise.go.th/annual-reports/2019/Resource/eBook/files/extfile/DownloadURL.pdf,90,103,2019-09-30,2019-10-16,signed_history,f7fc77f7b14ec6347c3e231e1533b6c07a0cacd5c272a367fa911cf0cb5543c8
+63107292670,annual_candidate,https://webdev.excise.go.th/annual-reports/2022/files/extfile/DownloadURL.pdf,124,137,2022-09-30,2022-09-09,signed_history,2ad6cd5499f07cafbc571eb3ac1a02c9ecd1884a685ef4a023e0501a0720f948
+61067298418,annual_candidate,https://webdev.excise.go.th/annual-reports/2019/Resource/eBook/files/extfile/DownloadURL.pdf,90,103,2019-09-30,2019-08-26,comparison,f7fc77f7b14ec6347c3e231e1533b6c07a0cacd5c272a367fa911cf0cb5543c8
+62087576777,terms,https://www.excise.go.th/cs/groups/public/documents/document/dwnt/mzyw/~edisp/uatucm360317.pdf,6,5.4,,,receipt_reference,0578ef940a2a24f599e8dec1a466ac9644fc5c4ae8c82f390767ca0d84ab4b93
+66037298094,terms,https://www.excise.go.th/cs/groups/public/documents/document/dwnt/ndky/~edisp/uatucm492335.pdf,7,6.4,,,receipt_reference,aaea986017c4008f9b9e6bba9defebb678c197d5e8ae5b8bd20b8bc36332dc29
