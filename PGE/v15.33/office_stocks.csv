@@ -1,0 +1,77 @@
+id,period,item,opening_satang,opening_side,closing_satang,closing_side,locator
+61077369414,2018-10,construction,0,zero,0,zero,"Sheet1!B121 D121,H121,J121,O121"
+61077369414,2018-10,construction_clearing,0,zero,0,zero,"Sheet1!B122 D122,H122,J122,O122"
+61077369414,2018-10,structures,190334220,debit,190334220,debit,"Sheet1!B60 D60,H60,J60,O60"
+61077369414,2018-10,structures_clearing,0,zero,0,zero,"Sheet1!B62 D62,H62,J62,O62"
+61077369414,2018-11,construction,0,zero,0,zero,"Sheet1!B121 D121,H121,J121,O121"
+61077369414,2018-11,construction_clearing,0,zero,0,zero,"Sheet1!B122 D122,H122,J122,O122"
+61077369414,2018-11,structures,190334220,debit,190334220,debit,"Sheet1!B60 D60,H60,J60,O60"
+61077369414,2018-11,structures_clearing,0,zero,0,zero,"Sheet1!B62 D62,H62,J62,O62"
+61077369414,2018-12,construction,0,zero,114208100,debit,"Sheet1!B121 D121,H121,J121,O121"
+61077369414,2018-12,construction_clearing,0,zero,0,zero,"Sheet1!B122 D122,H122,J122,O122"
+61077369414,2018-12,structures,190334220,debit,266227220,debit,"Sheet1!B60 D60,H60,J60,O60"
+61077369414,2018-12,structures_clearing,0,zero,0,zero,"Sheet1!B62 D62,H62,J62,O62"
+61077369414,2019-01,construction,114208100,debit,114208100,debit,"Sheet1!B121 D121,H121,J121,O121"
+61077369414,2019-01,construction_clearing,0,zero,0,zero,"Sheet1!B122 D122,H122,J122,O122"
+61077369414,2019-01,structures,266227220,debit,266227220,debit,"Sheet1!B60 D60,H60,J60,O60"
+61077369414,2019-01,structures_clearing,0,zero,81088000,debit,"Sheet1!B62 D62,H62,J62,O62"
+61077369414,2019-02,construction,195296100,debit,341264100,debit,"Sheet1!B121 D121,H121,J121,O121"
+61077369414,2019-02,construction_clearing,0,zero,0,zero,"Sheet1!B122 D122,H122,J122,O122"
+61077369414,2019-02,structures,266227220,debit,266227220,debit,"Sheet1!B60 D60,H60,J60,O60"
+61077369414,2019-02,structures_clearing,0,zero,0,zero,"Sheet1!B62 D62,H62,J62,O62"
+61077369414,2019-03,construction,341264100,debit,422352100,debit,"Sheet1!B121 D121,H121,J121,O121"
+61077369414,2019-03,construction_clearing,0,zero,0,zero,"Sheet1!B122 D122,H122,J122,O122"
+61077369414,2019-03,structures,266227220,debit,266227220,debit,"Sheet1!B60 D60,H60,J60,O60"
+61077369414,2019-03,structures_clearing,0,zero,0,zero,"Sheet1!B62 D62,H62,J62,O62"
+61077369414,2019-04,construction,422352100,debit,487232100,debit,p.3
+61077369414,2019-04,construction_clearing,0,zero,0,zero,p.4
+61077369414,2019-04,structures,266227220,debit,266227220,debit,p.2
+61077369414,2019-04,structures_clearing,0,zero,0,zero,p.2
+61077369414,2019-05,construction,487232100,debit,487232100,debit,p.3
+61077369414,2019-05,construction_clearing,0,zero,0,zero,p.4
+61077369414,2019-05,structures,266227220,debit,266227220,debit,p.2
+61077369414,2019-05,structures_clearing,0,zero,0,zero,p.2
+61077369414,2019-06,construction,487232100,debit,565088100,debit,p.3
+61077369414,2019-06,construction_clearing,0,zero,0,zero,p.4
+61077369414,2019-06,structures,266227220,debit,266227220,debit,p.2
+61077369414,2019-06,structures_clearing,0,zero,0,zero,p.2
+61077369414,2019-07,construction,565088100,debit,714312100,debit,p.3
+61077369414,2019-07,construction_clearing,0,zero,0,zero,p.4
+61077369414,2019-07,structures,266227220,debit,266227220,debit,p.2
+61077369414,2019-07,structures_clearing,0,zero,162176000,debit,p.2
+61077369414,2019-08,construction,714312100,debit,1241408100,debit,p.3
+61077369414,2019-08,construction_clearing,0,zero,0,zero,p.4
+61077369414,2019-08,structures,266227220,debit,266227220,debit,p.2
+61077369414,2019-08,structures_clearing,162176000,debit,0,zero,p.2
+61077369414,2019-09,construction,1241408100,debit,1241408100,debit,p.3
+61077369414,2019-09,construction_clearing,0,zero,0,zero,p.4
+61077369414,2019-09,structures,266227220,debit,266227220,debit,p.2
+61077369414,2019-09,structures_clearing,0,zero,0,zero,p.2
+61077369414,2019-10,construction,1241408100,debit,1536895417,debit,p.3
+61077369414,2019-10,construction_clearing,0,zero,0,zero,p.3
+61077369414,2019-10,structures,266227220,debit,266227220,debit,p.2
+61077369414,2019-10,structures_clearing,0,zero,0,zero,p.2
+63107292670,2021-10,construction,252559965,debit,366119965,debit,GL 1211010101
+63107292670,2021-10,construction_clearing,0,zero,0,zero,GL 1211010102
+63107292670,2021-11,construction,366119965,debit,366119965,debit,GL 1211010101
+63107292670,2021-11,construction_clearing,0,zero,113560000,debit,GL 1211010102
+63107292670,2021-12,construction,479679965,debit,479679965,debit,GL 1211010101
+63107292670,2021-12,construction_clearing,0,zero,0,zero,GL 1211010102
+63107292670,2022-01,construction,479679965,debit,479679965,debit,GL 1211010101
+63107292670,2022-01,construction_clearing,0,zero,0,zero,GL 1211010102
+63107292670,2022-02,construction,593239965,debit,593239965,debit,GL 1211010101
+63107292670,2022-02,construction_clearing,0,zero,0,zero,GL 1211010102
+63107292670,2022-03,construction,593239965,debit,593239965,debit,GL 1211010101
+63107292670,2022-03,construction_clearing,0,zero,59323996,credit,GL 1211010102
+63107292670,2022-04,construction,593239965,debit,706799965,debit,p.4
+63107292670,2022-04,construction_clearing,59323996,credit,0,zero,p.4
+63107292670,2022-05,construction,706799965,debit,706799965,debit,p.4
+63107292670,2022-05,construction_clearing,0,zero,0,zero,p.4
+63107292670,2022-06,construction,706799965,debit,695443965,debit,p.4
+63107292670,2022-06,construction_clearing,0,zero,266184628,debit,p.4
+63107292670,2022-07,construction,1077732589,debit,1077732589,debit,p.4
+63107292670,2022-07,construction_clearing,59323996,credit,59323996,credit,p.4
+63107292670,2022-08,construction,1248072589,debit,1248072589,debit,p.4
+63107292670,2022-08,construction_clearing,59323996,credit,59323996,credit,p.4
+63107292670,2022-09,construction,1154680593,debit,1359088593,debit,p.4
+63107292670,2022-09,construction_clearing,0,zero,0,zero,p.4

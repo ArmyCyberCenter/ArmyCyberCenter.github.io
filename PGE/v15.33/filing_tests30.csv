@@ -1,0 +1,7 @@
+object_name,role,projects,readable,compared,final_equal,final_empty,extra_one,extra_empty_equal,one_prior_key,prior_key_diff,below_all,equal_lists,two_each,eight_each
+act_document_2021_split_347.csv,named,1814,1814,1814,813,468,480,468,468,107,74,55,24,2
+act_document_2021_split_347.csv,pair,15,15,15,15,13,2,2,0,0,0,0,0,0
+act_document_2021_split_348.csv,named,1860,1860,1859,835,508,527,508,505,139,107,89,38,2
+act_document_2021_split_348.csv,pair,17,17,17,17,15,3,3,2,1,0,0,0,0
+act_document_2021_split_349.csv,named,1871,1870,1869,863,474,489,474,472,116,87,64,21,1
+act_document_2021_split_349.csv,pair,13,13,13,13,8,4,1,1,0,0,0,0,0
