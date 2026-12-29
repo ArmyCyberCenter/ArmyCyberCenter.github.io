@@ -1,0 +1,4 @@
+id,blocks_pct,award_difference_block,portal_difference_block,placement_tests,placements_fitting,fixed_order_count,last_stage_in_last_block_count,first_and_last_count,unrestricted_count,minimum_inversions,minimum_count,missing_boundaries_pct,finest_pooled_pct,draft_note,weights_pct,draft_digest,pool_drop_count
+61077369414,10% 8% 8% 8% 16% 20% 30%,1,7,49,1,0,360,360,720,1,1,50%,10% 8% 8% 8% 36% 30%,present,10% 8% 8% 8% 8% 12% 8% 8% 18% 12%,c80d5bdc145ec267f64c2fad1393e0dae28fcdb135ab2111488e84986fc2bdac,1
+63107292670,10% 8% 8% 8% 8% 8% 26% 12% 12%,1,7,81,1,0,720,720,1440,3,1,50% 76%,10% 8% 8% 8% 8% 46% 12%,not_seen,10% 8% 8% 8% 8% 12% 8% 8% 18% 12%,bf8db3f1e06bebdd99d43fe2408528f5d4789bc56516387b34b6a8ada1cd2996,2
+61067298418,20% 10% 10% 12% 8% 15% 25%,1,,7,1,0,24,12,120,1,1,60%,20% 10% 10% 12% 23% 25%,present,10% 10% 10% 10% 12% 15% 8% 15% 10%,a92071031d18f650e292c4e2bf06a2f3289fa445d351c7f1f9acd8aa7359e9cf,1

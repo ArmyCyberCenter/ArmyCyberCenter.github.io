@@ -1,0 +1,4 @@
+id,blocks,net_pct,raw_vectors,opening_vectors,low_total_satang,high_total_satang,best_changed_blocks,best_patterns,best_awards,award_satang,first_satang,total_satang,award_match,first_match,total_match,patterns_tested,reversed_first_satang,mixed_patterns,mixed_awards,balanced_awards
+61077369414,7,100,1,1,979540317,979540317,2,1,1,1013600000,988133000,979540317,yes,yes,yes,13183,1005007317,3,1,5
+63107292670,9,90,2,1,1359088593,1359088594,2,1,1,1419500000,1416549965,1359088593,yes,yes,yes,3192,1362038628,5,1,1
+61067298418,7,100,1,1,633248100,633248100,1,1,1,648800000,633248100,633248100,yes,yes,yes,10035,633248100,1,1,1
