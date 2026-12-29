@@ -1,0 +1,275 @@
+id,scope,method,listed,passed,excluded_empty,group_flag,offer_to_filing,same_slots,reverse_slots,marked_row,marked_slot,price_test
+59106040908,single_lot,EB,4,3,0,0,F3 F2 F4 F1,1,1,2,2,observed
+60086069927,single_lot,EB,2,1,0,0,F2 F1,0,2,2,1,observed
+60086110852,single_lot,EB,1,1,0,0,F1,1,1,1,1,observed
+60086126346,single_lot,EB,2,2,0,0,F2 F1,0,2,2,1,observed
+60097263586,single_lot,EB,9,7,0,1,F8 F2 F7 F9 F1 F4 F3 F6 F5,1,3,1,8,observed
+60097273924,single_lot,SEL,1,1,2,0,F1,1,1,1,1,observed
+60107141273,single_lot,SEL,2,2,1,0,F1 F2,2,0,1,1,observed
+60107164625,single_lot,SEL,1,1,1,0,F1,1,1,1,1,observed
+60127070846,single_lot,SEL,2,2,1,0,F1 F2,2,0,2,2,observed
+60127197116,multiple_lots,EB,4,4,0,0,,,,,,excluded
+60127232120,single_lot,EB,2,1,0,0,F2 F1,0,2,2,1,observed
+60127301506,single_lot,EB,2,2,0,0,F2 F1,0,2,1,2,observed
+60127302440,single_lot,EB,4,3,0,0,F4 F2 F3 F1,2,2,4,1,observed
+61017007061,single_lot,EB,6,5,0,1,F3 F6 F2 F4 F5 F1,2,1,3,2,observed
+61017044705,single_lot,EB,2,2,0,0,F1 F2,2,0,2,2,observed
+61017163124,single_lot,EB,2,2,0,0,F1 F2,2,0,1,1,observed
+61017167561,single_lot,EB,1,1,0,0,F1,1,1,1,1,observed
+61017175068,single_lot,EB,3,2,0,0,F2 F1 F3,1,0,2,1,observed
+61017203212,single_lot,EB,3,3,0,0,F1 F3 F2,1,0,1,1,observed
+61017322968,single_lot,EB,9,9,0,0,F8 F9 F3 F4 F7 F2 F6 F5 F1,2,1,4,4,observed
+61017323102,single_lot,EB,4,3,0,0,F2 F1 F3 F4,2,0,1,2,observed
+61017323147,single_lot,EB,1,1,0,0,F1,1,1,1,1,observed
+61017339238,single_lot,EB,1,1,0,0,F1,1,1,1,1,observed
+61027120056,single_lot,SEL,3,1,0,0,F3 F1 F2,0,1,2,1,observed
+61027131391,single_lot,SEL,1,1,2,0,F1,1,1,1,1,observed
+61027330970,single_lot,SEL,2,2,1,0,F2 F1,0,2,2,1,observed
+61027399705,single_lot,EB,2,1,0,1,F1 F2,2,0,1,1,observed
+61027472803,single_lot,EB,2,2,0,0,F1 F2,2,0,1,1,observed
+61037060659,single_lot,EB,2,1,0,0,F2 F1,0,2,2,1,observed
+61037167811,single_lot,EB,7,4,0,1,F3 F7 F4 F1 F5 F6 F2,2,0,7,2,observed
+61037231645,single_lot,EB,2,2,0,0,F1 F2,2,0,1,1,observed
+61037366439,single_lot,SEL,3,1,0,0,F2 F1 F3,1,0,2,1,observed
+61047215637,single_lot,EB,3,3,0,0,F2 F3 F1,0,1,3,1,observed
+61047250590,single_lot,SEL,3,3,0,0,F1 F3 F2,1,0,3,2,observed
+61047279636,single_lot,EB,1,1,0,0,F1,1,1,1,1,observed
+61047329834,single_lot,EB,2,2,0,0,F2 F1,0,2,2,1,observed
+61057038279,single_lot,EB,1,1,0,0,F1,1,1,1,1,observed
+61057315333,single_lot,SEL,3,3,1,0,F3 F2 F1,1,3,2,2,observed
+61057326014,single_lot,SEL,3,3,2,0,F2 F3 F1,0,1,3,1,observed
+61057385676,single_lot,SEL,3,3,1,1,F3 F2 F1,1,3,1,3,observed
+61067212054,single_lot,EB,6,4,0,0,F3 F2 F4 F5 F1 F6,2,1,5,1,observed
+61067298418,single_lot,EB,3,3,0,0,F3 F2 F1,1,3,3,1,observed
+61067326319,single_lot,EB,2,2,0,0,F2 F1,0,2,1,2,observed
+61067384032,single_lot,SEL,3,3,1,0,F2 F3 F1,0,1,2,3,observed
+61067503821,single_lot,EB,10,9,0,0,F9 F5 F1 F8 F2 F10 F7 F4 F6 F3,1,0,10,3,observed
+61077056452,single_lot,EB,7,4,0,0,F5 F2 F3 F4 F7 F6 F1,4,2,3,3,observed
+61077369414,single_lot,EB,2,2,0,0,F2 F1,0,2,2,1,observed
+61077492371,single_lot,EB,5,4,0,0,F5 F2 F3 F4 F1,3,3,2,2,observed
+61087167897,single_lot,EB,4,4,0,0,F3 F1 F2 F4,1,1,2,1,observed
+61087320869,single_lot,EB,3,3,0,0,F3 F2 F1,1,3,1,3,observed
+61087456404,single_lot,EB,6,6,0,0,F1 F6 F2 F5 F4 F3,1,0,6,3,observed
+61097169018,single_lot,SEL,3,3,0,0,F3 F1 F2,0,1,1,3,observed
+61107324123,single_lot,EB,2,2,0,0,F1 F2,2,0,1,1,observed
+61117022421,single_lot,EB,2,2,0,0,F1 F2,2,0,1,1,observed
+61127266857,single_lot,EB,1,1,0,0,F1,1,1,1,1,observed
+62027340754,single_lot,EB,4,3,0,0,F3 F1 F2 F4,1,1,2,1,observed
+62037417248,single_lot,SEL,3,3,0,0,F3 F2 F1,1,3,2,2,observed
+62057004986,single_lot,EB,5,5,0,0,F4 F5 F1 F3 F2,0,0,1,4,observed
+62067105366,single_lot,EB,2,2,0,0,F1 F2,2,0,1,1,observed
+62077067379,single_lot,EB,4,2,0,0,F2 F1 F4 F3,0,0,2,1,observed
+62077187996,single_lot,SEL,3,3,0,0,F3 F1 F2,0,1,3,2,observed
+62077297592,single_lot,SEL,2,2,1,0,F2 F1,0,2,1,2,observed
+62077400465,single_lot,SEL,3,3,0,0,F2 F3 F1,0,1,3,1,observed
+62077567171,single_lot,EB,5,5,0,0,F5 F4 F2 F1 F3,0,2,3,2,observed
+62087482654,single_lot,EB,2,2,0,0,F2 F1,0,2,2,1,observed
+62087576777,unlinked,EB,8,8,,,,,,,,excluded
+62087647747,single_lot,EB,11,11,0,0,F10 F4 F9 F3 F6 F11 F2 F7 F5 F1 F8,0,1,7,2,observed
+62097062230,single_lot,EB,6,4,0,0,F1 F5 F2 F3 F4 F6,2,2,6,6,observed
+62097120868,single_lot,SEL,3,3,0,0,F1 F3 F2,1,0,1,1,observed
+62097305310,single_lot,EB,3,3,0,0,F2 F1 F3,1,0,1,2,observed
+62097327249,single_lot,SEL,3,3,0,0,F3 F2 F1,1,3,3,1,observed
+62097333319,single_lot,SEL,3,3,0,0,F3 F2 F1,1,3,3,1,observed
+62097336116,single_lot,SEL,3,3,0,0,F1 F3 F2,1,0,1,1,observed
+62097342285,single_lot,SEL,2,2,1,0,F1 F2,2,0,1,1,observed
+62097374017,single_lot,EB,3,2,0,0,F3 F1 F2,0,1,2,1,observed
+62097383286,single_lot,SEL,2,2,1,0,F1 F2,2,0,1,1,observed
+62097390245,single_lot,EB,5,5,0,0,F5 F3 F4 F1 F2,0,1,3,4,observed
+62097421735,single_lot,SEL,3,3,0,0,F1 F2 F3,3,1,3,3,observed
+62097466418,multiple_lots,EB,6,6,0,0,,,,,,excluded
+62097469547,single_lot,EB,3,3,0,0,F3 F2 F1,1,3,3,1,observed
+62097579465,single_lot,SEL,3,3,0,0,F1 F2 F3,3,1,2,2,observed
+62107049015,single_lot,SEL,3,3,0,0,F3 F2 F1,1,3,2,2,observed
+62107083511,single_lot,EB,3,3,0,0,F3 F2 F1,1,3,3,1,observed
+62107144683,single_lot,SEL,3,3,0,0,F3 F2 F1,1,3,2,2,observed
+62107146781,single_lot,SEL,3,3,0,0,F1 F2 F3,3,1,3,3,observed
+62107194451,single_lot,EB,5,2,0,0,F3 F2 F5 F4 F1,2,1,5,1,observed
+62107203913,single_lot,EB,7,2,0,1,F7 F3 F2 F4 F1 F6 F5,2,2,3,2,observed
+62107213803,single_lot,EB,3,2,0,0,F2 F3 F1,0,1,3,1,observed
+62107290097,single_lot,EB,5,4,0,0,F2 F1 F5 F3 F4,0,0,1,2,observed
+62107331476,single_lot,EB,2,2,0,0,F2 F1,0,2,2,1,observed
+62117061252,single_lot,EB,15,15,0,0,F10 F7 F11 F8 F1 F5 F13 F2 F15 F3 F14 F12 F9 F6 F4,1,0,6,5,observed
+62117106032,single_lot,EB,2,2,0,0,F2 F1,0,2,2,1,observed
+62117116975,single_lot,EB,14,13,0,0,F1 F2 F10 F3 F5 F11 F12 F13 F9 F4 F14 F7 F8 F6,4,0,7,12,observed
+62117148949,single_lot,EB,2,2,0,0,F2 F1,0,2,2,1,observed
+62117250100,single_lot,EB,12,6,0,1,F1 F9 F3 F10 F8 F11 F7 F2 F6 F4 F12 F5,3,1,10,4,observed
+62117328465,single_lot,EB,4,4,0,0,F2 F1 F3 F4,2,0,2,1,observed
+62117343199,single_lot,EB,8,7,0,0,F6 F1 F8 F7 F2 F4 F3 F5,0,0,5,2,observed
+62117403215,single_lot,SEL,3,3,0,0,F1 F2 F3,3,1,1,1,observed
+62127044999,single_lot,EB,8,5,0,0,F7 F1 F4 F6 F3 F8 F2 F5,0,1,4,6,observed
+62127159067,single_lot,EB,10,4,0,1,F8 F6 F7 F4 F2 F3 F5 F9 F10 F1,1,1,,,no_marker
+62127180147,single_lot,EB,10,8,0,0,F9 F8 F7 F5 F3 F2 F6 F1 F10 F4,0,0,10,4,observed
+62127209213,single_lot,EB,7,7,0,0,F4 F3 F6 F5 F2 F1 F7,1,0,5,2,observed
+62127280785,single_lot,EB,3,3,0,0,F3 F1 F2,0,1,2,1,observed
+62127317957,single_lot,EB,5,2,0,1,F2 F3 F4 F1 F5,1,0,1,2,observed
+63017007746,single_lot,EB,5,5,0,0,F3 F4 F5 F2 F1,0,3,1,3,observed
+63017201931,single_lot,SEL,1,1,2,0,F1,1,1,1,1,observed
+63017202489,single_lot,SEL,3,3,0,0,F3 F2 F1,1,3,2,2,observed
+63017261162,single_lot,EB,3,2,0,0,F3 F2 F1,1,3,2,2,observed
+63017276682,single_lot,EB,6,6,0,0,F2 F3 F4 F5 F1 F6,1,1,5,1,observed
+63017281073,single_lot,EB,9,9,0,1,F7 F8 F1 F9 F2 F4 F3 F5 F6,0,3,9,6,observed
+63017306435,single_lot,SEL,3,3,1,0,F3 F2 F1,1,3,2,2,observed
+63017545442,single_lot,EB,4,2,0,1,F2 F3 F4 F1,0,2,,,no_marker
+63027070231,single_lot,EB,2,2,0,0,F1 F2,2,0,1,1,observed
+63027169413,single_lot,EB,8,8,0,0,F3 F1 F8 F4 F5 F2 F6 F7,2,0,5,5,observed
+63027220268,single_lot,EB,6,5,0,1,F4 F2 F5 F6 F1 F3,1,0,4,6,observed
+63037104719,single_lot,SEL,1,1,1,0,F1,1,1,1,1,observed
+63037115722,single_lot,SEL,3,3,0,0,F1 F2 F3,3,1,3,3,observed
+63037130572,single_lot,SEL,3,3,0,0,F1 F2 F3,3,1,2,2,observed
+63037213710,single_lot,EB,5,5,0,0,F3 F5 F1 F4 F2,1,0,3,1,observed
+63037568224,single_lot,SEL,3,2,0,0,F1 F3 F2,1,0,1,1,observed
+63047076661,single_lot,EB,6,6,0,0,F2 F6 F1 F3 F4 F5,0,1,3,1,observed
+63047312689,single_lot,EB,5,5,0,0,F4 F3 F5 F1 F2,0,0,4,1,observed
+63047359668,single_lot,EB,8,1,0,0,F1 F7 F5 F6 F4 F8 F2 F3,1,3,8,3,observed
+63047412761,single_lot,SEL,2,2,0,0,F1 F2,2,0,1,1,observed
+63047532532,single_lot,EB,10,10,0,0,F9 F3 F10 F1 F2 F6 F8 F4 F5 F7,1,0,10,7,observed
+63057057067,single_lot,EB,2,2,0,0,F2 F1,0,2,2,1,observed
+63057167517,single_lot,EB,5,5,0,0,F4 F3 F1 F5 F2,0,0,2,3,observed
+63057174068,single_lot,EB,3,3,0,0,F3 F2 F1,1,3,3,1,observed
+63057336545,single_lot,EB,2,2,0,0,F2 F1,0,2,2,1,observed
+63057341183,single_lot,SEL,3,3,0,0,F3 F1 F2,0,1,1,3,observed
+63057372500,single_lot,EB,2,2,0,0,F2 F1,0,2,2,1,observed
+63067288656,single_lot,EB,1,1,0,0,F1,1,1,1,1,observed
+63077237965,single_lot,EB,6,6,0,1,F3 F6 F1 F4 F2 F5,1,1,1,3,observed
+63077286899,single_lot,SEL,2,2,0,0,F1 F2,2,0,1,1,observed
+63077289345,single_lot,SEL,2,2,0,0,F1 F2,2,0,1,1,observed
+63077548356,single_lot,SEL,2,2,0,0,F1 F2,2,0,1,1,observed
+63087020203,single_lot,EB,2,2,0,0,F2 F1,0,2,1,2,observed
+63087089545,single_lot,EB,3,3,0,0,F3 F2 F1,1,3,2,2,observed
+63087096274,single_lot,EB,10,10,0,0,F2 F5 F8 F7 F1 F4 F3 F6 F10 F9,0,2,9,10,observed
+63087415491,single_lot,SEL,3,3,0,0,F3 F1 F2,0,1,3,2,observed
+63087673438,single_lot,EB,4,3,0,0,F3 F2 F4 F1,1,1,3,4,observed
+63097606997,single_lot,EB,6,4,0,0,F2 F1 F3 F4 F6 F5,2,0,2,1,observed
+63107194022,single_lot,SEL,3,3,0,0,F1 F2 F3,3,1,3,3,observed
+63107233617,single_lot,SEL,3,3,0,0,F2 F1 F3,1,0,3,3,observed
+63107270395,single_lot,SEL,3,3,0,0,F1 F2 F3,3,1,1,1,observed
+63107292670,single_lot,EB,3,2,0,0,F2 F1 F3,1,0,3,3,observed
+63107303393,single_lot,SEL,3,3,0,0,F1 F2 F3,3,1,2,2,observed
+63107343089,single_lot,SEL,3,3,0,0,F1 F2 F3,3,1,3,3,observed
+63117048046,single_lot,EB,4,4,0,0,F2 F1 F3 F4,2,0,4,4,observed
+63117141415,single_lot,SEL,3,3,1,0,F1 F3 F2,1,0,1,1,observed
+63117219129,single_lot,EB,2,2,0,0,F2 F1,0,2,1,2,observed
+63117385011,single_lot,EB,6,6,0,0,F4 F6 F3 F2 F1 F5,1,0,2,6,observed
+63127118896,single_lot,EB,3,2,0,0,F3 F2 F1,1,3,2,2,observed
+63127132460,single_lot,SEL,3,3,0,0,F2 F3 F1,0,1,1,2,observed
+63127148227,single_lot,EB,2,1,0,0,F2 F1,0,2,2,1,observed
+63127167881,single_lot,EB,3,3,0,0,F1 F2 F3,3,1,1,1,observed
+63127216443,single_lot,SEL,3,3,0,0,F1 F2 F3,3,1,3,3,observed
+63127239565,single_lot,EB,2,2,0,0,F2 F1,0,2,2,1,observed
+63127419203,single_lot,EB,3,3,0,0,F1 F2 F3,3,1,2,2,observed
+64017012017,single_lot,SEL,3,3,0,0,F2 F3 F1,0,1,3,1,observed
+64017012787,single_lot,SEL,3,3,0,0,F3 F2 F1,1,3,3,1,observed
+64017123956,single_lot,SEL,3,3,0,0,F1 F3 F2,1,0,2,3,observed
+64017406166,single_lot,EB,9,6,0,0,F4 F2 F5 F8 F6 F3 F1 F9 F7,1,0,4,8,observed
+64017484697,single_lot,EB,2,2,0,0,F2 F1,0,2,1,2,observed
+64027006299,single_lot,EB,2,2,0,0,F2 F1,0,2,2,1,observed
+64027087812,single_lot,EB,2,2,0,0,F1 F2,2,0,1,1,observed
+64027101698,single_lot,SEL,3,3,0,0,F3 F2 F1,1,3,1,3,observed
+64027301747,single_lot,SEL,3,3,0,0,F2 F3 F1,0,1,2,3,observed
+64037246005,single_lot,EB,5,4,0,0,F3 F5 F4 F2 F1,0,2,3,4,observed
+64037306985,single_lot,EB,7,5,0,0,F2 F4 F5 F6 F7 F1 F3,0,1,3,5,observed
+64037442565,single_lot,SEL,3,3,0,0,F1 F2 F3,3,1,3,3,observed
+64047134426,single_lot,EB,6,5,0,0,F5 F4 F1 F6 F2 F3,0,1,4,6,observed
+64047187051,single_lot,SEL,3,3,0,0,F3 F1 F2,0,1,2,1,observed
+64047455674,single_lot,EB,5,5,0,0,F5 F2 F3 F1 F4,2,2,5,4,observed
+64057216869,single_lot,EB,9,8,0,0,F6 F2 F1 F8 F4 F5 F9 F3 F7,1,0,2,2,observed
+64057379797,single_lot,EB,3,3,0,0,F2 F1 F3,1,0,2,1,observed
+64067060923,single_lot,EB,2,2,0,0,F2 F1,0,2,1,2,observed
+64067176772,single_lot,EB,3,2,0,0,F2 F3 F1,0,1,3,1,observed
+64067451778,single_lot,SEL,2,2,1,0,F2 F1,0,2,1,2,observed
+64067564242,single_lot,EB,21,20,0,0,F2 F5 F1 F15 F3 F12 F21 F16 F19 F17 F10 F7 F9 F8 F14 F18 F4 F6 F11 F20 F13,1,2,15,14,observed
+64077164495,single_lot,EB,12,9,0,0,F12 F6 F9 F1 F2 F3 F8 F11 F7 F4 F5 F10,0,1,4,1,observed
+64077174621,single_lot,EB,10,10,0,0,F9 F10 F6 F1 F3 F2 F4 F8 F7 F5,1,1,9,7,observed
+64077290892,single_lot,EB,4,3,0,0,F1 F4 F3 F2,2,0,3,3,observed
+64087082257,single_lot,EB,10,8,0,0,F6 F3 F10 F4 F9 F1 F8 F5 F7 F2,1,0,5,9,observed
+64097787503,single_lot,SEL,2,2,4,0,F1 F2,2,0,2,2,observed
+64107043877,single_lot,SEL,3,3,0,0,F1 F2 F3,3,1,3,3,observed
+64107046826,single_lot,SEL,3,3,0,0,F1 F2 F3,3,1,2,2,observed
+64107059571,single_lot,SEL,3,3,0,0,F1 F2 F3,3,1,2,2,observed
+64107059685,single_lot,SEL,3,3,0,0,F1 F2 F3,3,1,3,3,observed
+64107075277,single_lot,SEL,3,3,0,0,F1 F2 F3,3,1,2,2,observed
+64107088536,single_lot,SEL,3,3,0,0,F1 F2 F3,3,1,3,3,observed
+64107088844,single_lot,SEL,3,3,0,0,F3 F2 F1,1,3,2,2,observed
+64107088851,single_lot,SEL,3,3,0,0,F1 F2 F3,3,1,3,3,observed
+64107091146,single_lot,SEL,3,3,0,0,F3 F1 F2,0,1,2,1,observed
+64107106455,single_lot,SEL,3,3,0,0,F1 F2 F3,3,1,3,3,observed
+64117104067,single_lot,EB,2,2,0,0,F2 F1,0,2,2,1,observed
+64117110589,single_lot,EB,2,2,0,0,F1 F2,2,0,2,2,observed
+64117231579,single_lot,SEL,3,3,0,0,F2 F3 F1,0,1,2,3,observed
+64117257857,single_lot,EB,2,2,0,0,F2 F1,0,2,2,1,observed
+64127111470,single_lot,EB,5,2,0,0,F1 F5 F3 F4 F2,3,1,3,3,observed
+64127341793,single_lot,SEL,3,3,0,0,F3 F2 F1,1,3,1,3,observed
+65017143414,single_lot,SEL,3,3,0,0,F2 F3 F1,0,1,3,1,observed
+65017143495,single_lot,SEL,3,3,0,0,F3 F2 F1,1,3,3,1,observed
+65017143649,single_lot,SEL,3,3,0,0,F3 F2 F1,1,3,3,1,observed
+65037232996,single_lot,EB,2,2,0,0,F2 F1,0,2,2,1,observed
+65047134956,single_lot,EB,1,1,0,0,F1,1,1,1,1,observed
+65047154209,single_lot,EB,2,2,0,0,F2 F1,0,2,2,1,observed
+65087251464,single_lot,EB,2,2,0,1,F2 F1,0,2,1,2,observed
+65087304870,single_lot,EB,2,2,0,0,F2 F1,0,2,2,1,observed
+65087591309,single_lot,EB,3,3,0,0,F3 F2 F1,1,3,1,3,observed
+65097223828,single_lot,SEL,3,3,0,0,F3 F2 F1,1,3,2,2,observed
+65097250292,single_lot,SEL,2,2,1,0,F1 F2,2,0,1,1,observed
+65097257209,single_lot,SEL,3,3,0,0,F1 F2 F3,3,1,3,3,observed
+65097257345,single_lot,SEL,3,3,0,0,F1 F2 F3,3,1,3,3,observed
+65097261722,single_lot,SEL,2,2,1,0,F2 F1,0,2,2,1,observed
+65097275175,single_lot,SEL,3,3,0,0,F1 F2 F3,3,1,3,3,observed
+65097275332,single_lot,SEL,3,3,0,0,F2 F3 F1,0,1,3,1,observed
+65097275493,single_lot,SEL,3,3,0,0,F2 F1 F3,1,0,3,3,observed
+65097285170,single_lot,SEL,2,2,1,0,F2 F1,0,2,1,2,observed
+65097311653,single_lot,SEL,3,3,0,0,F1 F3 F2,1,0,1,1,observed
+65097337354,single_lot,SEL,3,3,0,0,F1 F2 F3,3,1,3,3,observed
+65097346507,single_lot,SEL,3,3,0,0,F1 F2 F3,3,1,3,3,observed
+65097347528,single_lot,SEL,3,3,0,0,F3 F2 F1,1,3,1,3,observed
+65097364192,single_lot,SEL,3,3,0,0,F1 F3 F2,1,0,1,1,observed
+65097407348,single_lot,SEL,3,3,0,0,F3 F2 F1,1,3,2,2,observed
+65097457448,single_lot,SEL,3,3,0,0,F2 F3 F1,0,1,3,1,observed
+65107013923,single_lot,SEL,3,3,0,0,F1 F3 F2,1,0,3,2,observed
+65107094274,multiple_lots,EB,3,3,0,0,,,,,,excluded
+65117048259,single_lot,SEL,3,3,0,0,F1 F3 F2,1,0,1,1,observed
+65117454179,single_lot,EB,2,2,0,0,F2 F1,0,2,2,1,observed
+65127203717,single_lot,SEL,3,3,0,0,F3 F2 F1,1,3,2,2,observed
+65127290479,single_lot,EB,8,8,0,0,F8 F1 F7 F4 F6 F5 F3 F2,1,1,3,7,observed
+65127363861,single_lot,EB,3,3,0,0,F3 F2 F1,1,3,2,2,observed
+66017194559,single_lot,EB,4,2,0,0,F4 F2 F1 F3,1,1,3,1,observed
+66017403090,single_lot,EB,3,2,0,1,F3 F1 F2,0,1,1,3,observed
+66017412922,single_lot,EB,1,1,0,0,F1,1,1,1,1,observed
+66017418270,single_lot,EB,7,5,0,0,F4 F7 F3 F6 F2 F1 F5,1,0,3,3,observed
+66017514513,single_lot,EB,1,1,0,0,F1,1,1,1,1,observed
+66027488506,single_lot,SEL,1,1,1,0,F1,1,1,1,1,observed
+66037131984,single_lot,EB,1,1,0,0,F1,1,1,1,1,observed
+66037298094,unlinked,EB,2,2,,,,,,,,excluded
+66049067761,single_lot,SEL,2,2,0,0,F2 F1,0,2,2,1,observed
+66069130341,single_lot,EB,2,2,0,0,F1 F2,2,0,2,2,observed
+66069162121,single_lot,EB,3,2,0,0,F3 F2 F1,1,3,1,3,observed
+66089064487,single_lot,EB,4,2,0,0,F4 F1 F3 F2,1,1,1,4,observed
+66089244684,single_lot,EB,2,2,0,0,F1 F2,2,0,1,1,observed
+67039334324,single_lot,EB,3,3,0,0,F1 F3 F2,1,0,2,3,observed
+67039338032,single_lot,EB,3,3,0,1,F3 F1 F2,0,1,1,3,observed
+67039342972,single_lot,EB,2,2,0,0,F2 F1,0,2,1,2,observed
+67039406484,single_lot,EB,2,2,0,0,F2 F1,0,2,1,2,observed
+67049310800,single_lot,EB,2,2,0,0,F2 F1,0,2,2,1,observed
+67059575943,single_lot,EB,3,3,0,0,F2 F3 F1,0,1,2,3,observed
+67069083858,single_lot,EB,2,1,0,1,F1 F2,2,0,1,1,observed
+67069412508,single_lot,EB,3,3,0,0,F2 F3 F1,0,1,3,1,observed
+67069497360,single_lot,EB,5,2,0,0,F1 F2 F4 F5 F3,2,0,5,3,observed
+67079098180,single_lot,EB,3,3,0,0,F2 F1 F3,1,0,2,1,observed
+67089364949,single_lot,EB,2,1,0,0,F2 F1,0,2,1,2,observed
+67099251932,single_lot,EB,3,3,0,0,F1 F3 F2,1,0,1,1,observed
+67099422829,single_lot,SEL,3,3,0,0,F3 F1 F2,0,1,1,3,observed
+67099551533,single_lot,SEL,2,2,1,0,F1 F2,2,0,1,1,observed
+67099551787,single_lot,SEL,3,3,0,0,F1 F2 F3,3,1,2,2,observed
+67099598574,single_lot,EB,4,4,0,0,F4 F2 F1 F3,1,1,1,4,observed
+67109033360,single_lot,EB,3,3,0,0,F1 F3 F2,1,0,1,1,observed
+67119278315,single_lot,EB,5,5,0,0,F5 F2 F4 F1 F3,1,1,3,4,observed
+67119545177,single_lot,SEL,3,3,0,0,F1 F3 F2,1,0,1,1,observed
+67129440340,single_lot,SEL,2,2,1,0,F2 F1,0,2,2,1,observed
+68029130193,single_lot,SEL,1,1,2,0,F1,1,1,1,1,observed
+68029406154,single_lot,SEL,1,1,3,0,F1,1,1,1,1,observed
+68039120126,single_lot,EB,2,2,0,0,F2 F1,0,2,2,1,observed
+68039325515,single_lot,EB,5,4,0,0,F5 F1 F4 F2 F3,0,2,5,3,observed
+68039536052,single_lot,EB,3,3,0,0,F1 F3 F2,1,0,1,1,observed
+68049142355,single_lot,EB,2,2,0,0,F2 F1,0,2,2,1,observed
+68099400450,single_lot,SEL,2,2,1,0,F1 F2,2,0,2,2,not_displayed
+68099469706,single_lot,SEL,3,3,0,0,F3 F1 F2,0,1,3,2,not_displayed

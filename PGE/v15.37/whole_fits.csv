@@ -1,0 +1,6 @@
+id,action,reduce_line,reduce_qty,second_line,second_qty,base_satang,model
+61077369414,two_reductions,11,123,9,24,6627600,factored
+61077369414,one_increase,7,142,9,2,6627600,factored
+61077369414,one_increase,8,142,9,2,6627600,factored
+61077369414,one_increase,11,155,7,8,6627600,factored
+61077369414,one_increase,11,155,8,8,6627600,factored
