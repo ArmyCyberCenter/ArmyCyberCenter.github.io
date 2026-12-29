@@ -1,0 +1,9 @@
+id,location,signed,utc_day,dga_status,act_status,matched_key,matched_reference,project_satang,dga_satang,act_satang,print_satang,print_source,offer_satang,offer_minus_dga_satang,dga_minus_print_satang
+61077369414,Bua Yai,2018-09-18,2018-09-18,Contract Ended,สิ้นสุดสัญญา,yes,yes,1422850000,988133000,988133000,979540317,retained e-GP report,1013600000,25467000,8592683
+63107292670,Ban Phue,2021-04-30,2021-04-30,In Progress,ระหว่างดำเนินการ,yes,yes,1703340000,1416549965,1416549965,1359088593,retained e-GP report,1419500000,2950035,57461372
+63057174068,Phuket,2020-07-14,2020-07-14,In Progress,ระหว่างดำเนินการ,yes,yes,2204800000,1908000000,1908000000,1894944845,retained e-GP report,1908000000,0,13055155
+61067298418,Phimai,2018-08-23,2018-08-23,Contract Ended,สิ้นสุดสัญญา,yes,yes,868950000,633248100,633248100,633248100,retained e-GP report,648800000,15551900,0
+61037231645,Pong Nam Ron,2018-05-03,2018-05-03,Contract Ended,สิ้นสุดสัญญา,yes,yes,935270000,739900000,739900000,,,,,
+60127451436,Prachin Buri,2018-03-26,2018-03-25,In Progress,ส่งงานครบถ้วน,yes,yes,1786280000,1595000000,1464887375,1464887375,archived e-GP summary,1595000000,0,130112625
+61037167811,Amnat Charoen,2018-05-24,2018-05-24,Contract Ended,สิ้นสุดสัญญา,yes,yes,1785450000,1480000000,1480000000,,,,,
+61017007061,Mukdahan,2018-03-26,2018-03-26,Contract Ended,สิ้นสุดสัญญา,yes,yes,1902240000,1531000000,1531000000,,,,,

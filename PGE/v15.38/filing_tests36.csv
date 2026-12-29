@@ -1,0 +1,10 @@
+test_key,project_id,evidence_key,test_description,outcome,missing_record
+check_after,62087576777,after,Does the timing fit item 3.2?,Timing fits. Change unverified.,Certificate linking the entities and any signed amendment
+check_before,66037298094,before,Does the record establish winner status at conversion?,Unknown. Registration precedes signing.,"Dated selection decision, conversion certificate and signed contract"
+check_scope,66037298094,scope,Can a label establish the type of conversion?,Unverified,Registry record linking both legal forms
+check_ordering,62087576777,ordering,Can a monthly reference identify an original quotation?,No direct link,Successful submission receipt linked to quotation and committee decision
+check_archive,62087576777,archive,Is a September download linked here?,No link in capture,September 2019 monthly summary
+check_placeholder,62087576777,placeholder,Does this anchor lead to a document?,Placeholder in capture,September 2019 monthly summary and its attachments
+check_fields,66037298094,fields,Can a reference price replace a quotation?,Separate fields,Original quotation and corresponding receipt
+check_row,66037298094,row,Does the row bind either filing to its quotation?,Unverified,Both successful submission receipts linked to quotations and committee decisions
+check_neighbors,66037298094,neighbors,Is that presentation unique to row 2 on this page?,Also visible in both adjacent rows,Underlying monthly worksheet or supporting schedule

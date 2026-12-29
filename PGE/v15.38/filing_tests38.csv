@@ -1,0 +1,15 @@
+test_key,project_id,evidence_key,test_description,outcome,missing_record
+check_parts,62087576777,parts,Does the schedule establish the bidder on its own?,Two separate document lists,Part 1 and Part 2 indexes linked to each of the eight successful filings
+check_inventory,62087576777,inventory,Would the absence of a list PDF prove there was no list?,No separate upload required,Original system lists with their filing references
+check_timing,62087576777,timing,Can the 2022 guidance explain the earlier document set?,Earlier filing,Contemporaneous document review for each quotation
+check_review,62087576777,review,Is the first time the buyer can see the file a submission time?,Separate stages,Submission time and review record tied to the same quotation
+check_repeat,62087576777,repeat,Does one filename select one document?,Three different rows share it,Filing reference and document slot for each attachment
+check_checkbox,62087576777,checkbox,Does a positive check guarantee an uploaded file?,The example shows otherwise,Document status and actual attachment inventory for each filing
+check_copy,66037298094,copy,Do the terms prove that a bidder uploaded the certificate?,Evidence source unknown,Part 1 index and origin of each company document for both filings
+check_option,66037298094,option,Does the guidance precede filing?,"Yes, use unverified",Record of the evidence route for each filing
+check_agency,66037298094,agency,Does agency access establish what the bidder submitted?,Separate checks,Dated review record linked to each submission
+check_asof,66037298094,asof,Can a later registry view establish the name shown at filing?,Historical snapshot needed,"As-of date, legal form and change note linked to each quotation"
+check_meeting,66037298094,meeting,Are meeting date and data date interchangeable?,Two distinct dates,Original event date and timestamp of the record used in review
+check_start,66037298094,start,Does the bulletin document a project lookup?,Policy summary only,Tender-specific review history
+check_screen,66037298094,screen,Does the slide supply a second registry observation?,Same example,Source and date of the actual extract if retained
+check_print,66037298094,print,Does a print timestamp establish the original filing time?,Printing depends on the review process,Successful submission record and original quotation for each of the two filings
