@@ -1,0 +1,5 @@
+id,fy,issue,archive_sequence,reference_pattern,agreement_date,archive_satang,dga_satang,egp_satang,balance_satang,earlier_budget_satang,annual_budget_satang,reduction_satang,recipients,matched_nonempty,blank_assigned,resolution,archive_link,archive_file_hash
+61077369414,2561,amount,15285,month,2018-09-18,988133000,988133000,979540317,8592683,,,,,,,open,https://data.go.th/dataset/cgd-contract-2561,b5e831a35b4dbb58b217ea9e6470ae21cd78e2cb099cf096d19c78b7cdd4260b
+62087576777,2562,receipt,67403,month,2019-09-20,147660000,147660000,147660000,,,,,32,7,no,open,https://data.go.th/dataset/cgd-contract-2562,0a933e59104640d80e22b59b1a9194e233efcd6daa52e2433f8e3d4901235d2e
+63107292670,2564,amount,2018,zero,2021-04-30,1416549965,1416549965,1359088593,57461372,340670000,1362670000,3581407,,,,open,https://data.go.th/dataset/cdg-contract-2564,7bad2df0755bb8f7eac0e7429283313fa1963c52cea50571c0395c289e3a524a
+66037298094,2566,receipt,690,exact,2023-06-22,1572880000,1572880000,1572880000,,,,,9,1,no,open,https://data.go.th/dataset/cdg-contract-2566,5020765615f69f20dffe7023d29ed11288efe5dab3d8db2e7709518c4fb11c36

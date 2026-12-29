@@ -1,0 +1,9 @@
+source,kind,unit,url,sha256
+2024-05.pdf,buyer,monthly_report,https://excise.go.th/cs/groups/public/documents/document/dwnt/ntuw/~edisp/uatucm550934.pdf,212fa3b603bb260bea3ffe2a3eb954550d982c988b56b707c3685ff1d05ef7e4
+2025-11.pdf,buyer,monthly_report,https://excise.go.th/cs/groups/public/documents/document/dwnt/njuz/~edisp/uatucm653277.pdf,8e08f2e5cd0f5b91a1ec60b3bd6060c7f028127719584d205982f7df2142ff05
+2025-11.xlsx,buyer,monthly_report,https://excise.go.th/cs/groups/public/documents/document/dwnt/njuz/~edisp/uatucm653276.xlsx,e57df5ed78ea5216f227e293973a46b63ab9a67073596a0922df86acba5e3e3f
+2025-12.pdf,buyer,monthly_report,https://excise.go.th/cs/groups/public/documents/document/dwnt/njuz/~edisp/uatucm653284.pdf,f922eafafa7281f73c1ee2ff2b9c716738082ce0786f692a46e57962f1eebffe
+2025-12.xlsx,buyer,monthly_report,https://excise.go.th/cs/groups/public/documents/document/dwnt/njuz/~edisp/uatucm653285.xlsx,f3b688dc2dba448b66e6b4486af0626dcbedd2c7cf4032f64c14f7ff483de3cb
+DGA_515,public_service,project_detail,https://api-govspending.data.go.th/api/get/egp/project_detail?project_id=67049350771&year=2567,ffb195276e5da723da456b7a8e36ab46f633cb3d5be9b579b9f3cd5a49db5ccd
+DGA_517,public_service,project_detail,https://api-govspending.data.go.th/api/get/egp/project_detail?project_id=67029474802&year=2567,c31cb2fb66e037031c8798aa8e6e6e73b6bfbd5465bd39daff7731deef7d3350
+DGA_197,public_service,project_detail,https://api-govspending.data.go.th/api/get/egp/project_detail?project_id=68129099817&year=2569,f082586076d6d607218a23f146bb5b3485ede9e9166bda172ff09b650fb1a176
