@@ -1,0 +1,5 @@
+id,act_summary_satang,act_winner_satang,act_gov_satang,act_i0_satang,dga_precise_satang,print_satang,act_current_satang,control_match,reference_match,date_match,seller_key_match,label_relation,act_i0_status,print_status,pull_utc
+61077369414,988133000,988133000,988133000,979540317,988133000,979540317,988133000,yes,yes,yes,yes,same,delivery_complete,delivery_complete,
+63107292670,1416550000,1416550000,1416550000,1416549965,1416549965,1359088593,1416549965,yes,yes,yes,yes,same,on_schedule,delivery_complete,2022-04-03T20:07:52.234Z
+61067298418,633248100,633248100,633248100,633248100,633248100,633248100,633248100,yes,yes,yes,yes,same,delivery_complete,delivery_complete,
+62087576777,147660000,147660000,147660000,147660000,147660000,147660000,147660000,yes,yes,yes,yes,different,contract_or_po,delivery_complete,

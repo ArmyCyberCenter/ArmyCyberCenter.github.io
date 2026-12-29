@@ -1,0 +1,4 @@
+sequence,prior_sequence,period,sheet,physical_row,signed,amount_satang,months,unit_satang,difference_satang,days_to_form
+40,27,2024-12,3,22,2024-12-26,1640000000,12,136666600,800,267
+41,22,2025-01,3,7,2025-01-23,2810000000,12,234166600,800,239
+61,55,2024-12,3,35,2024-12-27,1850000000,12,154166600,800,266

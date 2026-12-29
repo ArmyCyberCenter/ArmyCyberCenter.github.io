@@ -1,62 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="648" viewBox="0 0 1344 648" role="img" aria-labelledby="title desc"><title id="title">When matching amounts deserve a second look</title><desc id="desc">Two services agree on 18 of 21 projects. For two of these 18, a separately retained report shows a lower amount. Eleven projects lack a report for comparison.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="648" viewBox="0 0 1344 648" role="img" aria-labelledby="title desc"><title id="title">How much can rounding explain?</title><desc id="desc">Compare the same 5,873 contract details with winner amounts and project totals. Green marks exact matches, gold marks additional matches after rounding and red marks differences that remain.</desc>
 <rect x="0" y="0" width="1344" height="648" rx="0" fill="#102e39"/>
 <text x="54" y="50" font-size="20" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="start">PGE    /    PUBLIC PROCUREMENT RECORDS</text>
-<text x="1288" y="50" font-size="19" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="end">THAILAND    /    AGREEMENTS    /    v15.39</text>
+<text x="1288" y="50" font-size="19" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="end">THAILAND    /    AGREEMENTS    /    v15.40</text>
 <rect x="54" y="74" width="1235" height="2" rx="0" fill="#365561"/>
-<text x="52" y="150" font-size="52" font-family="Georgia,serif" font-weight="400" fill="#fffaf1" text-anchor="start">When matching amounts deserve a second look</text>
-<text x="55" y="203" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="start">CONTRACT SUMMARIES</text>
-<text x="1278" y="203" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="end">PROJECTS</text>
-<text x="54" y="270" font-size="30" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">ACT index</text>
-<rect x="389" y="231" width="56" height="54" rx="6" fill="#ffd09c"/>
-<text x="417" y="269" font-size="32" font-family="Arial,sans-serif" font-weight="700" fill="#102e39" text-anchor="middle">≠</text>
-<rect x="456" y="231" width="56" height="54" rx="6" fill="#ffd09c"/>
-<text x="484" y="269" font-size="32" font-family="Arial,sans-serif" font-weight="700" fill="#102e39" text-anchor="middle">≠</text>
-<rect x="523" y="231" width="56" height="54" rx="6" fill="#ffd09c"/>
-<text x="551" y="269" font-size="32" font-family="Arial,sans-serif" font-weight="700" fill="#102e39" text-anchor="middle">≠</text>
-<rect x="590" y="231" width="56" height="54" rx="6" fill="#88e4be"/>
-<text x="618" y="269" font-size="32" font-family="Arial,sans-serif" font-weight="700" fill="#102e39" text-anchor="middle">=</text>
-<rect x="657" y="231" width="56" height="54" rx="6" fill="#88e4be"/>
-<text x="685" y="269" font-size="32" font-family="Arial,sans-serif" font-weight="700" fill="#102e39" text-anchor="middle">=</text>
-<rect x="724" y="231" width="56" height="54" rx="6" fill="#88e4be"/>
-<text x="752" y="269" font-size="32" font-family="Arial,sans-serif" font-weight="700" fill="#102e39" text-anchor="middle">=</text>
-<rect x="791" y="231" width="56" height="54" rx="6" fill="#88e4be"/>
-<text x="819" y="269" font-size="32" font-family="Arial,sans-serif" font-weight="700" fill="#102e39" text-anchor="middle">=</text>
-<text x="1278" y="270" font-size="34" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="end">7</text>
-<rect x="54" y="302" width="1235" height="1" rx="0" fill="#365561"/>
-<text x="54" y="361" font-size="30" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Separate archive</text>
-<rect x="389" y="322" width="56" height="54" rx="6" fill="#ffd09c"/>
-<text x="417" y="360" font-size="32" font-family="Arial,sans-serif" font-weight="700" fill="#102e39" text-anchor="middle">≠</text>
-<rect x="456" y="322" width="56" height="54" rx="6" fill="#ffd09c"/>
-<text x="484" y="360" font-size="32" font-family="Arial,sans-serif" font-weight="700" fill="#102e39" text-anchor="middle">≠</text>
-<rect x="523" y="322" width="56" height="54" rx="6" fill="#88e4be"/>
-<text x="551" y="360" font-size="32" font-family="Arial,sans-serif" font-weight="700" fill="#102e39" text-anchor="middle">=</text>
-<text x="1278" y="361" font-size="34" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="end">3</text>
-<rect x="54" y="393" width="1235" height="1" rx="0" fill="#365561"/>
-<text x="54" y="452" font-size="30" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">No summary</text>
-<rect x="389" y="413" width="56" height="54" rx="6" fill="#365561"/>
-<text x="417" y="451" font-size="32" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="middle">?</text>
-<rect x="456" y="413" width="56" height="54" rx="6" fill="#365561"/>
-<text x="484" y="451" font-size="32" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="middle">?</text>
-<rect x="523" y="413" width="56" height="54" rx="6" fill="#365561"/>
-<text x="551" y="451" font-size="32" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="middle">?</text>
-<rect x="590" y="413" width="56" height="54" rx="6" fill="#365561"/>
-<text x="618" y="451" font-size="32" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="middle">?</text>
-<rect x="657" y="413" width="56" height="54" rx="6" fill="#365561"/>
-<text x="685" y="451" font-size="32" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="middle">?</text>
-<rect x="724" y="413" width="56" height="54" rx="6" fill="#365561"/>
-<text x="752" y="451" font-size="32" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="middle">?</text>
-<rect x="791" y="413" width="56" height="54" rx="6" fill="#365561"/>
-<text x="819" y="451" font-size="32" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="middle">?</text>
-<rect x="858" y="413" width="56" height="54" rx="6" fill="#365561"/>
-<text x="886" y="451" font-size="32" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="middle">?</text>
-<rect x="925" y="413" width="56" height="54" rx="6" fill="#365561"/>
-<text x="953" y="451" font-size="32" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="middle">?</text>
-<rect x="992" y="413" width="56" height="54" rx="6" fill="#365561"/>
-<text x="1020" y="451" font-size="32" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="middle">?</text>
-<rect x="1059" y="413" width="56" height="54" rx="6" fill="#365561"/>
-<text x="1087" y="451" font-size="32" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="middle">?</text>
-<text x="1278" y="452" font-size="34" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="end">11</text>
-<rect x="54" y="484" width="1235" height="1" rx="0" fill="#365561"/>
-<text x="55" y="550" font-size="33" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">DGA matches five printed amounts and differs from five.</text>
-<text x="56" y="602" font-size="26" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">Both differences in the separate archive occur where DGA and ACT agree.</text>
+<text x="52" y="150" font-size="52" font-family="Georgia,serif" font-weight="400" fill="#fffaf1" text-anchor="start">How much can rounding explain?</text>
+<text x="55" y="210" font-size="20" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="start">5,873 MATCHED PROJECTS</text>
+<rect x="495" y="192" width="20" height="20" rx="3" fill="#88e4be"/>
+<text x="526" y="210" font-size="22" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Exact match</text>
+<rect x="755" y="192" width="20" height="20" rx="3" fill="#ffd09c"/>
+<text x="786" y="210" font-size="22" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">After rounding</text>
+<rect x="1028" y="192" width="20" height="20" rx="3" fill="#f38d7d"/>
+<text x="1059" y="210" font-size="22" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Still different</text>
+<text x="54" y="289" font-size="29" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Winner amount</text>
+<text x="495" y="289" font-size="36" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="start">5,159</text>
+<text x="755" y="289" font-size="36" font-family="Arial,sans-serif" font-weight="700" fill="#ffd09c" text-anchor="start">505</text>
+<text x="1028" y="289" font-size="36" font-family="Arial,sans-serif" font-weight="700" fill="#f38d7d" text-anchor="start">209</text>
+<rect x="54" y="314" width="1084" height="30" rx="3" fill="#88e4be"/>
+<rect x="1140" y="314" width="104" height="30" rx="3" fill="#ffd09c"/>
+<rect x="1246" y="314" width="42" height="30" rx="3" fill="#f38d7d"/>
+<text x="54" y="425" font-size="29" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Project total</text>
+<text x="495" y="425" font-size="36" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="start">5,061</text>
+<text x="755" y="425" font-size="36" font-family="Arial,sans-serif" font-weight="700" fill="#ffd09c" text-anchor="start">502</text>
+<text x="1028" y="425" font-size="36" font-family="Arial,sans-serif" font-weight="700" fill="#f38d7d" text-anchor="start">310</text>
+<rect x="54" y="450" width="1063" height="30" rx="3" fill="#88e4be"/>
+<rect x="1119" y="450" width="104" height="30" rx="3" fill="#ffd09c"/>
+<rect x="1225" y="450" width="63" height="30" rx="3" fill="#f38d7d"/>
+<rect x="54" y="520" width="1235" height="1" rx="0" fill="#365561"/>
+<text x="54" y="573" font-size="31" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Rounding explains a 35-satang difference at Ban Phue.</text>
+<text x="55" y="617" font-size="24" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">The larger differences at Ban Phue and Bua Yai remain open.</text>
 </svg>
