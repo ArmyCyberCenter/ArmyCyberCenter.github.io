@@ -1,0 +1,10 @@
+position,topic,selection,index_day,index_file,period,sheet,physical_row,pdf_page,item,order_sequence,order_fy,order_date,amount_satang,days_apart,evidence
+195,coach_two,no_link,2025-12-18,,2025-12,1,9,1,4,8,2569,2025-12-18,6600000,0,candidate
+197,coach_three,control,2025-12-11,621944,2025-12,1,7,1,2,6,2569,2025-12-11,6600000,0,linked_control
+210,dc_dr,control,2025-11-12,618029,2025-11,3,14,3,9,46,2569,2025-11-28,2566000000,16,linked_control
+211,dc_dr,no_link,2025-11-12,,2025-11,3,14,3,9,46,2569,2025-11-28,2566000000,16,shared_candidate
+212,backup_vpn,no_link,2025-11-12,,2025-11,3,15,3,10,50,2569,2025-11-28,147900000,16,candidate
+214,paper_counter,no_link,2025-11-10,,2025-11,2,6,2,1,2,2569,2025-11-10,4119500,0,candidate
+514,hplc_repair,control,2024-05-23,544192,2024-05,,,5,9,27,2567,2024-05-23,24010800,0,linked_control
+515,drives_four,wrong_file,2024-05-21,544192,2024-05,,,3,10,40,2567,2024-05-21,1048600,0,corroborated
+517,hplc_repair,control,2024-05-20,543585,2024-05,,,4,7,25,2567,2024-05-20,1005800,0,linked_control

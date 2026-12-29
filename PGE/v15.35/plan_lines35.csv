@@ -1,0 +1,5 @@
+key,fy,province,branch,amount_satang,scope,match
+bb61,2561,Nakhon Ratchasima,Phimai,173760000,excise_construction_item,branch_and_scope_only
+bb62,2562,Nakhon Ratchasima,Phimai,695190000,excise_construction_item,branch_and_scope_only
+bb63-41,2563,Udon Thani,Ban Phue,340670000,excise_construction_item,branch_and_scope_only
+bb64,2564,Udon Thani,Ban Phue,1362670000,excise_construction_item,branch_and_scope_only
