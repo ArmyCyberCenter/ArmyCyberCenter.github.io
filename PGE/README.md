@@ -1,5 +1,17 @@
 # PGE · Public procurement records
 
+[Thai and English update](https://probing.you/PGE/v15.43/) · [Full interactive evidence and original tables](https://probing.you/PGE/v15.42/)
+
+## What changed in v15.43 · 30 December 2026
+
+**Only three of 49 missing summaries can change the difference in match counts.** In 29 matched summaries, ACT has 29 exact matches and DGA has five. Of the remaining 49 projects, both services give identical prices on 46. Any one common summary adds the same number of matches to both there. Each of the other three can move the difference by one in either direction or leave it unchanged. The possible final ACT minus DGA count ranges from 21 to 27 among these 78 selected projects.
+
+This is an arithmetic bound under a common project, stage and price definition. It is not a test of source accuracy. The summaries were located via ACT. The study selects projects already known to have changed prices and cannot establish amendments in other cases.
+
+[Feasible count pairs](./v15.43/bounds.csv) · [31 unchanged public records](./v15.43/refresh.csv) · [Input flags](./v15.42/linkage42.csv)
+
+All four historical questions remain open. The signed schedules and change histories are missing for Bua Yai and Ban Phue. Sa Kaeo and toner still require confirmed receipt and price links. No financial loss or misconduct is established.
+
 [Thai and English report](https://probing.you/PGE/v15.42/) · [Two open amounts](https://probing.you/PGE/v15.42/#review42) · [Compare coverage](https://probing.you/PGE/v15.42/#accounts42) · [Opening prices](https://probing.you/PGE/v15.42/#records42)
 
 ## What changed in v15.42 · Evidence through 30 December 2026
