@@ -1,0 +1,36 @@
+section,page,label,constant,variable_weights
+1,18,Building,25,I15 C10 M40 S10
+2.1,18,Earthwork,30,I10 E40 F20
+2.2,18,Rock lining,40,I20 M20 F20
+2.3,18,Rock blasting,45,I15 M10 E20 F10
+3.1,19,Prime tack seal,30,A40 E20 F10
+3.2,19,Surface treatment or slurry seal,30,M10 A30 E20 F10
+3.3,19,Asphalt concrete or penetration macadam,30,M10 A40 E10 F10
+3.4,19,Reinforced concrete road,30,I10 C35 M10 S15
+3.5,19,Reinforced concrete pipes and manholes,35,I20 C15 M15 S15
+3.6,20,Reinforced concrete structures and bank protection,30,I10 C15 M20 S25
+3.7,20,Steel structures,25,I10 C5 M20 S40
+4.1,20,Irrigation structure without steel gate,40,I20 C10 M10 S20
+4.2,20,Irrigation structure with steel gate,35,I20 C10 M10 S25
+4.3,20,Gate trash rack or steel liner,35,I20 G45
+4.4,21,Irrigation reinforcement and anchor bars,25,I15 S60
+4.5,21,Irrigation concrete without steel and canal lining,40,I15 C25 M20
+4.6,21,Drilling,40,I20 M10 E20 F10
+4.7,21,Cement component of grouting,0,C100
+5.1.1,21,AC or PVC pipe client materials,50,I25 M25
+5.1.2,21,AC pipe contractor materials,40,I10 M10 AC40
+5.1.3,22,PVC pipe contractor materials,40,I10 M10 PVC40
+5.2.1,22,Steel or HDPE pipe client materials,40,I10 M15 E20 F15
+5.2.2,22,Steel pipe contractor materials,40,I10 M10 E10 GIP30
+5.2.3,22,HDPE pipe contractor materials,50,I10 M10 PE30
+5.3,22,Tunnel improvement and secondary lining,40,I10 E15 GIP35
+5.4,22,Concrete encased PVC,30,I10 C20 M5 S5 PVC30
+5.5,22,Sand backfilled PVC,25,I5 M5 PVC65
+5.6,22,Galvanized pipe,25,I25 GIP50
+5.7.1,23,EGAT tower and substation work,60,I25 F15
+5.7.2,23,EGAT tower foundations,35,I20 C20 S10 F15
+5.7.3,23,EGAT substation foundations,50,I20 C15 S15
+5.8.1,23,EGAT prestressed piles,35,I15 C20 S30
+5.8.2,23,EGAT cast in place piles,30,I10 C25 S35
+5.9.1,23,PEA line client materials,80,I5 M10 F5
+5.9.2,23,PEA line contractor materials,45,I5 M20 F5 W25

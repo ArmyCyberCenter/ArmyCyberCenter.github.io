@@ -1,0 +1,8 @@
+id,dataset,partition,files,rows,distinct_projects,matches,scope
+66037298094,ds_001_002,year_2023,5,5,5,0,partition
+66037298094,ds_001_003,year_2023,5,12,4,0,partition
+66037298094,ds_001_004,year_2023,4,13,4,0,partition
+66037298094,ds_001_005,year_2023,4,9,4,0,partition
+66037298094,ds_001_006,year_2023,5,5,5,0,partition
+66037298094,ds_001_007,year_2023,4,9,4,0,partition
+66037298094,ds_001_007,all,5130,,,0,full_inventory
