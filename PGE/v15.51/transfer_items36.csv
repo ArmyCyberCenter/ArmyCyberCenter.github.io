@@ -1,0 +1,9 @@
+key,group_name,amount_satang,source,printed_page,order_on_page
+operations,operating,777710000,vol63,40,1
+data_system,investment,375490000,vol63,40,2
+ban_phue,investment,340670000,vol63,40,3
+nan,investment,145560000,vol63,40,4
+phuket,investment,110240000,vol63,40,5
+grant,subsidy,126320000,vol63,40,6
+vessels,other,830000000,vol63,40,7
+fuel_enforcement,other,2099480000,vol63,40,8

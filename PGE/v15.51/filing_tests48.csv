@@ -1,0 +1,20 @@
+test_key,project_id,evidence_key,test_description,outcome,missing_record
+check_sa_terms,62087576777,sa_terms,Does the title page timestamp publication?,It gives a date without a posting time.,Original publication event and the version made available
+check_sa_dga,62087576777,sa_dga,Do the date fields independently verify posting?,They represent a single announcement date.,System event history for the same project and version
+check_sa_index,62087576777,sa_index,Can this archive date replace the announcement date?,The two dates describe different records.,Publication history on each network and any earlier listing
+check_sa_open,62087576777,sa_open,Does the schedule prove successful filing?,The summary gives no event for a particular quotation.,Eight confirmed quotations and their distinct receiving events
+check_sa_example,62087576777,sa_example,Which date counts reproduce the example?,"Exclude the start, include the last document day and separate bid and check dates.",Actual calendar settings and saved dates for this procurement
+check_sa_calendar,62087576777,sa_calendar,Does this list prove availability every weekday?,A holiday list cannot establish system uptime.,Agency working calendar and service history
+check_sa_window,62087576777,sa_window,Can either count certify the actual publication period?,The result changes with the starting record.,"Saved first and last publication dates, calendar and release history"
+check_sa_copy,62087576777,sa_copy,Could a transmission acknowledgement prove bid receipt?,It concerns agency tender documents.,Transmission inventory and the separate supplier submission register
+check_sa_zip,62087576777,sa_zip,Does an archive timestamp establish first public access?,The guide places verification before the release action.,Versioned package inventory and completed publication event
+check_sa_status,62087576777,sa_status,Can an approval prompt prove publication?,A subsequent status records the completed step in the example.,Final status event and its project and document references
+check_ink_terms,66037298094,ink_terms,Does the issue date select the workflow?,An earlier draft may matter to the transition.,Complete e-GP publication history including consultation
+check_ink_invite,66037298094,ink_invite,Would a saved draft establish submission?,The invitation allows preparation before confirmation.,Completed submission linked to the final quotation and attachments
+check_ink_index,66037298094,ink_index,Should the March entry begin the invitation count?,It is a draft listing. Check the issued invitation separately.,Distinct draft and final publication events with file references
+check_ink_dga,66037298094,ink_dga,Can the project date supply the last publication day?,The record gives an announcement date.,Actual closing publication date and any amendments
+check_ink_open,66037298094,ink_open,Can the summary settle the individual offer order?,The summary gives no individual receipt sequence.,Both original quotations with successful receipt events and evaluation outcomes
+check_ink_calendar,66037298094,ink_calendar,Should a different institutional calendar be substituted?,Use the government list for this comparison and test actual settings separately.,Calendar applied by the procurement system
+check_ink_window,66037298094,ink_window,Does matching the published minimum establish continuous publication?,The calendar result cannot establish what was accessible each day.,Saved schedule and time-stamped availability history
+check_ink_example,66037298094,ink_example,Does a matching date link this illustration to the purchase?,Different projects and event labels can share a calendar date.,"Project identifier, version, screen and event label for each timestamp"
+check_ink_fields,66037298094,ink_fields,Can E17 alone establish receipt or the start of review?,Its meaning changes between the two panels. Neither field records successful receipt.,Versioned field definitions and the individual receipt log

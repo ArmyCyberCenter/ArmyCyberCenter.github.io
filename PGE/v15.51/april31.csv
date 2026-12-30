@@ -1,0 +1,7 @@
+folio,entry,method,subject,reference,printed_day,project,dga_day,topic_match,supplier_match,agreement_cell,dga_agreement_satang
+3,1,EB,control_maintenance,,2026-04-01,,,unknown,unknown,absent,
+3,2,EB,gc_msd,87,2026-04-01,68109277964,2026-03-31,same,same,absent,648000000
+3,3,specific,security_advice,93,2026-04-29,,,out_of_scope,out_of_scope,absent,
+3,4,EB,website_access,96,2026-04-29,68109218364,2026-04-29,same,same,absent,410000000
+3,5,EB,marker,98,2026-04-23,68069511395,2026-04-23,different,different,absent,385000000
+3,6,EB,laptops,99,2026-04-29,68109072201,2026-04-29,same,same,absent,3390888800

@@ -1,0 +1,5 @@
+form,id,dbd_source,registered,company_record,pulled,act_status,dbd_status,old_id,printed_key,printed_label
+former,62087576777,sa_former,2006-02-06,S6R2328,2021-12-20,active,converted,empty,1,0
+later,62087576777,sa_later,2019-11-14,S6R6669,2022-11-25,active,active,empty,0,1
+former,66037298094,toner_former,1993-12-15,S4R13864,2020-04-29,active,converted,unlinked,0,0
+later,66037298094,toner_later,2023-05-12,absent,,,active,,1,1

@@ -1,0 +1,18 @@
+test_key,project_id,evidence_key,test_description,outcome,missing_record
+check_sa_window,62087576777,sa_window,Does entry during the window count as a bid?,The record must show successful submission.,Final confirmation and receiving system time for each quotation
+check_sa_case,62087576777,sa_case,Can a recipient register replace the submission register?,The two counts measure different actions.,Both registers with distinct event types and stable quotation links
+check_sa_timeline,62087576777,sa_timeline,Does disclosure establish that the committee opened the offers at that second?,The example shows committee download in a later column.,First successful committee access record and project publication log
+check_sa_repeat,62087576777,sa_repeat,Do the two examples independently confirm the actual release time?,Both are training material.,Project-specific release record with a system timestamp
+check_sa_change,62087576777,sa_change,Would an earlier printout settle the price submitted?,The example permits changes before the final step.,Last confirmed quotation and attached schedule as received
+check_sa_clock,62087576777,sa_clock,Can the 90 seconds be attributed to the last bid?,The comparison contains no individual bid times.,Eight successful receipt records and a separate summary publication event
+check_ink_index,66037298094,ink_index,Does the March listing establish the exception?,The decisive record would identify the qualifying publication on e-GP.,Original e-GP draft publication with its project number and purpose
+check_ink_draft,66037298094,ink_draft,Can the opening hour be recovered from this draft?,The filing fields contain no hour.,Final invitation and any dated amendments
+check_ink_draft_terms,66037298094,ink_draft_terms,Could the two file times prove two separate postings?,Both documents can belong to one notice.,Posting log linking each version to a notice and project
+check_ink_invite,66037298094,ink_invite,Does the invitation date alone identify the workflow?,The transition also depends on any earlier draft publication.,Project publication history and workflow version
+check_ink_prepare,66037298094,ink_prepare,Would a saved attachment on bid day establish receipt?,Preparation and confirmation have separate purposes.,Final submission state linked to the exact set of attachments
+check_ink_terms,66037298094,ink_terms,Do the published windows disagree?,The invitation and terms agree.,Actual system schedule and any subsequent change notice
+check_ink_case,66037298094,ink_case,Can the count identify the second filing?,Two recorded bidders still need separate quotation links.,Original recipient list and both successful receipt records
+check_ink_hours,66037298094,ink_hours,Should a filing after 16:00 be rejected on this comparison alone?,The final terms give 16:30. Check the project schedule and the transition first.,Versioned project configuration and individual receipt times
+check_ink_list,66037298094,ink_list,Would the nine recipients by themselves disprove use of the revised system?,A count could survive independently of a named list.,"Field definition, source history and project version"
+check_ink_cutover,66037298094,ink_cutover,Is the filing date sufficient to choose the procedure?,The circular also distinguishes projects by earlier publication.,Project-linked e-GP publication history including the draft for comment
+check_ink_route,66037298094,ink_route,What would change the search priority?,A dated project record showing use of Phase 5 would outweigh the indirect clues.,"Actual project version, receiving register and two linked quotations"

@@ -1,36 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="648" viewBox="0 0 1344 648" role="img" aria-labelledby="title desc"><title id="title">An exact match can have many explanations</title><desc id="desc">Illustrative splits of a modeled payment. There are 17 possible steel amounts for Bua Yai, and 32 earthwork amounts for one Ban Phue scenario. Neither contract is reconciled.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="648" viewBox="0 0 1344 648" role="img" aria-labelledby="title desc"><title id="title">How far can the work mix move the total?</title><desc id="desc">Bua Yai falls short of the contract difference under the steel scenario. Ban Phue matches a separate office debit in multiple ways. Both differences are unresolved.</desc>
 <rect x="0.00" y="0.00" width="1344.00" height="648" rx="0" fill="#102e39"/>
-<text x="54" y="50" font-size="20" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="start">PGE    /    PUBLIC PROCUREMENT RECORDS</text>
-<text x="1288" y="50" font-size="19" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="end">THAILAND    /    AGREEMENTS    /    v15.50</text>
+<text x="54.00" y="50.00" font-size="20" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="start">PGE    /    PUBLIC PROCUREMENT RECORDS</text>
+<text x="1288.00" y="50.00" font-size="19" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="end">THAILAND    /    AGREEMENTS    /    v15.51</text>
 <rect x="54.00" y="74.00" width="1235.00" height="2" rx="0" fill="#365561"/>
-<text x="52" y="150" font-size="52" font-family="Georgia,serif" font-weight="400" fill="#fffaf1" text-anchor="start">An exact match can have many explanations</text>
-<text x="54" y="202" font-size="19" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="start">ONE MODELED PAYMENT    /    TWO WORK TYPES    /    AMOUNTS IN BAHT</text>
-<rect x="54.00" y="239.00" width="596.00" height="290" rx="18" fill="#183e49"/>
-<text x="80" y="286" font-size="29" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Bua Yai</text>
-<text x="620" y="284" font-size="19" font-family="Arial,sans-serif" font-weight="600" fill="#bcd2d7" text-anchor="end">2019-10</text>
-<text x="78" y="362" font-size="64" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="start">17</text>
-<text x="170" y="358" font-size="27" font-family="Arial,sans-serif" font-weight="400" fill="#fffaf1" text-anchor="start">splits fit the target</text>
-<rect x="81.00" y="392.00" width="267.26" height="12" rx="2" fill="#88e4be"/>
-<rect x="352.26" y="392.00" width="268.74" height="12" rx="2" fill="#ffd09c"/>
-<rect x="81.00" y="436.00" width="13.00" height="13" rx="2" fill="#88e4be"/>
-<text x="107" y="450" font-size="22" font-family="Arial,sans-serif" font-weight="400" fill="#fffaf1" text-anchor="start">Building</text>
-<text x="622" y="450" font-size="24" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="end">1,473,376.10</text>
-<rect x="81.00" y="478.00" width="13.00" height="13" rx="2" fill="#ffd09c"/>
-<text x="107" y="492" font-size="22" font-family="Arial,sans-serif" font-weight="400" fill="#fffaf1" text-anchor="start">Steel</text>
-<text x="622" y="492" font-size="24" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="end">1,481,497.07</text>
-<rect x="688.00" y="239.00" width="596.00" height="290" rx="18" fill="#183e49"/>
-<text x="714" y="286" font-size="29" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Ban Phue</text>
-<text x="1254" y="284" font-size="19" font-family="Arial,sans-serif" font-weight="600" fill="#bcd2d7" text-anchor="end">2022-04</text>
-<text x="712" y="362" font-size="64" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="start">32</text>
-<text x="804" y="358" font-size="27" font-family="Arial,sans-serif" font-weight="400" fill="#fffaf1" text-anchor="start">splits fit the target</text>
-<rect x="715.00" y="392.00" width="403.55" height="12" rx="2" fill="#88e4be"/>
-<rect x="1122.55" y="392.00" width="132.45" height="12" rx="2" fill="#ffd09c"/>
-<rect x="715.00" y="436.00" width="13.00" height="13" rx="2" fill="#88e4be"/>
-<text x="741" y="450" font-size="22" font-family="Arial,sans-serif" font-weight="400" fill="#fffaf1" text-anchor="start">Building</text>
-<text x="1256" y="450" font-size="24" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="end">852,850.65</text>
-<rect x="715.00" y="478.00" width="13.00" height="13" rx="2" fill="#ffd09c"/>
-<text x="741" y="492" font-size="22" font-family="Arial,sans-serif" font-weight="400" fill="#fffaf1" text-anchor="start">Earthwork</text>
-<text x="1256" y="492" font-size="24" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="end">282,749.35</text>
-<text x="54" y="581" font-size="23" font-family="Arial,sans-serif" font-weight="400" fill="#fffaf1" text-anchor="start">Bua Yai tests the contract difference. Ban Phue tests an area debit with no project identifier.</text>
-<text x="54" y="615" font-size="21" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">The actual allocation remains unknown in both cases.</text>
+<text x="52.00" y="150.00" font-size="52" font-family="Georgia,serif" font-weight="400" fill="#fffaf1" text-anchor="start">How far can the work mix move the total?</text>
+<text x="54.00" y="201.00" font-size="19" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="start">MODELED LIMITS   /   OBSERVED MONTHS   /   BAHT   /   EACH ROW HAS ITS OWN SCALE</text>
+<text x="54.00" y="268.00" font-size="30" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Bua Yai</text>
+<text x="54.00" y="304.00" font-size="21" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">Expanded steel mix</text>
+<text x="54.00" y="336.00" font-size="21" font-family="Arial,sans-serif" font-weight="600" fill="#ffd09c" text-anchor="start">Contract difference tested</text>
+<rect x="405.00" y="289.00" width="860.00" height="10" rx="4" fill="#365561"/>
+<rect x="419.61" y="285.00" width="574.89" height="18" rx="4" fill="#88e4be"/>
+<rect x="1222.00" y="274.00" width="6.00" height="40" rx="0" fill="#ffd09c"/>
+<text x="1225.00" y="259.00" font-size="21" font-family="Arial,sans-serif" font-weight="700" fill="#ffd09c" text-anchor="end">Target  85,926.83</text>
+<text x="419.61" y="340.00" font-size="22" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="start">1,530.52</text>
+<text x="994.49" y="340.00" font-size="22" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="end">61,772.07</text>
+<rect x="54.00" y="364.00" width="1230.00" height="1" rx="0" fill="#365561"/>
+<text x="54.00" y="412.00" font-size="30" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Ban Phue</text>
+<text x="54.00" y="448.00" font-size="21" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">Core work types</text>
+<text x="54.00" y="480.00" font-size="21" font-family="Arial,sans-serif" font-weight="600" fill="#ffd09c" text-anchor="start">Area debit tested</text>
+<rect x="405.00" y="433.00" width="860.00" height="10" rx="4" fill="#365561"/>
+<rect x="830.20" y="429.00" width="394.80" height="18" rx="4" fill="#88e4be"/>
+<rect x="1032.85" y="418.00" width="6.00" height="40" rx="0" fill="#ffd09c"/>
+<text x="1035.85" y="403.00" font-size="21" font-family="Arial,sans-serif" font-weight="700" fill="#ffd09c" text-anchor="middle">Target  177,877.44</text>
+<text x="830.20" y="484.00" font-size="22" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="middle">119,890.17</text>
+<text x="1225.00" y="484.00" font-size="22" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="end">231,210.31</text>
+<rect x="54.00" y="514.00" width="1232.00" height="1" rx="0" fill="#365561"/>
+<text x="54.00" y="565.00" font-size="26" font-family="Arial,sans-serif" font-weight="500" fill="#fffaf1" text-anchor="start">Bua Yai remains at least 24,154.76 short. No project key links the Ban Phue debit.</text>
+<text x="54.00" y="609.00" font-size="22" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">The draft cost shares are assumptions. Neither contract difference is resolved.</text>
 </svg>
