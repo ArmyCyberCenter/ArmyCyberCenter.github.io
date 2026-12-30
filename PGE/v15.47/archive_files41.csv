@@ -1,0 +1,23 @@
+key,url,locator,sha256
+act_combine_gov_cost_2015_split_68.csv,https://storage.googleapis.com/act_opendata/opendata/master_data/ds_001/combine_gov_cost/2015/act_combine_gov_cost_2015_split_68.csv,complete CSV,84087f48c090b09505304450adc91033d3c52dec9fff85582fd4e6e481b59bfb
+act_combine_gov_cost_2016_split_103.csv,https://storage.googleapis.com/act_opendata/opendata/master_data/ds_001/combine_gov_cost/2016/act_combine_gov_cost_2016_split_103.csv,complete CSV,5aa71388749b0ae3ff6b356c28a989ab7f8cb1d290e35f2f106038dcf8a94c96
+act_combine_gov_cost_2017_split_112.csv,https://storage.googleapis.com/act_opendata/opendata/master_data/ds_001/combine_gov_cost/2017/act_combine_gov_cost_2017_split_112.csv,complete CSV,9a2dc61f5a09dabf7629a3150682f75c071e6b35299d5ecc5c56903255425d96
+act_combine_gov_cost_2018_split_16.csv,https://storage.googleapis.com/act_opendata/opendata/master_data/ds_001/combine_gov_cost/2018/act_combine_gov_cost_2018_split_16.csv,complete CSV,c6db516f0432b52eec8b7acdd11fab039f340bb208e0b8cf188e64c57be95455
+act_combine_gov_cost_2018_split_173.csv,https://storage.googleapis.com/act_opendata/opendata/master_data/ds_001/combine_gov_cost/2018/act_combine_gov_cost_2018_split_173.csv,complete CSV,8729fe0a5d9ee1706569fca59b9559679266747704e2b9a50ffafb45d61733e0
+act_combine_gov_cost_2018_split_48.csv,https://storage.googleapis.com/act_opendata/opendata/master_data/ds_001/combine_gov_cost/2018/act_combine_gov_cost_2018_split_48.csv,complete CSV,cd7d9797cea443e372bebfad6a77c79c79e5a80fa6b0c15d0040c80765025495
+act_combine_gov_cost_2019_split_155.csv,https://storage.googleapis.com/act_opendata/opendata/master_data/ds_001/combine_gov_cost/2019/act_combine_gov_cost_2019_split_155.csv,complete CSV,c306a30e8e88ff37ce189e5b8ce25a494bf951fd8d7780d39b93922c9439ab19
+act_combine_gov_cost_2019_split_30.csv,https://storage.googleapis.com/act_opendata/opendata/master_data/ds_001/combine_gov_cost/2019/act_combine_gov_cost_2019_split_30.csv,complete CSV,3b4d7a305ba12a7da1e4b497589bbb6336f9a6ff966f4dd312ca69607fcf4b34
+act_combine_gov_cost_2020_split_177.csv,https://storage.googleapis.com/act_opendata/opendata/master_data/ds_001/combine_gov_cost/2020/act_combine_gov_cost_2020_split_177.csv,complete CSV,9f26c7352fb0c5c813fdff4e7df89a3640fef7d924b252f12c96b733c019f200
+act_combine_gov_cost_2021_split_141.csv,https://storage.googleapis.com/act_opendata/opendata/master_data/ds_001/combine_gov_cost/2021/act_combine_gov_cost_2021_split_141.csv,complete CSV,d4f826931d14c8974281b98400b104e317f78fa131078230abd3f9c9aaa6fb4b
+act_combine_gov_cost_2021_split_191.csv,https://storage.googleapis.com/act_opendata/opendata/master_data/ds_001/combine_gov_cost/2021/act_combine_gov_cost_2021_split_191.csv,complete CSV,19a66bdb6457393a8fa4909e6f9eddbff9c2cd9420dd0c6bc7df44932089213d
+A-DGA,https://govspending.data.go.th/,A project from combined CSV row 391 · DGA,710e93ea618f1857445b95643f092e96b3d87118c42a656646abc658f60f719f
+A-contract,https://actai.co/,A project from combined CSV row 391 · contract,1b25dd6df886aa8d57ddef1cdc7aa94e231060421a32830518daf9861e2f1c18
+A-document,https://actai.co/,A project from combined CSV row 391 · document,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+B-DGA,https://govspending.data.go.th/,B project from combined CSV row 418 · DGA,93cb3b6696ddc38f7bb5f12e3449ef798f28018e74902c0d58dc1e48510466a9
+B-contract,https://actai.co/,B project from combined CSV row 418 · contract,97cf27ae8c001be5d5bcc41c1e1230bfe5b9d82745a1c23cc91423356b5426a3
+B-document,https://actai.co/,B project from combined CSV row 418 · document,f643f80ff0b86dff86324b4fb49ebdb98f9cd2988845e0baa5c63048a51b5989
+B-summary,https://actai.co/,B document index item 9,1de938956534365ce93609ff5905eb9f0c0e61701d2b67faf915473574c9ba2b
+act_combine_gov_cost_2022_split_103.csv,https://storage.googleapis.com/act_opendata/opendata/master_data/ds_001/combine_gov_cost/2022/act_combine_gov_cost_2022_split_103.csv,complete CSV,5cd494089515cfa72d46e219e557849d58e52822cbd85bc0d96cc04aa6885288
+DGA-index,https://standard.dga.or.th/std_8-2569_v2/,download page,24bf0a01e2885da30fca9b4d8632cc3a9786a3b26c003d5b9d9c8ee1286aaa94
+DGA-framework,https://standard.dga.or.th/std_8-2569_v2/,signed PDF via both official links,8ef480a5e0e684e0032a9b298fc8f3859511b0fe231cc8ee43941a52ae78cfc8
+DGA-slides,https://standard.dga.or.th/std_8-2569_v2/,supporting slides,c52800c23b6cdb219b2cd3191717ca8112d4092698001b0aef57881a7a1c1c49

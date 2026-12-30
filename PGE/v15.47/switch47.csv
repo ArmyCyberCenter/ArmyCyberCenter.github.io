@@ -1,0 +1,13 @@
+population,comparison,tested,neither,only_proxy,only_alternate,both
+all works,reference,87,38,7,0,42
+all works,later,87,38,0,0,49
+all works,budget,87,29,4,9,45
+electronic bidding,reference,83,34,7,0,42
+electronic bidding,later,83,34,0,0,49
+electronic bidding,budget,83,25,4,9,45
+selection,reference,4,4,0,0,0
+selection,later,4,4,0,0,0
+selection,budget,4,4,0,0,0
+excluding five examples,reference,83,38,6,0,39
+excluding five examples,later,83,38,0,0,45
+excluding five examples,budget,83,29,4,9,41

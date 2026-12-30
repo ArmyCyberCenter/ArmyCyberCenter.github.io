@@ -1,34 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="648" viewBox="0 0 1344 648" role="img" aria-labelledby="title desc"><title id="title">One price, several contract budgets</title><desc id="desc">All 31 repeated-ID groups reconcile when contract budgets are summed by project. Each construction case has only one row.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="648" viewBox="0 0 1344 648" role="img" aria-labelledby="title desc"><title id="title">The same price gap, two denominators</title><desc id="desc">Across 87 construction projects, 49 reach the 15 percent threshold when the announced award is the base and 42 when the estimate is the base.</desc>
 <rect x="0" y="0" width="1344" height="648" rx="0" fill="#102e39"/>
 <text x="54" y="50" font-size="20" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="start">PGE    /    PUBLIC PROCUREMENT RECORDS</text>
-<text x="1288" y="50" font-size="19" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="end">THAILAND    /    AGREEMENTS    /    v15.46</text>
+<text x="1288" y="50" font-size="19" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="end">THAILAND    /    AGREEMENTS    /    v15.47</text>
 <rect x="54" y="74" width="1235" height="2" rx="0" fill="#365561"/>
-<text x="52" y="150" font-size="52" font-family="Georgia,serif" font-weight="400" fill="#fffaf1" text-anchor="start">One price, several contract budgets</text>
-<text x="55" y="206" font-size="19" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="start">EXCISE DEPARTMENT   /   PROJECT IDS FOUND IN MORE THAN ONE ROW</text>
-<text x="54" y="268" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="start">FISCAL YEAR (BE)</text>
-<text x="600" y="268" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="end">ROWS</text>
-<text x="921" y="268" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="end">GROUPS</text>
-<text x="1284" y="268" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="end">EXACT SUMS</text>
-<rect x="54" y="286" width="1232" height="1" rx="0" fill="#365561"/>
-<text x="54" y="338" font-size="28" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">2561</text>
-<text x="600" y="338" font-size="34" font-family="Arial,sans-serif" font-weight="700" fill="#ffd09c" text-anchor="end">31</text>
-<text x="921" y="338" font-size="34" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="end">14</text>
-<text x="1284" y="338" font-size="34" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="end">14</text>
-<rect x="54" y="355" width="1232" height="1" rx="0" fill="#365561"/>
-<text x="54" y="403" font-size="28" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">2562</text>
-<text x="600" y="403" font-size="34" font-family="Arial,sans-serif" font-weight="700" fill="#ffd09c" text-anchor="end">27</text>
-<text x="921" y="403" font-size="34" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="end">9</text>
-<text x="1284" y="403" font-size="34" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="end">9</text>
-<rect x="54" y="420" width="1232" height="1" rx="0" fill="#365561"/>
-<text x="54" y="468" font-size="28" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">2564</text>
-<text x="600" y="468" font-size="34" font-family="Arial,sans-serif" font-weight="700" fill="#ffd09c" text-anchor="end">14</text>
-<text x="921" y="468" font-size="34" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="end">4</text>
-<text x="1284" y="468" font-size="34" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="end">4</text>
-<rect x="54" y="485" width="1232" height="1" rx="0" fill="#365561"/>
-<text x="54" y="533" font-size="28" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">2566</text>
-<text x="600" y="533" font-size="34" font-family="Arial,sans-serif" font-weight="700" fill="#ffd09c" text-anchor="end">12</text>
-<text x="921" y="533" font-size="34" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="end">4</text>
-<text x="1284" y="533" font-size="34" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="end">4</text>
-<rect x="54" y="550" width="1232" height="1" rx="0" fill="#365561"/>
-<text x="54" y="608" font-size="23" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">All 31 groups reconcile. The two open construction projects each have a single row.</text>
+<text x="52" y="150" font-size="52" font-family="Georgia,serif" font-weight="400" fill="#fffaf1" text-anchor="start">The same price gap, two denominators</text>
+<text x="55" y="206" font-size="19" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="start">ABSOLUTE DIFFERENCE BETWEEN THE REFERENCE ESTIMATE AND ANNOUNCED AWARD</text>
+<text x="54" y="263" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="start">PROJECT</text>
+<text x="750" y="263" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="end">DIVIDE BY AWARD</text>
+<text x="1284" y="263" font-size="18" font-family="Arial,sans-serif" font-weight="700" fill="#bcd2d7" text-anchor="end">DIVIDE BY ESTIMATE</text>
+<rect x="54" y="282" width="1232" height="1" rx="0" fill="#365561"/>
+<text x="54" y="330" font-size="28" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Bua Yai</text>
+<text x="750" y="330" font-size="31" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="end">16.4789%</text>
+<text x="1284" y="330" font-size="31" font-family="Arial,sans-serif" font-weight="700" fill="#ffd09c" text-anchor="end">14.1475%</text>
+<rect x="54" y="346" width="1232" height="1" rx="0" fill="#365561"/>
+<text x="54" y="395" font-size="28" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Ban Phue</text>
+<text x="750" y="395" font-size="31" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="end">19.7605%</text>
+<text x="1284" y="395" font-size="31" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="end">16.5000%</text>
+<rect x="54" y="411" width="1232" height="1" rx="0" fill="#365561"/>
+<text x="54" y="460" font-size="28" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">Phimai</text>
+<text x="750" y="460" font-size="31" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="end">19.1261%</text>
+<text x="1284" y="460" font-size="31" font-family="Arial,sans-serif" font-weight="700" fill="#88e4be" text-anchor="end">16.0553%</text>
+<rect x="54" y="476" width="1232" height="1" rx="0" fill="#365561"/>
+<text x="54" y="534" font-size="28" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="start">At least 15%</text>
+<text x="750" y="534" font-size="34" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="end">49 of 87</text>
+<text x="1284" y="534" font-size="34" font-family="Arial,sans-serif" font-weight="700" fill="#fffaf1" text-anchor="end">42 of 87</text>
+<rect x="54" y="555" width="1232" height="2" rx="0" fill="#365561"/>
+<text x="54" y="608" font-size="22" font-family="Arial,sans-serif" font-weight="400" fill="#bcd2d7" text-anchor="start">The award is a proxy for the recommended offer. These counts cannot establish a filing obligation.</text>
 </svg>

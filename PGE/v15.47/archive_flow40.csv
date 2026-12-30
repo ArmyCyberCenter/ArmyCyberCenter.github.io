@@ -1,0 +1,5 @@
+part,documents,multiplicity,cardinality,unusable,unmatched,linked,equal_fields,unequal_fields
+2018_split_755,1280,48,14,0,96,1122,1032,90
+2021_split_348,3833,53,200,283,619,2678,2678,0
+2018_split_843,233,7,2,0,13,211,198,13
+2019_split_49,2211,68,61,1,219,1862,1862,0
