@@ -1,0 +1,335 @@
+key,url,locator,day,sha256
+annual-2019,https://webdev.excise.go.th/annual-reports/2019/Resource/eBook/files/extfile/DownloadURL.pdf,PDF pages 90,2026-12-29,f7fc77f7b14ec6347c3e231e1533b6c07a0cacd5c272a367fa911cf0cb5543c8
+annual-2022,https://webdev.excise.go.th/annual-reports/2022/files/extfile/DownloadURL.pdf,PDF pages 125 and 159,2026-12-29,2ad6cd5499f07cafbc571eb3ac1a02c9ecd1884a685ef4a023e0501a0720f948
+annual-2023,https://webdev.excise.go.th/annual-reports/2023/files/extfile/DownloadURL.pdf,PDF pages 159 and 163,2026-12-29,796d1dc851d0654761742314e569d19a7124f110e9ad75f5917dcd99d2d227d5
+act_combine_gov_cost_2015_split_68.csv,https://storage.googleapis.com/act_opendata/opendata/master_data/ds_001/combine_gov_cost/2015/act_combine_gov_cost_2015_split_68.csv,same archive bytes as v15.41,2026-12-29,84087f48c090b09505304450adc91033d3c52dec9fff85582fd4e6e481b59bfb
+act_combine_gov_cost_2016_split_103.csv,https://storage.googleapis.com/act_opendata/opendata/master_data/ds_001/combine_gov_cost/2016/act_combine_gov_cost_2016_split_103.csv,same archive bytes as v15.41,2026-12-29,5aa71388749b0ae3ff6b356c28a989ab7f8cb1d290e35f2f106038dcf8a94c96
+act_combine_gov_cost_2017_split_112.csv,https://storage.googleapis.com/act_opendata/opendata/master_data/ds_001/combine_gov_cost/2017/act_combine_gov_cost_2017_split_112.csv,same archive bytes as v15.41,2026-12-29,9a2dc61f5a09dabf7629a3150682f75c071e6b35299d5ecc5c56903255425d96
+act_combine_gov_cost_2018_split_16.csv,https://storage.googleapis.com/act_opendata/opendata/master_data/ds_001/combine_gov_cost/2018/act_combine_gov_cost_2018_split_16.csv,same archive bytes as v15.41,2026-12-29,c6db516f0432b52eec8b7acdd11fab039f340bb208e0b8cf188e64c57be95455
+act_combine_gov_cost_2018_split_173.csv,https://storage.googleapis.com/act_opendata/opendata/master_data/ds_001/combine_gov_cost/2018/act_combine_gov_cost_2018_split_173.csv,same archive bytes as v15.41,2026-12-29,8729fe0a5d9ee1706569fca59b9559679266747704e2b9a50ffafb45d61733e0
+act_combine_gov_cost_2018_split_48.csv,https://storage.googleapis.com/act_opendata/opendata/master_data/ds_001/combine_gov_cost/2018/act_combine_gov_cost_2018_split_48.csv,same archive bytes as v15.41,2026-12-29,cd7d9797cea443e372bebfad6a77c79c79e5a80fa6b0c15d0040c80765025495
+act_combine_gov_cost_2019_split_155.csv,https://storage.googleapis.com/act_opendata/opendata/master_data/ds_001/combine_gov_cost/2019/act_combine_gov_cost_2019_split_155.csv,same archive bytes as v15.41,2026-12-29,c306a30e8e88ff37ce189e5b8ce25a494bf951fd8d7780d39b93922c9439ab19
+act_combine_gov_cost_2019_split_30.csv,https://storage.googleapis.com/act_opendata/opendata/master_data/ds_001/combine_gov_cost/2019/act_combine_gov_cost_2019_split_30.csv,same archive bytes as v15.41,2026-12-29,3b4d7a305ba12a7da1e4b497589bbb6336f9a6ff966f4dd312ca69607fcf4b34
+act_combine_gov_cost_2020_split_177.csv,https://storage.googleapis.com/act_opendata/opendata/master_data/ds_001/combine_gov_cost/2020/act_combine_gov_cost_2020_split_177.csv,same archive bytes as v15.41,2026-12-29,9f26c7352fb0c5c813fdff4e7df89a3640fef7d924b252f12c96b733c019f200
+act_combine_gov_cost_2021_split_141.csv,https://storage.googleapis.com/act_opendata/opendata/master_data/ds_001/combine_gov_cost/2021/act_combine_gov_cost_2021_split_141.csv,same archive bytes as v15.41,2026-12-29,d4f826931d14c8974281b98400b104e317f78fa131078230abd3f9c9aaa6fb4b
+act_combine_gov_cost_2021_split_191.csv,https://storage.googleapis.com/act_opendata/opendata/master_data/ds_001/combine_gov_cost/2021/act_combine_gov_cost_2021_split_191.csv,same archive bytes as v15.41,2026-12-29,19a66bdb6457393a8fa4909e6f9eddbff9c2cd9420dd0c6bc7df44932089213d
+act_combine_gov_cost_2022_split_103.csv,https://storage.googleapis.com/act_opendata/opendata/master_data/ds_001/combine_gov_cost/2022/act_combine_gov_cost_2022_split_103.csv,same archive bytes as v15.41,2026-12-29,5cd494089515cfa72d46e219e557849d58e52822cbd85bc0d96cc04aa6885288
+C01-DGA,https://govspending.data.go.th/,C01 DGA FY 2559,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa
+C01-act,https://actai.co/,C01 act,2026-12-29,716d6bc8721e5eedf05786c8a73634a1cb7c459c68e24a0aff44b6aed3928eaf
+C01-docs,https://actai.co/,C01 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C01-fy2558,https://govspending.data.go.th/,C01 fy2558,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa
+C01-fy2560,https://govspending.data.go.th/,C01 fy2560,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa
+C02-DGA,https://govspending.data.go.th/,C02 DGA FY 2561,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa
+C02-act,https://actai.co/,C02 act,2026-12-29,125d3cae363e543780849f2414367c2c1f3b5f678986a090da9fcacf2260ee86
+C02-docs,https://actai.co/,C02 docs,2026-12-29,40b639b01413145d1f76b0857cd7264d40b4316d9b8bf0689b3787d9b626f56f
+C02-fy2562,https://govspending.data.go.th/,C02 fy2562,2026-12-29,0943d17baab65613edc7c711b06ab0ea66cc96bfb344d6a317dfbb62e8507fb5
+C02-summary,https://actai.co/,C02 summary item 9,2026-12-29,fa3647c09560927a68249898d5b6020a3c587e465a3146d6eabb80514e966d34
+C03-DGA,https://govspending.data.go.th/,C03 DGA FY 2561,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa
+C03-act,https://actai.co/,C03 act,2026-12-29,0253bc15b9a7ba8cdaaa7e0b9fe36afb059aa59b852658da8adc2e94e89caaf8
+C03-docs,https://actai.co/,C03 docs,2026-12-29,a6944c22ac72f130c06baf1d080a6ada499c756b34e53ae2a71d8858f9e64696
+C03-fy2562,https://govspending.data.go.th/,C03 fy2562,2026-12-29,9e929d0ecff6c13baae2a31bb3b07815909c59fc2e35f2f4169657141c146409
+C03-summary,https://actai.co/,C03 summary item 5,2026-12-29,481682f6110ce4ba941bd541c17c54eb01b2571aacd8ae45dcc018cf7743d066
+C04-DGA,https://govspending.data.go.th/,C04 DGA FY 2561,2026-12-29,bfbcfcd5a745a2c28b376ed892fc2b785ff2cc5cc571a08913c7fee094997969
+C04-act,https://actai.co/,C04 act,2026-12-29,21f72abcef714367fa5c66a054c14ef2aab7d89953d7ab748ce69327a56070c0
+C04-docs,https://actai.co/,C04 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C05-DGA,https://govspending.data.go.th/,C05 DGA FY 2561,2026-12-29,40a9236bef097c07046524a05b9906ffb5b07b3a0b3c374184420f3b78e412fb
+C05-act,https://actai.co/,C05 act,2026-12-29,0d847b2206d5f8e1cf7fa264395242edba49f20b77615c394e05208a7f630b0b
+C05-docs,https://actai.co/,C05 docs,2026-12-29,0981dd49a2bd8eab7314596771364339b9ef6333c4e8d5078242f46bdb261554
+C06-DGA,https://govspending.data.go.th/,C06 DGA FY 2561,2026-12-29,b72fa8ede2956b0e73989c4ed869793cc81eeeaddf0532d36756786763d92156
+C06-act,https://actai.co/,C06 act,2026-12-29,cc5feb0c1d1934538d5cba19f50e28d30fba92bb16613333ffe336640413ef95
+C06-docs,https://actai.co/,C06 docs,2026-12-29,9bcd80289c320dc72bb208e4a62a7354d73dd39cf8f1c23a3a7243c8f61bf1d0
+C06-summary,https://actai.co/,C06 summary item 9,2026-12-29,47d4bee8dedff3873c2d5f0d5fd679618e889cf6b505202bb919f195da7fc246
+C07-DGA,https://govspending.data.go.th/,C07 DGA FY 2561,2026-12-29,5a9d15c7e201cdfba36064551d1ec5bb82e1bfcf52f983565e3feb004aca87f6
+C07-act,https://actai.co/,C07 act,2026-12-29,b9ca1c4a89298d68b8620b67d8067d9b015581f7192f4b4c354bb3602f95edd4
+C07-docs,https://actai.co/,C07 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C08-DGA,https://govspending.data.go.th/,C08 DGA FY 2561,2026-12-29,715e1ae287e981b525fa9e4ced05f80769ced2378e467453499adbf1bec8e31a
+C08-act,https://actai.co/,C08 act,2026-12-29,3b9f8fc7225a4e920c6eab45558bf26df5cb7724e7ded1cccd045deebf3ce165
+C08-docs,https://actai.co/,C08 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C09-DGA,https://govspending.data.go.th/,C09 DGA FY 2561,2026-12-29,e213f7c136d1b6deb892fc5ca139ba36c6b02699bfb066448c89f70e0bf8df9a
+C09-act,https://actai.co/,C09 act,2026-12-29,ab87688a926f7b5e8bc1f5b9075268823c51e24789f799c81a11276e9a1b13b0
+C09-docs,https://actai.co/,C09 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C10-DGA,https://govspending.data.go.th/,C10 DGA FY 2561,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa
+C10-act,https://actai.co/,C10 act,2026-12-29,716d6bc8721e5eedf05786c8a73634a1cb7c459c68e24a0aff44b6aed3928eaf
+C10-docs,https://actai.co/,C10 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C10-fy2560,https://govspending.data.go.th/,C10 fy2560,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa
+C10-fy2562,https://govspending.data.go.th/,C10 fy2562,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa
+C11-DGA,https://govspending.data.go.th/,C11 DGA FY 2561,2026-12-29,c9859f041682a03bf1e4fcdb78e3f6b5cda84a6e061750e32893444334d9b182
+C11-act,https://actai.co/,C11 act,2026-12-29,7a2b03ff4469029136e39e04ac438649888eb3d421bdbf9d5596e030ad896e12
+C11-docs,https://actai.co/,C11 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C12-DGA,https://govspending.data.go.th/,C12 DGA FY 2561,2026-12-29,e6f76ca16428c922fc857f158035089eb890b1786505ca6cd7beaa324d2942ab
+C12-act,https://actai.co/,C12 act,2026-12-29,35526c49177b3e37193bded3e22c93588f50ad0bc7509bf6043596e3f65cfcc8
+C12-docs,https://actai.co/,C12 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C13-DGA,https://govspending.data.go.th/,C13 DGA FY 2561,2026-12-29,d5fbfa9c42781533f82d5274c6f3b5357613b97f254e032bd378f8de73da259c
+C13-act,https://actai.co/,C13 act,2026-12-29,9ad703abf6dcba1f0bb37cdf6e4eae7a589834c784352bafa3da7932adaae032
+C13-docs,https://actai.co/,C13 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C14-DGA,https://govspending.data.go.th/,C14 DGA FY 2561,2026-12-29,ca8bcc0cb710bb3fea03b1b2b9269b669625c8a0f9d42fb103afb5292cd48a5f
+C14-act,https://actai.co/,C14 act,2026-12-29,6a6d82ee7b2b093b12a423e8db5cea991f78d34831eb5d6352e4e97b1e1358af
+C14-docs,https://actai.co/,C14 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C15-DGA,https://govspending.data.go.th/,C15 DGA FY 2562,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa
+C15-act,https://actai.co/,C15 act,2026-12-29,0fc0a4a4afcb068f156fb317a585f4a03b5af3cc28194bff72efd46a103889ff
+C15-docs,https://actai.co/,C15 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C15-fy2563,https://govspending.data.go.th/,C15 fy2563,2026-12-29,973ea4d062e069b0d5ed7fb7b21cf65d4ee4288c2fa1a1eecae04e628820f7ed
+C16-DGA,https://govspending.data.go.th/,C16 DGA FY 2562,2026-12-29,819f48c574d015ae9406db1aee882887cf248033f2d6789cb590b955aefac2e3
+C16-act,https://actai.co/,C16 act,2026-12-29,39613d4f3cdba58c006e2de4ee465b4675f1578ccd9f037cc65680517cd44a96
+C16-docs,https://actai.co/,C16 docs,2026-12-29,0e6c06bb2e7301df6cfe5a8b2962942a416fc85d132638ef6f85eeaa4a58477b
+C16-summary,https://actai.co/,C16 summary item 3,2026-12-29,c337f486361dc5850b754f8e33293a08cb416736a7055cfc7cf0ad32afbc971a
+C17-DGA,https://govspending.data.go.th/,C17 DGA FY 2562,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa
+C17-act,https://actai.co/,C17 act,2026-12-29,e33745145ae670b69a7b96c581c425d798c93fe818764661288bb3e77e67d13a
+C17-docs,https://actai.co/,C17 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C17-fy2563,https://govspending.data.go.th/,C17 fy2563,2026-12-29,23d8f6287a9507d1659a166a134ec62542c12856c826be61b0c4e5f02ef16df2
+C18-DGA,https://govspending.data.go.th/,C18 DGA FY 2562,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa
+C18-act,https://actai.co/,C18 act,2026-12-29,e0118776ab8ef1f06db30e8349b332acd494a76c45f61af400c8d439d82c85cc
+C18-docs,https://actai.co/,C18 docs,2026-12-29,f5cef86fc441cedf29a3a2a0d8a2d00df6bf6041c01a2b3f9b55f73752ad0f9c
+C18-fy2563,https://govspending.data.go.th/,C18 fy2563,2026-12-29,0ccb257d731706180db836e09076aa2ecd54daba1c4efa6c5a8b4202c73fdf50
+C18-summary,https://actai.co/,C18 summary item 13,2026-12-29,0e473ad7bdf1eb35ff862785356856bb91f1a25d5294d40d79f5581067132ccb
+C19-DGA,https://govspending.data.go.th/,C19 DGA FY 2562,2026-12-29,438223338b23e46100e1818d3dd3467415edefc62a8a46afa6281a2529f18313
+C19-act,https://actai.co/,C19 act,2026-12-29,1ce59be83b02a916d8006cb70b4a751d11e1dad1da58eee66fcf1efb4ab0306b
+C19-docs,https://actai.co/,C19 docs,2026-12-29,bcf24986194d2a0de63ff6d70f6cd06bb29fe04df4b6a769bf9e332079d72b18
+C19-summary,https://actai.co/,C19 summary item 9,2026-12-29,a14293703a7f18540a2f15d6adf7f5709ab32d5f35d9988eb7123ac20446d600
+C20-DGA,https://govspending.data.go.th/,C20 DGA FY 2562,2026-12-29,e9717aa775f9b80feeed91929dbae0e3ac3b40ead77e126c71408a069f084a2f
+C20-act,https://actai.co/,C20 act,2026-12-29,2d92224adf359374896582df6d8c673eda1678a896b954237afb243251b0784e
+C20-docs,https://actai.co/,C20 docs,2026-12-29,69edc1b47df5136fc010cdc3668843da3c43767b7d840a2a70a48995c55ce1c5
+C20-summary,https://actai.co/,C20 summary item 9,2026-12-29,7aa95cb3342c02fa729c9f649aa055f445b493baaa67eeab3d27a4b25c220495
+C21-DGA,https://govspending.data.go.th/,C21 DGA FY 2562,2026-12-29,09eaae677272716a3e6fca10d261488e87b4637275874d1e8be277ec1e742cdb
+C21-act,https://actai.co/,C21 act,2026-12-29,ab43210631789c75beee11f990ff0b0022aca31303c268ed95153c06e42e0b78
+C21-docs,https://actai.co/,C21 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C22-DGA,https://govspending.data.go.th/,C22 DGA FY 2562,2026-12-29,8f57191cfc59f2419a2b98a1a1e5e053b126f8e3b5d7727828efa7c8099499db
+C22-act,https://actai.co/,C22 act,2026-12-29,ba03d901904396700425d0d6473f91e22e07c9384477318e63bee22065b3e3e9
+C22-docs,https://actai.co/,C22 docs,2026-12-29,aa5bd82b5701db3afd5f3b52591719ddaa949f5a661aaa3611614375d391855e
+C22-summary,https://actai.co/,C22 summary item 9,2026-12-29,f71065c871ef24c9b13864ae6b6cef216c13069919458bc80d82ef3010d9fc9a
+C23-DGA,https://govspending.data.go.th/,C23 DGA FY 2562,2026-12-29,f02b1103e7611ec326afb4dd2f68580b2673ec60a7d670157f6c6682e5624a29
+C23-act,https://actai.co/,C23 act,2026-12-29,c6e5d723ad4cdc17d84decc579d806fd8adb7ffedeb2379a1838cc14c8f98459
+C23-docs,https://actai.co/,C23 docs,2026-12-29,de3f3437076fbe76a04c5802f412523a4e5bf7a1eef9a4074a88d61b73cc1de9
+C23-summary,https://actai.co/,C23 summary item 9,2026-12-29,f02713f4a198e67c2e098b78f001f10e34a7aa086fc3154bd2d755f9c139cbbb
+C24-DGA,https://govspending.data.go.th/,C24 DGA FY 2562,2026-12-29,b7b1ed2ed0c682bf34ee8db967bd883f09509ebf920fbe2717bada12a782bdb1
+C24-act,https://actai.co/,C24 act,2026-12-29,57de45f358fd70fd7d26e6c8c6493d3bddfd4b330e666d05752b678a8d2d6cd9
+C24-docs,https://actai.co/,C24 docs,2026-12-29,33b581834df0f88428f702e4bd51cd6a4a06b6041e5e831c5087f94d5c39be98
+C24-summary,https://actai.co/,C24 summary item 9,2026-12-29,c2a5918938629d5929cec940670db383a20035a3f3252dbd60f6b2cefb05c4c4
+C25-DGA,https://govspending.data.go.th/,C25 DGA FY 2562,2026-12-29,8ccb62f4797f3b0171cc511423dc18ac0f1ce535ab1700b6b5f82dc581a7dd31
+C25-act,https://actai.co/,C25 act,2026-12-29,ce86d3dc10988fc75c9a8abf7b6d5c4d7cc6a0e3730881e0176ae279c632c11a
+C25-docs,https://actai.co/,C25 docs,2026-12-29,a54fb397f239c946242f18f83ddb7082f356d0716be862a443d7793b766434c0
+C25-summary,https://actai.co/,C25 summary item 9,2026-12-29,d09ade5b892b0db8dcc58c604a494e2978c3b0a502dfef5e58fe965b08333b89
+C26-DGA,https://govspending.data.go.th/,C26 DGA FY 2562,2026-12-29,109aea2ba44820fa7858bd7b243b9c3ac982e4d1c5baddf3c578604ea39b8826
+C26-act,https://actai.co/,C26 act,2026-12-29,61c116ff7c29b195664b87bcbee850085c0555bdef8b55d93442368b2d810373
+C26-docs,https://actai.co/,C26 docs,2026-12-29,93d9ea597180c9f48fe60858c5f8a6cfd0e3540e0d58ee10bf876858ce2a0ba7
+C26-summary,https://actai.co/,C26 summary item 9,2026-12-29,193b202ba106fa53d81fbd16f12c6b191d39cac579d37372ae4984991db5e408
+C27-DGA,https://govspending.data.go.th/,C27 DGA FY 2562,2026-12-29,304889b410909feb101cd191a1da0e16cac9060470b2a9d465bf86857969cd7f
+C27-act,https://actai.co/,C27 act,2026-12-29,211cb08804c335d5d435502577a5332f43fca35466eb3327ad897e3d77ba16fd
+C27-docs,https://actai.co/,C27 docs,2026-12-29,d5af1044c217583d1dacfda4de79c65962822b7528156c35355b46e6fb145c2a
+C27-summary,https://actai.co/,C27 summary item 9,2026-12-29,6068535b90c0a359f8e1f9ff01ad0e2f450922ef43e1a25d9c17300550250f6e
+C28-DGA,https://govspending.data.go.th/,C28 DGA FY 2562,2026-12-29,a2dc87249cf2a90a11b13bb5e159fda077e081062299decfc669c9b8e060cd5b
+C28-act,https://actai.co/,C28 act,2026-12-29,f6cb9dd39979b80e9d6c2b7ee3f147e81b3e90efd4cc7336cec3a244d791e43c
+C28-docs,https://actai.co/,C28 docs,2026-12-29,9a4adab72d0889f3af7bf0006cf0585541ce13aa2667c2973136c20ccefcfaac
+C28-summary,https://actai.co/,C28 summary item 9,2026-12-29,e75f892c7f9ddfaef82515e6fbcec48b919ef5d11738fca17c87c159b8feca7c
+C29-DGA,https://govspending.data.go.th/,C29 DGA FY 2562,2026-12-29,52a3ce7949f78fd63e13e9aa079e780fbc532e85e54cd08e768691e83373c982
+C29-act,https://actai.co/,C29 act,2026-12-29,31f2e9f38e8314caae0393fb142053f38983dd343d19f3edd50cddcabd483370
+C29-docs,https://actai.co/,C29 docs,2026-12-29,67534f75b0099b5848f8c56dfd2788e89adeb082bf5bb0872f0cadbdb08251e1
+C29-summary,https://actai.co/,C29 summary item 10,2026-12-29,6b66bc947e194da78d1b016483127ffa6ce0ec964e5f343303e82b49133364a6
+C30-DGA,https://govspending.data.go.th/,C30 DGA FY 2562,2026-12-29,5bc882e43644732f9385cc44a80a0a3131303c35ecc5e89f2b7201a859a2585d
+C30-act,https://actai.co/,C30 act,2026-12-29,ae2ab0a7dd546b80c884e7b83b0c86672f0fa4e3acca54643108c7cef73c31c3
+C30-docs,https://actai.co/,C30 docs,2026-12-29,69dff24ed46bbcceca26ca9d9624d3d6f25f06cd7deff6e9274997d4536d9527
+C30-summary,https://actai.co/,C30 summary item 9,2026-12-29,150540b296fbc2eb9bb0512365eaee8452680dfaad1fe7cd190634220050f150
+C31-DGA,https://govspending.data.go.th/,C31 DGA FY 2562,2026-12-29,94249fcab9497b7a571aacf544164a3bb8417046818bffe8f8706d84477d420d
+C31-act,https://actai.co/,C31 act,2026-12-29,f5412e87bbe44f304cbb6604a81d95a1b20a76b1e0d7c7b14ecb19396de71cae
+C31-docs,https://actai.co/,C31 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C32-DGA,https://govspending.data.go.th/,C32 DGA FY 2562,2026-12-29,af20921afaf797b3fe4c59e6aaf345d304a094eeecf5287bba133549e69b4b62
+C32-act,https://actai.co/,C32 act,2026-12-29,0c0ea1d22d43ac93976312d9d6af00574e001e0871b3b905a72807cb3e465f74
+C32-docs,https://actai.co/,C32 docs,2026-12-29,f61f38262d735996c7d140f1531691dfd5ba9d745661f6fa770b75cb6224678e
+C32-summary,https://actai.co/,C32 summary item 9,2026-12-29,b8a580adacf1202833be6aa7b6eb034a25031866ca9dbf1a9df32766de996520
+C33-DGA,https://govspending.data.go.th/,C33 DGA FY 2562,2026-12-29,d38ce1e4024a4d41af3af23861edbea137b2b1622ecd1ba5ccd80ba145b9e656
+C33-act,https://actai.co/,C33 act,2026-12-29,47116d56bd3466386f41f05ec0ca8b1ee231e21b34fe1217b6253e9ad0cffece
+C33-docs,https://actai.co/,C33 docs,2026-12-29,9bdbc4b3fe9e57fb72224213da46f6e55e022191e5cb1392752602a2d9e54aaf
+C33-summary,https://actai.co/,C33 summary item 9,2026-12-29,d2103e4dba7b2090db117bd16365881f82f28268145924595ccc5752a420aa8b
+C34-DGA,https://govspending.data.go.th/,C34 DGA FY 2562,2026-12-29,d2aafaa88765eee239f571881fcde7dc9e0d532a4881045107b57ae2dfe508fb
+C34-act,https://actai.co/,C34 act,2026-12-29,ece78037d07e37bee27f23fb9dacd70cfba7cca9a2270d90bd70ae67c1df001a
+C34-docs,https://actai.co/,C34 docs,2026-12-29,2ac3b05e5f44074b7c61dffa7e1c40b1e1139f4e084beeac9cde6d289d458873
+C34-summary,https://actai.co/,C34 summary item 9,2026-12-29,2e84fd3ebacea756cd42e31d070215d990ebdbfbf47bc346a6c4dce6530df7d6
+C35-DGA,https://govspending.data.go.th/,C35 DGA FY 2562,2026-12-29,f2a52391f404d7948ad0a4450fd2e4416afb2d3354c6c9067acb1e891eeab95b
+C35-act,https://actai.co/,C35 act,2026-12-29,971a2fa3d18e5950eee7b3aef124212cc15ce7c1ea6959c2fab7bccbe8df11af
+C35-docs,https://actai.co/,C35 docs,2026-12-29,039ac217089f9f35a2b1b33577f5aad388077bce754f588732af7092dd114e70
+C35-summary,https://actai.co/,C35 summary item 9,2026-12-29,2f23384982152a45758e9b544f4dd972a783032d98c1133e12d324d06c60414e
+C36-DGA,https://govspending.data.go.th/,C36 DGA FY 2562,2026-12-29,e0968c74e99acddbd4af9aeaa98c882118414415caddd293fbda648a7dd3e0f5
+C36-act,https://actai.co/,C36 act,2026-12-29,fd26c44eb79d32ee41ab71cfb42979bf85793acfaca2c75267473f1c9c75af5a
+C36-docs,https://actai.co/,C36 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C37-DGA,https://govspending.data.go.th/,C37 DGA FY 2563,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa
+C37-act,https://actai.co/,C37 act,2026-12-29,53ac976c425936ad4f13e76a0176d8cfc16354a1766f4fb90bae66d2f1dbfa1a
+C37-docs,https://actai.co/,C37 docs,2026-12-29,07a99a8bc50712af2c166f9850b5b1253b2e4b56f3d10569c539293771cbd5af
+C37-fy2564,https://govspending.data.go.th/,C37 fy2564,2026-12-29,9427e90929e36e9f26427eee9e207fd95190d831058e30e21b6ff0da1ede99e7
+C37-summary,https://actai.co/,C37 summary item 9,2026-12-29,632935de086b117de808056c322afbaa578be7af11da62a7da93359f89d811a0
+C38-DGA,https://govspending.data.go.th/,C38 DGA FY 2563,2026-12-29,37c90abd81fbd37f34ed1088ea15823c7152a03622ae0d60c96f6922aee8ee8f
+C38-act,https://actai.co/,C38 act,2026-12-29,aa7fa6e15532e69f401324daeb64f1d92f20f03c92eac6dbcbf5b5df9bbf8a1a
+C38-docs,https://actai.co/,C38 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C39-DGA,https://govspending.data.go.th/,C39 DGA FY 2563,2026-12-29,8489940a4b9d13de6f85465c1c4dab7f45a3b7ea0d687aa8901a77c7679c3be6
+C39-act,https://actai.co/,C39 act,2026-12-29,a8a3c2b28a1939f8fcae7be2256d8b11c6d412c9c82bf7424bc4d236b72fe5ad
+C39-docs,https://actai.co/,C39 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C40-DGA,https://govspending.data.go.th/,C40 DGA FY 2563,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa
+C40-act,https://actai.co/,C40 act,2026-12-29,0e92d6682d8c1e923775d794a33ebc268784785790194aa2ac8f5d78a2567df5
+C40-docs,https://actai.co/,C40 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C40-fy2564,https://govspending.data.go.th/,C40 fy2564,2026-12-29,9425d060d4c9b2e4f3091a3bcdcec68d8f28844e6381d8971625104b773a6286
+C41-DGA,https://govspending.data.go.th/,C41 DGA FY 2563,2026-12-29,99c9c2cdbb364c4c1e60c6bd7190ba823563c14f43fe15380139598f3bb26dd4
+C41-act,https://actai.co/,C41 act,2026-12-29,c98d82f30d0b441ffdb4ad0d0a024b7720d6587deb3415d37cb28146099fdf1f
+C41-docs,https://actai.co/,C41 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C42-DGA,https://govspending.data.go.th/,C42 DGA FY 2563,2026-12-29,fee6f4565ee479aff9a04739b83ae9d2cb7c1baa02f23fbcea52ddc7b802b2f0
+C42-act,https://actai.co/,C42 act,2026-12-29,0d1c2d006b4f0828852775fde70fea5ca469ed75a879b0c691f7e94c68c8435f
+C42-docs,https://actai.co/,C42 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C43-DGA,https://govspending.data.go.th/,C43 DGA FY 2563,2026-12-29,7410c959f23331a6dcc2b127edd566a60b2129847ff1247174fd186711407f08
+C43-act,https://actai.co/,C43 act,2026-12-29,e6c7f5d4b802fc45caf3d1cb22f1593dc4b053e7bf9ef17bddc008d49b482e19
+C43-docs,https://actai.co/,C43 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C44-DGA,https://govspending.data.go.th/,C44 DGA FY 2563,2026-12-29,a8bd81684846070d14c50032ed16cf85dccd5062acb5d103b810178f0592771e
+C44-act,https://actai.co/,C44 act,2026-12-29,132ba285bf1216fbd00b1effd957668d7974d0f37d163ba9576d9176bc446cce
+C44-docs,https://actai.co/,C44 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C45-DGA,https://govspending.data.go.th/,C45 DGA FY 2563,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa
+C45-act,https://actai.co/,C45 act,2026-12-29,716d6bc8721e5eedf05786c8a73634a1cb7c459c68e24a0aff44b6aed3928eaf
+C45-docs,https://actai.co/,C45 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C45-fy2562,https://govspending.data.go.th/,C45 fy2562,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa
+C45-fy2564,https://govspending.data.go.th/,C45 fy2564,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa
+C46-DGA,https://govspending.data.go.th/,C46 DGA FY 2563,2026-12-29,e145b0900949c29a5dac6f7af2e43bf13d2c7959e77a5283196bcd0489783b99
+C46-act,https://actai.co/,C46 act,2026-12-29,a7f0c789ee8e4c7d633c8dfe550b947189ed0cb527f77f51c57612182aa6b940
+C46-docs,https://actai.co/,C46 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C47-DGA,https://govspending.data.go.th/,C47 DGA FY 2563,2026-12-29,4f0fc738af1710e4044d30c2d2ade1cc15f9fb07c84a226fafd3c7058a9fcb1a
+C47-act,https://actai.co/,C47 act,2026-12-29,8f5484265d3f6cd50732aaddd9b6552aa7f8e1f597fd4ae4f352da7199cad33d
+C47-docs,https://actai.co/,C47 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C48-DGA,https://govspending.data.go.th/,C48 DGA FY 2563,2026-12-29,62b3e957e4c0c260b2c5d359afe3e3e9073b8b4d80a649fdfb4684b0c336e02d
+C48-act,https://actai.co/,C48 act,2026-12-29,98f27b0461bff3afc3ec62f9c7a843118ea2d279819684fc1c471e837650ea79
+C48-docs,https://actai.co/,C48 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C49-DGA,https://govspending.data.go.th/,C49 DGA FY 2563,2026-12-29,46af3ac3da77e1f09fb3f685021b4f8794f29601a4c57059c7a71948ea28ba95
+C49-act,https://actai.co/,C49 act,2026-12-29,d40e96e5f5d5bb9b7ab665af20c76021377f9e12af01a3ad0126ac4a04b41bbf
+C49-docs,https://actai.co/,C49 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C50-DGA,https://govspending.data.go.th/,C50 DGA FY 2563,2026-12-29,39680930f9e5b4f390e5289a2cbd14b8da71db1dc0cbde02b9c6e284a0f2304a
+C50-act,https://actai.co/,C50 act,2026-12-29,dc3207d797d3d598eafdb6c35b3ea3d4b8c0d3e6781454ddc61ad97cba35a7b4
+C50-docs,https://actai.co/,C50 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C51-DGA,https://govspending.data.go.th/,C51 DGA FY 2563,2026-12-29,19f347065fbca05207618e2a524a009cc83efcaa47ad94ef6b7100960c00022f
+C51-act,https://actai.co/,C51 act,2026-12-29,5232ff5eff07bef6bbaf9a7b394b50a37326c6c33372c00a0c94fb02d765af2a
+C51-docs,https://actai.co/,C51 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C52-DGA,https://govspending.data.go.th/,C52 DGA FY 2563,2026-12-29,eb8452a0749e4468c1251c6c63cb87390012e06b75af47dad43a5d9d3f5deca1
+C52-act,https://actai.co/,C52 act,2026-12-29,b9d9bdb6604419bb1149e5e916f3ef70b9e26a40acb9350997ae87a46d9dc4d2
+C52-docs,https://actai.co/,C52 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C53-DGA,https://govspending.data.go.th/,C53 DGA FY 2563,2026-12-29,8fb6920e905a43a32cfb0a14d125af02d0c7a3f094ce86288ed6c079560e8b2c
+C53-act,https://actai.co/,C53 act,2026-12-29,e722389b45ad2cf0113daf7f765dbd199652c3d9e1d17717412cdb0526b3a562
+C53-docs,https://actai.co/,C53 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C54-DGA,https://govspending.data.go.th/,C54 DGA FY 2563,2026-12-29,793e0a934e0837faa721f1e91ea2d0a6733f73e4c3446bf631f96f27c9b75515
+C54-act,https://actai.co/,C54 act,2026-12-29,759ac4094ce03d15a762d3d2192b4613ed362da2ca0c55d56efeadd7f9fcd68a
+C54-docs,https://actai.co/,C54 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C55-DGA,https://govspending.data.go.th/,C55 DGA FY 2563,2026-12-29,d8b64e56d8c0b47be29f107cd746d3b63102978c9873626557679ebd32781ff6
+C55-act,https://actai.co/,C55 act,2026-12-29,56d64588e71d1dd577ce14e1cd998949979c499732828d7a25465d4eaf7b1670
+C55-docs,https://actai.co/,C55 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C56-DGA,https://govspending.data.go.th/,C56 DGA FY 2563,2026-12-29,c1d505fb2d831e562f3ff8ef54da3893438e1b363b5a7af94e657c888050b6a6
+C56-act,https://actai.co/,C56 act,2026-12-29,46ea40ce8bb4b0451b8e7607438b6dd7f29d6418dd7a9c03387181c6cca6657a
+C56-docs,https://actai.co/,C56 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C57-DGA,https://govspending.data.go.th/,C57 DGA FY 2563,2026-12-29,b04fa117a63154e7dce8ae25a1cdfc07fa9b83896857cf20cc0338328dc5eab2
+C57-act,https://actai.co/,C57 act,2026-12-29,1aa3b44609b3ed32bcc931743f3f68781354ca728fc835aeeb3fe2510c02a2a9
+C57-docs,https://actai.co/,C57 docs,2026-12-29,82315e81d2939f9493f4ecd8b7b0724b5c56f0c91da951c5756761667307406e
+C57-summary,https://actai.co/,C57 summary item 9,2026-12-29,89bcd524b608c6a892a5a60598c7696541e6c2b1e13fb3befef6c24dbd541499
+C58-DGA,https://govspending.data.go.th/,C58 DGA FY 2563,2026-12-29,acedebf468be2b61fadb5877674c663921d759e3729144e6f2b3ad257d300534
+C58-act,https://actai.co/,C58 act,2026-12-29,6b1d22be90762dda9d1d0c6c43a9bc62fee77db28c517f1cefc7c5740b95fe8d
+C58-docs,https://actai.co/,C58 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C59-DGA,https://govspending.data.go.th/,C59 DGA FY 2563,2026-12-29,4975a20ae511e6a637cea7dbaad748a771b0b6bff87a98acf035b1cb0afb6249
+C59-act,https://actai.co/,C59 act,2026-12-29,c2fc420d03594a9c678278df835467b6d310ce0515876bd15202156ea1ded378
+C59-docs,https://actai.co/,C59 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C60-DGA,https://govspending.data.go.th/,C60 DGA FY 2563,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa
+C60-act,https://actai.co/,C60 act,2026-12-29,af4494a612f349a5aac1b976f96d6daa08b1b95ef0433f1c77b3f771620a35ad
+C60-docs,https://actai.co/,C60 docs,2026-12-29,7b36e4308539e98d9c81e469e2ab697bd712a8a173311b242082dc737d7f6748
+C60-fy2564,https://govspending.data.go.th/,C60 fy2564,2026-12-29,325799236e15ecff9d625a66c529d044e20d9302966aac9095244047568c4c1b
+C60-summary,https://actai.co/,C60 summary item 9,2026-12-29,df19e288136b0c14aefada046600b1a74a89b6f379b644c064d7ddeb0b4d5700
+C61-DGA,https://govspending.data.go.th/,C61 DGA FY 2563,2026-12-29,8694fe72a47fd885d8efdcca0c3c783d279821e2af6259d7ac35ff7cf6642b02
+C61-act,https://actai.co/,C61 act,2026-12-29,06702bcf704ef92bdd9615d33dd85bc14f6db8ef739a5da8c5efa213e5bc0da3
+C61-docs,https://actai.co/,C61 docs,2026-12-29,cb6d1cbb14c0be4c800bfbda4e67cb9f9267032928dfd77c8be8c3d58ba64314
+C61-summary,https://actai.co/,C61 summary item 9,2026-12-29,27d51c8132ff9cac45894e8352cb5db4192540c7f1c4582b86d1ccb19da1c74c
+C62-DGA,https://govspending.data.go.th/,C62 DGA FY 2563,2026-12-29,f063a485d372a7b598a7f43995575af9abbf09e859063191f470bb41321b7250
+C62-act,https://actai.co/,C62 act,2026-12-29,ae4eded8a5efe28fb4678cebcfa53f601f1ad4def88ae8a7b80e5cbdce6d9224
+C62-docs,https://actai.co/,C62 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C63-DGA,https://govspending.data.go.th/,C63 DGA FY 2563,2026-12-29,e10ed85d595c73b2044286fd8a10784eb905884218e6c400eb11d56d3312aae3
+C63-act,https://actai.co/,C63 act,2026-12-29,a6b3b62b59187952906e20ce6eb2b8f281722aaa660c66845e16223e3645c5ba
+C63-docs,https://actai.co/,C63 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C64-DGA,https://govspending.data.go.th/,C64 DGA FY 2564,2026-12-29,4c699f8b9c57e7a234c45643326f4236225dd3e72fdbc38562f1b8a0340a4097
+C64-act,https://actai.co/,C64 act,2026-12-29,4a641a9fe07679041c8f671d5ccb6a72e50c5cb51586499790f5827241d6063f
+C64-docs,https://actai.co/,C64 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C65-DGA,https://govspending.data.go.th/,C65 DGA FY 2564,2026-12-29,c5ef221ed5010a5323757e1626e1de8076ee96b200c983dacd11296d7bedc1c5
+C65-act,https://actai.co/,C65 act,2026-12-29,3576401bebd660b0c11f6c16ffac2beedd7f739537dfbaa9aea611a5af75ca96
+C65-docs,https://actai.co/,C65 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C66-DGA,https://govspending.data.go.th/,C66 DGA FY 2564,2026-12-29,345a6f23b2278bdcb7a8bf44285daddbf97ae8233f85d3cdfe1a265cd190ac80
+C66-act,https://actai.co/,C66 act,2026-12-29,c93ac4ffb5ff35615a4b24a01009d96f711beeae2e51daf83755c57047d2ce29
+C66-docs,https://actai.co/,C66 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C67-DGA,https://govspending.data.go.th/,C67 DGA FY 2564,2026-12-29,39009879618def168ee3a2521a4ccf46ad01dcb990e77c1444519db760f7ad96
+C67-act,https://actai.co/,C67 act,2026-12-29,230a4c2947d7327f40be259a468b3ee2fac27a0bc21bff8c3253fe56aea2aa5b
+C67-docs,https://actai.co/,C67 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C68-DGA,https://govspending.data.go.th/,C68 DGA FY 2564,2026-12-29,8f89730a41c67d9c9c2fb102221c1129798e5664ecc767038a9ca4acbe3bf53c
+C68-act,https://actai.co/,C68 act,2026-12-29,49a8c9ce9c421b89e32e4ab9355ca427a0379084afe38f933c82a5e982747d7d
+C68-docs,https://actai.co/,C68 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C69-DGA,https://govspending.data.go.th/,C69 DGA FY 2564,2026-12-29,1c162cc03e28b82f07cc51b30ce69b2006e6b16639a16716dabcaa9b0a33487f
+C69-act,https://actai.co/,C69 act,2026-12-29,250c7bc8a3a37fcaccaa437e5490933cbb0e7266228905d3b63e56fe60a5a542
+C69-docs,https://actai.co/,C69 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C70-DGA,https://govspending.data.go.th/,C70 DGA FY 2564,2026-12-29,edeeab69c9d31f30dc6c8891f1263a35f056574d058f5362a8c6d6c6497740dc
+C70-act,https://actai.co/,C70 act,2026-12-29,d46308b6cc5fce1e64a0fb10d317ecd79702ee25baac9ec8fc670a27a5d25417
+C70-docs,https://actai.co/,C70 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C71-DGA,https://govspending.data.go.th/,C71 DGA FY 2564,2026-12-29,6f90e1791ca0fe87687c1ad048849503354704ee733719a56effc97f07a368f6
+C71-act,https://actai.co/,C71 act,2026-12-29,9469ac968f49ca65c6f056208548f02eb6ea1c02ffdf78b5ec942c12469799f0
+C71-docs,https://actai.co/,C71 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C72-DGA,https://govspending.data.go.th/,C72 DGA FY 2564,2026-12-29,f48ad1bd50df7d2a2c8e4e79b971da3cdc9ecc0fd137439a58928199d6ffa5bf
+C72-act,https://actai.co/,C72 act,2026-12-29,136a3978ba22bf8ceca7d9ad485c9b1292a5571ff7fc368aff137b72823a90e6
+C72-docs,https://actai.co/,C72 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C73-DGA,https://govspending.data.go.th/,C73 DGA FY 2564,2026-12-29,dc51531e12286fe4311e18a51a6fea98b4dcc37f869db260c1a424eb1fab5d3d
+C73-act,https://actai.co/,C73 act,2026-12-29,44a95b26d308b43c21113c5a134a04c22d223438bc1f7c4937cef85e7cc8de9e
+C73-docs,https://actai.co/,C73 docs,2026-12-29,30d831c8cc128862168c6a84603df9e446be703361da572072667b55e2e7736b
+C73-summary,https://actai.co/,C73 summary item 9,2026-12-29,adb7863d597821f341a440c3d30796858cf6ec24d4561261024ddcf3c3d138af
+C74-DGA,https://govspending.data.go.th/,C74 DGA FY 2564,2026-12-29,63658b4e1562928e99194c04d030f1fe65ccc74312d34203eec3cf10dcd60601
+C74-act,https://actai.co/,C74 act,2026-12-29,b81f0a689d444eae9763136358d5d06f6e8e17dcfc3c9b4b4022751c7d096b55
+C74-docs,https://actai.co/,C74 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C75-DGA,https://govspending.data.go.th/,C75 DGA FY 2564,2026-12-29,639b5bbf9d1a8f8e9abb4127b4bca993a5185490799b9dcd4a8a62af3a1dc21e
+C75-act,https://actai.co/,C75 act,2026-12-29,cc9b75d48e6886577d55ea8eec3263ac105cb0ece1844a0cbda732d80eefa980
+C75-docs,https://actai.co/,C75 docs,2026-12-29,0ca2351fd194d680692cc8c5b3cf96b443cfb2cdbb7df55618fdb0e2887f9359
+C75-summary,https://actai.co/,C75 summary item 12,2026-12-29,9c75882f955adcc9624c2ccb8e279648bc1e002c87b808a13dbdf48c052afab1
+C76-DGA,https://govspending.data.go.th/,C76 DGA FY 2564,2026-12-29,128a5e6029f956719fd93520e8356295d6a818964e2fc876970166d5318179fa
+C76-act,https://actai.co/,C76 act,2026-12-29,858ca935bcd68de07303d882194d8837d185456fee9db209b7733a3ea3ccc070
+C76-docs,https://actai.co/,C76 docs,2026-12-29,e5be0f5ba41e6f2acde8093546acc657e85c2e5d2b1d233122982234cc5109d0
+C76-summary,https://actai.co/,C76 summary item 9,2026-12-29,52c736c0d82d2e0e31d93809e00fe1455504731cfde862a4893795e557ba7554
+C77-DGA,https://govspending.data.go.th/,C77 DGA FY 2564,2026-12-29,bb70e9680c954eeea44b073aa21a5cd6a8fdf60457eed64bd04ff616269a1994
+C77-act,https://actai.co/,C77 act,2026-12-29,7f9dc40330a1febbcf0fb4f937883d8d224842c3a96a4b2178d878e25bd05dc3
+C77-docs,https://actai.co/,C77 docs,2026-12-29,049974f113bf153b1a1ab1fe74e1bd3f10dfa3cd580fff451350c5b8f47b3818
+C77-summary,https://actai.co/,C77 summary item 9,2026-12-29,915ca711bb27ca479d7322566e798014190d6b31546d327f5dc3c91c19884282
+C78-DGA,https://govspending.data.go.th/,C78 DGA FY 2564,2026-12-29,557d4db769f8cf6db7f1012b429c61705168add2cee7df6602ac034e20e5508c
+C78-act,https://actai.co/,C78 act,2026-12-29,795704052b96cdf102fc8f1de5d6e5901b424a17ba683d6fba4b65628ac2fed7
+C78-docs,https://actai.co/,C78 docs,2026-12-29,ced7eb8c3f554ebdf5821837af4bf33aac384454b7d3e02a85afabde6c29574b
+C78-summary,https://actai.co/,C78 summary item 12,2026-12-29,f8b4ef6ab81911aafc92758f34aaa65842f1c679d2dd5dbf7467679f254940a3
+C79-DGA,https://govspending.data.go.th/,C79 DGA FY 2564,2026-12-29,0a38408c640f0f7cfd527908aacb414c83f26c972b289a9e18dfcb80d0087599
+C79-act,https://actai.co/,C79 act,2026-12-29,84b6f03912bdaf6a7d75ff8fb7a640c50291756b34224bd783e61007bb00b8a7
+C79-docs,https://actai.co/,C79 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C80-DGA,https://govspending.data.go.th/,C80 DGA FY 2564,2026-12-29,bad4b994f85da49c5fa4919194368dc0bf9abea9be512ee8db1ecdd253f6a6ba
+C80-act,https://actai.co/,C80 act,2026-12-29,83f801a8082fd85b6528cbc0ffd4f735ee15e848546c247f28706246e4a9db1c
+C80-docs,https://actai.co/,C80 docs,2026-12-29,ef9de3b04a8199bdb029bfe3daad2a3b1ebf3f673384ae2576cab6c839151b60
+C80-summary,https://actai.co/,C80 summary item 9,2026-12-29,1b0f6ae93b13c89e6d6730d83e76c0271963dc1aefca80404525140f7dba7ca8
+C81-DGA,https://govspending.data.go.th/,C81 DGA FY 2564,2026-12-29,710e93ea618f1857445b95643f092e96b3d87118c42a656646abc658f60f719f
+C81-act,https://actai.co/,C81 act,2026-12-29,1b25dd6df886aa8d57ddef1cdc7aa94e231060421a32830518daf9861e2f1c18
+C81-docs,https://actai.co/,C81 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C82-DGA,https://govspending.data.go.th/,C82 DGA FY 2564,2026-12-29,93cb3b6696ddc38f7bb5f12e3449ef798f28018e74902c0d58dc1e48510466a9
+C82-act,https://actai.co/,C82 act,2026-12-29,97cf27ae8c001be5d5bcc41c1e1230bfe5b9d82745a1c23cc91423356b5426a3
+C82-docs,https://actai.co/,C82 docs,2026-12-29,f643f80ff0b86dff86324b4fb49ebdb98f9cd2988845e0baa5c63048a51b5989
+C82-summary,https://actai.co/,C82 summary item 9,2026-12-29,1de938956534365ce93609ff5905eb9f0c0e61701d2b67faf915473574c9ba2b
+C83-DGA,https://govspending.data.go.th/,C83 DGA FY 2564,2026-12-29,ee3d211de7f931845ef9caca2b55960dd6aa11915a9a65377bedc62dfc153297
+C83-act,https://actai.co/,C83 act,2026-12-29,efddeac485b124266adda1c49e4c55fe98c4d4c7110c7a16dd5936eaf828815f
+C83-docs,https://actai.co/,C83 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C84-DGA,https://govspending.data.go.th/,C84 DGA FY 2564,2026-12-29,a863d8944face1dd542e5fb61abcdc35e18b90f149adb634532dc7db83ed2a19
+C84-act,https://actai.co/,C84 act,2026-12-29,af9c6c39761b839ad09373ced6ae09c389a90e863b9914a38f0314c67d4ad78d
+C84-docs,https://actai.co/,C84 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C85-DGA,https://govspending.data.go.th/,C85 DGA FY 2564,2026-12-29,bffae8f6276f93bca179bea78c88e6418d214f1ee466962be7ae0349d3494809
+C85-act,https://actai.co/,C85 act,2026-12-29,d7c23a8a2bf6ec2fcd3efda481ec59a5aa47105e10bf7492d1a944e07efa4375
+C85-docs,https://actai.co/,C85 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+C86-DGA,https://govspending.data.go.th/,C86 DGA FY 2564,2026-12-29,2dde41ad02931ecdc66b030d8c3e96965b5999b95b95bcc298248ee466d9f94b
+C86-act,https://actai.co/,C86 act,2026-12-29,c54cdd7274222bfbcf46e7c002b1b26bc290982f53483e104270375668e7804c
+C86-docs,https://actai.co/,C86 docs,2026-12-29,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd
+61077369414-fy2560,https://govspending.data.go.th/,project detail fy2560,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa
+61077369414-fy2562,https://govspending.data.go.th/,project detail fy2562,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa
+61077369414-fy2563,https://govspending.data.go.th/,project detail fy2563,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa
+61077369414-fy2564,https://govspending.data.go.th/,project detail fy2564,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa
+63107292670-fy2563,https://govspending.data.go.th/,project detail fy2563,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa
+63107292670-fy2565,https://govspending.data.go.th/,project detail fy2565,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa
+63107292670-fy2566,https://govspending.data.go.th/,project detail fy2566,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa
+63107292670-fy2567,https://govspending.data.go.th/,project detail fy2567,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa
+62087576777-fy2561,https://govspending.data.go.th/,project detail fy2561,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa
+62087576777-fy2563,https://govspending.data.go.th/,project detail fy2563,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa
+62087576777-fy2564,https://govspending.data.go.th/,project detail fy2564,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa
+62087576777-fy2565,https://govspending.data.go.th/,project detail fy2565,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa
+66037298094-fy2565,https://govspending.data.go.th/,project detail fy2565,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa
+66037298094-fy2567,https://govspending.data.go.th/,project detail fy2567,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa
+66037298094-fy2568,https://govspending.data.go.th/,project detail fy2568,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa
+66037298094-fy2569,https://govspending.data.go.th/,project detail fy2569,2026-12-29,6c3b73388909ee0e377773b5ebd4f19c1eb07afface7aab8eb91747ecf099bfa

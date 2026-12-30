@@ -1,0 +1,16 @@
+test_key,project_id,evidence_key,test_description,outcome,missing_record
+check_sa_close,62087576777,sa_close,Does the footer date a bid?,It dates disclosure at project level.,Successful receipt events linked to each original quotation
+check_sa_pdf,62087576777,sa_pdf,Can the opening file time show a late bid?,No individual filing time follows from the PDF fields.,"Time of entry, confirmation status and quotation reference for each bid"
+check_sa_award,62087576777,sa_award,Does the PDF date establish when the result was sent?,A dispatch record is still needed.,Dated committee decision and notice register
+check_sa_contract,62087576777,sa_contract,Does a later report supply the missing filing?,A separate award row cannot establish the omitted submission.,"Original filing register, confirmed quotations and committee decisions"
+check_sa_dga,62087576777,sa_dga,Can the contract record establish the name at submission?,The filing still needs its own historical record.,Dated supplier details attached to the successful receipt and any later change record
+check_ink_close,66037298094,ink_close,Does the footer date a bid?,It dates disclosure at project level.,Successful receipt events linked to each original quotation
+check_ink_pdf,66037298094,ink_pdf,Can the opening file time show a late bid?,No individual filing time follows from the PDF fields.,"Time of entry, confirmation status and quotation reference for each bid"
+check_ink_award,66037298094,ink_award,Does the PDF date establish when the result was sent?,A dispatch record is still needed.,Dated committee decision and notice register
+check_ink_contract,66037298094,ink_contract,Does a later report supply the missing filing?,A separate award row cannot establish the omitted submission.,"Original filing register, confirmed quotations and committee decisions"
+check_ink_dga,66037298094,ink_dga,Can the contract record establish the name at submission?,The filing still needs its own historical record.,Dated supplier details attached to the successful receipt and any later change record
+check_sa_weight,62087576777,sa_weight,Does a file digest authenticate a bidder?,It permits a comparison of the captured bytes.,Provenance of the original quotation and its receipt
+check_ink_entry,66037298094,ink_entry,Does the PDF time set the receipt date?,The relevant event depends on routing and terms.,Receiving system records and terms in force at filing
+check_sa_service,62087576777,sa_service,Would the absence of an online request rule out a correction?,The service schedule postdates the purchase.,Agency correspondence register and any amendment or change history
+check_ink_clock,66037298094,ink_clock,Can the time of a saved support result date a filing?,It concerns handling of a request.,"Request history, affected fields and the separate successful bid receipt"
+check_ink_split,66037298094,ink_split,Does a second request number establish another edit?,Related requests may clarify the same issue.,"Original request, linked follow-ups and dated values before and after any edit"

@@ -1,0 +1,6 @@
+id,role,recipients,filings,named,name_and_date,selected_in_collectors,selected_in_filers,selected_key_in_offers,that_day,matched_that_day,remaining,remaining_same_day,reference_in_filing_view
+62087576777,missing,32,8,7,7,1,0,0,5,2,25,3,absent
+66037298094,missing,9,2,1,1,1,0,0,5,0,8,5,absent
+61077369414,complete,38,2,2,2,1,1,1,1,1,36,0,absent
+63107292670,complete,45,3,3,3,1,1,1,7,2,42,5,absent
+65087251464,group,13,2,2,1,0,1,1,,,12,,absent

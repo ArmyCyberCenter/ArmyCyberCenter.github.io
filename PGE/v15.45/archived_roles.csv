@@ -1,0 +1,5 @@
+id,collector_count,s0_named,e0_named,s0_selected_position,qualification_order,print_order,shown_now,receipt_ref,flat_copies,flat_rows,flat_named,flat_company_keys
+61077369414,38,2,2,1,2 1,2 1,2,not_published,1,2,2,2
+63107292670,45,3,2,3,3 1,2 3 1,3,not_published,1,2,0,0
+61067298418,65,3,3,1,2 3 1,2 3 1,3,not_published,1,3,3,3
+62087576777,32,8,8,1,1 5 8 7 4 3 2 6,5 8 7 4 3 2 6,7,not_published,2,8,8,8
