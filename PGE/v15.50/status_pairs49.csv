@@ -1,0 +1,696 @@
+id,fy,method,register,origin,dga_project,dga_contract,act_project,act_fy,act_updated_utc,rows,scope,signed,finish,age_days,update_window
+60107167740,2561,SEL,no,ACT,progress,progress,po,2561,2025-06-01,1,in order,2018-01-18,2019-01-13,2908,at or after end
+61037120263,2561,SEL,no,ACT,progress,progress,po,2561,2025-06-01,1,in order,2018-04-09,2018-12-06,2946,at or after end
+61027024163,2561,SEL,no,ACT,progress,progress,po,2561,2025-06-01,1,in order,2018-03-29,2018-10-25,2988,at or after end
+60117257777,2561,SEL,no,ACT,progress,progress,po,2561,2025-06-01,1,in order,2017-12-26,2018-09-22,3021,at or after end
+60107214203,2561,SEL,no,ACT,progress,progress,po,2561,2025-06-01,1,in order,2018-02-02,2018-11-29,2953,at or after end
+61057385676,2561,SEL,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2018-06-22,2019-09-15,2663,at or after end
+61037354644,2561,SEL,no,ACT,progress,progress,po,2561,2025-06-01,1,in order,2018-09-26,2019-09-21,2657,at or after end
+61057197275,2561,SEL,no,ACT,progress,progress,po,2561,2025-06-01,1,in order,2018-09-26,2019-09-21,2657,at or after end
+60107164625,2561,SEL,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2017-11-14,2018-07-12,3093,at or after end
+61057326014,2561,SEL,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2018-09-25,2019-09-20,2658,at or after end
+61057315333,2561,SEL,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2018-09-26,2019-09-21,2657,at or after end
+61067384032,2561,SEL,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2018-09-28,2019-09-24,2654,at or after end
+61047250590,2561,SEL,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2018-08-16,2019-07-19,2721,at or after end
+61027120056,2561,SEL,yes,EGP,ended,ended,ended,2561,2025-06-01,1,in order,2018-03-27,2019-05-01,2800,at or after end
+60127201318,2561,SEL,no,ACT,progress,progress,po,2561,2025-06-01,1,in order,2018-03-07,2018-11-02,2980,at or after end
+61037365244,2561,SEL,no,ACT,progress,progress,po,2561,2025-06-01,1,in order,2018-07-13,2019-03-10,2852,at or after end
+60127070846,2561,SEL,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2018-02-14,2018-09-11,3032,at or after end
+60097273924,2561,SEL,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2017-11-08,2018-03-08,3219,at or after end
+60107141273,2561,SEL,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2017-11-30,2018-09-30,3013,at or after end
+61027131391,2561,SEL,yes,EGP,ended,ended,ended,2561,2025-06-01,1,in order,2018-03-09,2018-12-04,2948,at or after end
+61037366439,2561,SEL,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2018-07-13,2019-04-09,2822,at or after end
+61087452708,2561,SEL,no,ACT,ended,ended,po,2561,2025-06-01,1,in order,2018-09-04,2019-01-07,2914,at or after end
+61087475669,2561,SEL,no,ACT,progress,progress,po,2561,2025-06-01,1,in order,2018-09-12,2018-09-26,3017,at or after end
+61077096432,2561,SEL,no,ACT,progress,progress,po,2561,2025-06-01,1,in order,2018-09-25,2019-03-24,2838,at or after end
+61027330970,2561,SEL,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2018-04-30,2019-04-30,2801,at or after end
+61047377975,2561,EB,no,ACT,progress,progress,po,2561,2025-06-01,1,in order,2018-08-20,2019-02-16,2874,at or after end
+61027264196,2561,EB,no,ACT,progress,progress,po,2561,2025-06-01,1,in order,2018-08-17,2019-02-13,2877,at or after end
+61017455864,2561,EB,no,ACT,progress,progress,po,2561,2025-06-01,1,in order,2018-03-28,2019-09-19,2659,at or after end
+60127284376,2561,EB,no,ACT,progress,progress,po,2561,2025-06-01,1,in order,2018-09-10,2019-02-10,2880,at or after end
+61027109418,2561,EB,no,ACT,progress,progress,po,2561,2025-06-01,1,in order,2018-04-24,2023-04-30,1340,at or after end
+61027399705,2561,EB,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2018-07-20,2019-02-15,2875,at or after end
+60086110852,2561,EB,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2017-11-30,2018-09-30,3013,at or after end
+61047329834,2561,EB,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2018-08-16,2019-03-14,2848,at or after end
+61047279636,2561,EB,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2018-09-25,2019-04-23,2808,at or after end
+61017203212,2561,EB,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2018-05-04,2019-02-28,2862,at or after end
+61017044705,2561,EB,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2018-04-11,2019-02-06,2884,at or after end
+61037060659,2561,EB,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2018-06-12,2019-07-17,2723,at or after end
+61047215637,2561,EB,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2018-07-19,2019-09-15,2663,at or after end
+60127451436,2561,EB,no,ACT,progress,progress,po,2561,2026-09-17,1,in order,2018-03-26,2019-06-19,2751,at or after end
+61017007061,2561,EB,yes,EGP,ended,ended,ended,2561,2025-06-01,1,in order,2018-03-26,2019-06-19,2751,at or after end
+61037167811,2561,EB,yes,EGP,ended,ended,ended,2561,2025-06-01,1,in order,2018-05-24,2019-08-17,2692,at or after end
+59106040908,2561,EB,yes,EGP,progress,progress,progress,2561,2025-06-01,1,reversed,2017-12-23,2017-11-29,outside,outside
+61017339238,2561,EB,yes,EGP,ended,ended,ended,2561,2025-06-01,1,in order,2018-08-17,2019-05-14,2787,at or after end
+60076101595,2561,EB,no,ACT,progress,progress,po,2560,2025-06-01,1,in order,2018-02-27,2018-10-25,2988,at or after end
+61057186497,2561,EB,no,ACT,progress,progress,po,2561,2025-06-01,1,in order,2018-08-17,2019-10-11,2637,at or after end
+61077369414,2561,EB,yes,EGP,ended,ended,ended,2561,2025-06-01,1,in order,2018-09-18,2019-09-13,2665,at or after end
+61087167897,2561,EB,yes,EGP,ended,ended,ended,2561,2025-06-01,1,in order,2018-09-27,2019-09-22,2656,at or after end
+61037231645,2561,EB,yes,EGP,ended,ended,ended,2561,2025-06-01,1,in order,2018-05-03,2019-06-07,2763,at or after end
+61017167561,2561,EB,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2018-03-26,2018-12-21,2931,at or after end
+61067298418,2561,EB,yes,EGP,ended,ended,ended,2561,2025-06-01,1,in order,2018-08-23,2019-09-27,2651,at or after end
+60086069927,2561,EB,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2018-03-06,2018-11-01,2981,at or after end
+60127301506,2561,EB,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2018-03-15,2018-07-13,3092,at or after end
+60127232120,2561,EB,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2018-03-19,2018-08-16,3058,at or after end
+60086126346,2561,EB,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2018-03-06,2018-11-01,2981,at or after end
+61057038279,2561,EB,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2018-09-24,2019-04-22,2809,at or after end
+61017163124,2561,EB,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2018-09-28,2019-08-30,2679,at or after end
+60127298735,2561,EB,no,ACT,progress,progress,po,2561,2025-06-01,1,in order,2018-03-14,2018-07-12,3093,at or after end
+61017175068,2561,EB,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2018-03-29,2018-09-25,3018,at or after end
+61087541270,2561,EB,no,ACT,ended,ended,po,2561,2025-06-01,1,in order,2018-09-27,2019-01-28,2893,at or after end
+60127302440,2561,EB,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2018-03-14,2018-07-12,3093,at or after end
+61087456404,2561,EB,yes,EGP,ended,ended,ended,2561,2025-06-01,1,in order,2018-09-25,2018-12-29,2923,at or after end
+61067503821,2561,EB,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2018-08-16,2018-12-14,2938,at or after end
+61017323102,2561,EB,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2018-05-03,2018-09-30,3013,at or after end
+61087320869,2561,EB,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2018-09-19,2019-01-05,2916,at or after end
+60127197116,2561,EB,yes,EGP,progress,multiple,progress,2561,2025-06-01,2,multiple rows,multiple,multiple,outside,outside
+61067326319,2561,EB,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2018-08-03,2018-11-30,2952,at or after end
+61077056452,2561,EB,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2018-08-16,2018-11-14,2968,at or after end
+61027472803,2561,EB,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2018-04-17,2018-07-15,3090,at or after end
+61017322968,2561,EB,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2018-04-23,2018-07-06,3099,at or after end
+60097263586,2561,EB,yes,EGP,ended,ended,ended,2561,2025-06-01,1,in order,2017-12-08,2018-04-11,3185,at or after end
+61017323147,2561,EB,yes,EGP,progress,progress,progress,2561,2025-06-01,1,in order,2018-04-02,2018-09-30,3013,at or after end
+61097299644,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2018-10-31,2019-09-30,2648,at or after end
+61097420410,2562,SEL,no,ACT,progress,progress,po,2561,2025-05-31,1,in order,2019-08-21,2019-10-20,2628,at or after end
+61097406674,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2018-11-19,2019-09-30,2648,at or after end
+62037225166,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-04-09,2019-07-08,2732,at or after end
+62017513373,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-05-08,2020-05-02,2433,at or after end
+61067411960,2562,SEL,no,ACT,progress,progress,po,2561,2025-05-31,1,in order,2019-02-14,2019-11-11,2606,at or after end
+61097773036,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-02-14,2020-02-09,2516,at or after end
+61117425877,2562,SEL,no,ACT,progress,progress,po,2561,2025-05-31,1,in order,2019-03-28,2020-01-22,2534,at or after end
+61097169018,2562,SEL,yes,EGP,progress,progress,progress,2562,2025-05-31,1,in order,2019-02-14,2019-11-11,2606,at or after end
+61067437603,2562,SEL,no,ACT,progress,progress,po,2561,2025-05-31,1,in order,2019-03-28,2020-03-22,2474,at or after end
+62037282483,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-07-23,2020-07-17,2357,at or after end
+62037282420,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-07-23,2020-07-17,2357,at or after end
+62037445546,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-06-18,2020-06-12,2392,at or after end
+61087555896,2562,SEL,no,ACT,progress,progress,po,2561,2025-05-31,1,in order,2019-02-14,2019-12-11,2576,at or after end
+62037504766,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-07-15,2020-07-09,2365,at or after end
+61127160196,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-02-15,2019-07-15,2725,at or after end
+62057166437,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-06-27,2020-09-19,2293,at or after end
+61107046335,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2018-11-13,2019-03-14,2848,at or after end
+62017389977,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-02-26,2019-09-30,2648,at or after end
+62077008609,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-09-27,2020-03-25,2471,at or after end
+62037417462,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-07-26,2020-04-21,2444,at or after end
+62057036265,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-08-29,2020-08-31,2312,at or after end
+61127110288,2562,SEL,no,ACT,ended,ended,po,2562,2025-05-31,1,in order,2019-01-17,2019-12-13,2574,at or after end
+62067537967,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-08-29,2020-08-31,2312,at or after end
+62047049371,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-08-05,2020-02-01,2524,at or after end
+62067254916,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-08-27,2020-02-23,2502,at or after end
+62037274529,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-04-23,2019-12-19,2568,at or after end
+62037249489,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-05-17,2019-12-12,2575,at or after end
+62037195202,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-05-01,2019-12-27,2560,at or after end
+61107060774,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-01-15,2020-01-16,2540,at or after end
+61107174894,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-02-14,2020-02-09,2516,at or after end
+61117416500,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-03-11,2020-04-04,2461,at or after end
+61097262506,2562,SEL,no,ACT,progress,progress,po,2561,2025-05-31,1,in order,2018-11-15,2019-03-15,2847,at or after end
+62037417248,2562,SEL,yes,EGP,progress,progress,progress,2562,2025-05-31,1,in order,2019-06-20,2020-06-14,2390,at or after end
+62017207871,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-03-11,2019-07-09,2731,at or after end
+62037282351,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-07-12,2020-07-06,2368,at or after end
+62017518051,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-05-08,2020-05-02,2433,at or after end
+61117008877,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-02-14,2020-02-14,2511,at or after end
+62037282638,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-07-12,2020-07-06,2368,at or after end
+62017134547,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-06-17,2020-06-11,2393,at or after end
+62037392881,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-05-23,2020-05-17,2418,at or after end
+62037438352,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-06-05,2020-05-30,2405,at or after end
+61097381239,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-02-08,2020-02-03,2522,at or after end
+61107022339,2562,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-02-21,2020-02-16,2509,at or after end
+61087169421,2562,EB,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2018-10-31,2023-11-11,1145,at or after end
+62037445598,2562,EB,no,ACT,ended,ended,po,2562,2025-05-31,1,in order,2019-08-19,2021-02-09,2150,at or after end
+62037184473,2562,EB,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-07-10,2020-01-06,2550,at or after end
+61127182790,2562,EB,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-03-19,2020-03-18,2478,at or after end
+61097527781,2562,EB,no,ACT,ended,ended,po,2561,2025-05-31,1,in order,2018-11-30,2020-03-04,2492,at or after end
+61127266857,2562,EB,yes,EGP,progress,progress,progress,2562,2025-05-31,1,in order,2019-03-26,2020-06-18,2386,at or after end
+61117063278,2562,EB,no,ACT,progress,multiple,po,2562,2025-05-31,6,multiple rows,multiple,multiple,outside,outside
+61077549660,2562,EB,no,ACT,ended,ended,po,2561,2025-05-31,1,in order,2018-10-25,2019-11-29,2588,at or after end
+61097003374,2562,EB,no,ACT,progress,progress,po,2561,2025-05-31,1,in order,2019-02-13,2019-09-11,2667,at or after end
+61117192450,2562,EB,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-03-25,2020-01-19,2537,at or after end
+61117421645,2562,EB,no,ACT,ended,ended,po,2562,2025-05-31,1,in order,2019-02-18,2020-02-13,2512,at or after end
+62047379320,2562,EB,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-09-05,2020-02-02,2523,at or after end
+61097182526,2562,EB,no,ACT,progress,progress,po,2561,2025-05-31,1,in order,2018-12-26,2019-12-21,2566,at or after end
+62027077155,2562,EB,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-05-29,2020-03-29,2467,at or after end
+61057417264,2562,EB,no,ACT,progress,multiple,po,2561,2025-05-31,2,multiple rows,multiple,multiple,outside,outside
+62027086419,2562,EB,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-05-21,2019-10-18,2630,at or after end
+61107324123,2562,EB,yes,EGP,progress,progress,progress,2562,2025-05-31,1,in order,2019-04-25,2020-04-19,2446,at or after end
+61057149927,2562,EB,no,ACT,progress,progress,po,2561,2025-05-31,1,in order,2019-02-13,2019-08-12,2697,at or after end
+62067026176,2562,EB,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-08-26,2020-04-22,2443,at or after end
+61127433469,2562,EB,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-04-09,2019-06-08,2762,at or after end
+61077466386,2562,EB,no,ACT,ended,ended,po,2561,2025-05-31,1,in order,2018-10-03,2019-02-04,2886,at or after end
+62027340754,2562,EB,yes,EGP,progress,progress,progress,2562,2025-05-31,1,in order,2019-04-02,2019-09-30,2648,at or after end
+61117350494,2562,EB,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-02-05,2019-05-06,2795,at or after end
+62077567171,2562,EB,yes,EGP,progress,progress,progress,2562,2025-05-31,1,in order,2019-09-02,2019-12-01,2586,at or after end
+62057004986,2562,EB,yes,EGP,ended,ended,ended,2562,2025-05-31,1,in order,2019-05-27,2019-08-25,2684,at or after end
+62097028806,2562,EB,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-09-30,2019-12-29,2558,at or after end
+62077085958,2562,EB,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-08-20,2019-09-27,2651,at or after end
+62097096371,2562,EB,no,ACT,ended,ended,po,2562,2025-05-31,1,in order,2019-09-30,2020-01-28,2528,at or after end
+61067212054,2562,EB,yes,EGP,progress,progress,progress,2562,2025-05-31,1,in order,2018-11-15,2018-11-23,2959,at or after end
+62047362237,2562,EB,no,ACT,ended,ended,po,2562,2025-05-31,1,in order,2019-08-23,2020-04-19,2446,at or after end
+62037375098,2562,EB,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-06-13,2020-02-08,2517,at or after end
+62087576777,2562,EB,yes,EGP,ended,ended,ended,2562,2025-05-31,1,in order,2019-09-20,2019-12-22,2565,at or after end
+62037301453,2562,EB,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-07-22,2019-10-20,2628,at or after end
+61117167898,2562,EB,no,ACT,progress,progress,po,2561,2025-05-31,1,in order,2019-04-18,2019-09-30,2648,at or after end
+61077492371,2562,EB,yes,EGP,progress,progress,progress,2562,2025-05-31,1,in order,2018-11-29,2019-06-17,2753,at or after end
+61107195957,2562,EB,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-04-29,2019-06-28,2742,at or after end
+61117022421,2562,EB,yes,EGP,progress,progress,progress,2562,2025-05-31,1,in order,2019-06-04,2019-06-04,2766,at or after end
+61097277629,2562,EB,no,ACT,progress,progress,po,2561,2025-05-31,1,in order,2018-11-06,2019-03-06,2856,at or after end
+62037381428,2562,EB,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-06-13,2020-01-10,2546,at or after end
+62087152983,2562,EB,no,ACT,ended,ended,po,2562,2025-05-31,1,in order,2019-09-10,2019-11-14,2603,at or after end
+62087410253,2562,EB,no,ACT,ended,ended,po,2562,2025-05-31,1,in order,2019-09-23,2019-12-14,2573,at or after end
+62077399711,2562,EB,no,ACT,ended,ended,po,2562,2025-05-31,1,in order,2019-09-23,2020-01-21,2535,at or after end
+62097091729,2562,EB,no,ACT,progress,progress,po,2562,2026-09-17,1,in order,2019-09-27,2020-02-24,2501,at or after end
+62037395218,2562,EB,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-07-02,2019-09-15,2663,at or after end
+62087489968,2562,EB,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-09-30,2020-01-28,2528,at or after end
+62067028620,2562,EB,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-07-08,2019-10-15,2633,at or after end
+62077399724,2562,EB,no,ACT,ended,ended,po,2562,2025-05-31,1,in order,2019-08-21,2019-11-19,2598,at or after end
+61127265915,2562,EB,no,ACT,ended,ended,po,2562,2025-05-31,1,in order,2019-02-12,2019-07-12,2728,at or after end
+62077022022,2562,EB,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-09-16,2019-12-11,2576,at or after end
+62117403215,2563,SEL,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2019-12-27,2020-12-31,2190,at or after end
+62107146781,2563,SEL,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-01-07,2020-07-06,2368,at or after end
+62077187996,2563,SEL,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-02-17,2021-02-16,2143,at or after end
+62097342285,2563,SEL,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2019-11-27,2020-11-30,2221,at or after end
+63037568224,2563,SEL,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-09-30,2021-03-29,2102,at or after end
+62097333319,2563,SEL,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-03-24,2021-03-15,2116,at or after end
+63057341183,2563,SEL,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-09-30,2021-09-30,1917,at or after end
+63037115722,2563,SEL,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-04-30,2021-04-30,2070,at or after end
+62097120868,2563,SEL,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-02-05,2020-08-03,2340,at or after end
+62097421735,2563,SEL,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2019-11-25,2020-09-30,2282,at or after end
+62097383286,2563,SEL,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2019-12-09,2020-09-30,2282,at or after end
+63027265863,2563,SEL,no,ACT,progress,progress,po,2563,2025-05-31,1,in order,2020-05-22,2020-11-18,2233,at or after end
+63037130572,2563,SEL,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-04-30,2021-04-30,2070,at or after end
+62097510475,2563,SEL,no,ACT,progress,progress,po,2563,2025-05-31,1,in order,2020-03-04,2020-09-30,2282,at or after end
+63057349562,2563,SEL,no,ACT,progress,progress,po,2563,2025-05-31,1,in order,2020-08-28,2021-02-24,2135,at or after end
+63087415491,2563,SEL,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-09-30,2021-09-30,1917,at or after end
+62097579465,2563,SEL,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-02-27,2021-02-01,2158,at or after end
+62097327249,2563,SEL,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2019-12-04,2020-09-30,2282,at or after end
+63017201931,2563,SEL,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-01-24,2020-02-13,2512,at or after end
+63077548356,2563,SEL,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-09-08,2021-04-06,2094,at or after end
+63077286899,2563,SEL,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-09-10,2021-09-11,1936,at or after end
+63077289345,2563,SEL,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-09-09,2021-07-06,2003,at or after end
+63037104719,2563,SEL,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-04-30,2020-10-27,2255,at or after end
+63017306435,2563,SEL,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-04-21,2021-04-16,2084,at or after end
+63047412761,2563,SEL,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-06-08,2021-01-04,2186,at or after end
+62107144683,2563,SEL,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-02-06,2021-01-31,2159,at or after end
+62077400465,2563,SEL,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2019-12-02,2020-11-26,2225,at or after end
+63017305024,2563,SEL,no,ACT,progress,progress,po,2563,2025-05-31,1,in order,2020-07-08,2021-07-03,2006,at or after end
+62077466755,2563,SEL,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2019-11-26,2020-09-21,2291,at or after end
+62107045702,2563,SEL,no,ACT,progress,progress,po,2563,2025-05-31,1,in order,2020-03-25,2021-03-20,2111,at or after end
+62107049015,2563,SEL,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-03-30,2021-03-25,2106,at or after end
+62107044011,2563,SEL,no,ACT,progress,progress,po,2563,2025-05-31,1,in order,2020-04-01,2021-03-27,2104,at or after end
+62097336116,2563,SEL,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2019-12-24,2020-09-30,2282,at or after end
+62107047324,2563,SEL,no,ACT,progress,progress,po,2563,2025-05-31,1,in order,2020-03-24,2020-12-16,2205,at or after end
+63017202489,2563,SEL,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-06-06,2021-06-01,2038,at or after end
+63047548797,2563,SEL,no,ACT,progress,progress,po,2563,2025-05-31,1,in order,2020-09-22,2021-07-19,1990,at or after end
+62077297592,2563,SEL,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-01-30,2020-11-25,2226,at or after end
+63057063701,2563,SEL,no,ACT,progress,progress,po,2563,2025-05-31,1,in order,2020-07-09,2021-12-31,1825,at or after end
+63037132617,2563,SEL,no,ACT,progress,progress,po,2563,2025-05-31,1,in order,2020-06-24,2021-07-29,1980,at or after end
+62107203913,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-03-03,2020-08-30,2313,at or after end
+63057174068,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-07-14,2021-09-09,1938,at or after end
+62097469547,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-02-07,2020-11-03,2248,at or after end
+63017281073,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-03-13,2021-06-09,2030,at or after end
+63017007746,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-07-29,2021-07-14,1995,at or after end
+62067105366,2563,EB,yes,EGP,ended,ended,ended,2563,2025-05-31,1,in order,2019-10-09,2020-10-03,2279,at or after end
+62097062230,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2019-11-06,2020-12-30,2191,at or after end
+63027220268,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-04-22,2020-12-17,2204,at or after end
+62117106032,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-02-17,2020-11-13,2238,at or after end
+63047532532,2563,EB,yes,EGP,ended,ended,ended,2563,2025-05-31,1,in order,2020-08-31,2021-08-16,1962,at or after end
+62077067379,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-07-17,2021-07-12,1997,at or after end
+62127280785,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-05-22,2021-05-07,2063,at or after end
+62127159067,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-02-04,2020-08-18,2325,at or after end
+62117328465,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-02-28,2020-05-29,2406,at or after end
+62107064710,2563,EB,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2020-04-13,2020-12-09,2212,at or after end
+62117343199,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-01-20,2020-08-19,2324,at or after end
+62097390245,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2019-11-27,2020-09-26,2286,at or after end
+62127260191,2563,EB,no,ACT,ended,ended,po,2563,2026-09-17,1,in order,2020-02-26,2020-11-22,2229,at or after end
+63037213710,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-05-12,2020-12-18,2203,at or after end
+62117061252,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-02-05,2020-08-24,2319,at or after end
+62127199171,2563,EB,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2020-03-02,2020-05-01,2434,at or after end
+63067264598,2563,EB,no,ACT,ended,ended,po,2563,2025-05-31,1,in order,2020-07-13,2020-12-10,2211,at or after end
+62097305310,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-03-05,2020-06-03,2401,at or after end
+62107290097,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-01-10,2020-03-10,2486,at or after end
+63087020203,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-09-29,2020-11-13,2238,at or after end
+62127332823,2563,EB,no,ACT,progress,progress,po,2563,2025-05-31,1,in order,2020-04-22,2020-11-26,2225,at or after end
+62107194451,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-06-22,2020-12-27,2194,at or after end
+62117116975,2563,EB,yes,EGP,ended,ended,ended,2563,2025-05-31,1,in order,2020-01-16,2020-06-14,2390,at or after end
+62087647747,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2019-10-11,2020-02-08,2517,at or after end
+63067314208,2563,EB,no,ACT,progress,progress,po,2563,2025-05-31,1,in order,2020-08-13,2021-03-21,2110,at or after end
+63077143164,2563,EB,no,ACT,ended,ended,po,2563,2025-05-31,1,in order,2020-08-24,2021-01-21,2169,at or after end
+62127044999,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-01-21,2020-07-19,2355,at or after end
+63047077023,2563,EB,no,ACT,ended,ended,po,2563,2025-05-31,1,in order,2020-07-13,2020-10-11,2271,at or after end
+62117250100,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-01-14,2020-03-24,2472,at or after end
+63047359668,2563,EB,yes,EGP,ended,ended,ended,2563,2025-05-31,1,in order,2020-07-02,2020-11-29,2222,at or after end
+63027070231,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-08-31,2020-09-23,2289,at or after end
+63047312689,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-06-10,2020-10-08,2274,at or after end
+63047076661,2563,EB,yes,EGP,ended,ended,ended,2563,2025-05-31,1,in order,2020-05-29,2020-09-26,2286,at or after end
+63027169413,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-04-07,2020-08-05,2338,at or after end
+63057336545,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-09-18,2021-02-09,2150,at or after end
+63087096274,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-09-14,2020-11-13,2238,at or after end
+63017276682,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-05-14,2020-08-12,2331,at or after end
+62097466418,2563,EB,yes,EGP,progress,multiple,progress,2563,2025-05-31,2,multiple rows,multiple,multiple,outside,outside
+62127180147,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-02-20,2020-06-19,2385,at or after end
+63057167517,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-06-25,2020-10-26,2256,at or after end
+62107126528,2563,EB,no,ACT,progress,progress,po,2563,2025-05-31,1,in order,2020-03-24,2027-04-30,-121,before end
+62097374017,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2019-11-25,2024-11-30,760,at or after end
+62107266214,2563,EB,no,ACT,progress,progress,po,2563,2025-05-31,1,in order,2020-01-17,2025-01-31,698,at or after end
+63017261162,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-05-26,2020-11-22,2229,at or after end
+62107083511,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-01-09,2020-11-04,2247,at or after end
+63057057067,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-09-30,2021-12-24,1832,at or after end
+62127317957,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-09-30,2021-04-28,2072,at or after end
+62117148949,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-02-06,2020-12-02,2219,at or after end
+62107213803,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-02-27,2020-12-23,2198,at or after end
+62087479029,2563,EB,no,ACT,progress,progress,po,2562,2026-09-17,1,in order,2019-11-22,2020-11-16,2235,at or after end
+62107331476,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-02-13,2020-09-10,2302,at or after end
+63017224682,2563,EB,no,ACT,progress,progress,po,2563,2025-05-31,1,in order,2020-04-15,2020-05-15,2420,at or after end
+62087482654,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2019-10-18,2020-08-13,2330,at or after end
+62117121757,2563,EB,no,ACT,progress,progress,po,2561,2025-05-31,1,in order,2020-08-24,2021-02-20,2139,at or after end
+62107167045,2563,EB,no,ACT,progress,progress,po,2563,2025-05-31,1,in order,2020-02-13,2021-05-13,2057,at or after end
+63017545442,2563,EB,yes,EGP,ended,ended,ended,2563,2025-05-31,1,in order,2020-05-20,2021-06-14,2025,at or after end
+63067288656,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-08-24,2021-02-20,2139,at or after end
+63027145391,2563|2564,EB,no,ACT,two labels,multiple,po,2563,2025-05-31,4,two fiscal years,multiple,multiple,outside,outside
+63017453979,2563,EB,no,ACT,progress,progress,po,2563,2025-05-31,1,in order,2020-08-28,2021-06-24,2015,at or after end
+63057372500,2563,EB,yes,EGP,progress,progress,progress,2563,2025-05-31,1,in order,2020-09-30,2021-04-28,2072,at or after end
+63127216443,2564,SEL,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-01-29,2021-09-30,1917,at or after end
+64067451778,2564,SEL,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-07-30,2021-09-29,1918,at or after end
+63117230077,2564,SEL,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2021-01-29,2021-09-30,1917,at or after end
+64017123956,2564,SEL,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-01-29,2021-09-30,1917,at or after end
+63107303393,2564,SEL,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2020-11-30,2021-09-30,1917,at or after end
+63127132460,2564,SEL,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-01-25,2021-09-30,1917,at or after end
+64027101698,2564,SEL,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-02-25,2021-09-30,1917,at or after end
+63107194022,2564,SEL,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2020-11-18,2021-09-30,1917,at or after end
+63117037079,2564,SEL,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2020-11-30,2021-09-30,1917,at or after end
+63107144941,2564,SEL,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2020-10-30,2021-09-30,1917,at or after end
+63117117476,2564,SEL,no,ACT,progress,progress,po,2564,2025-10-20,1,in order,2020-11-30,2021-09-30,1917,at or after end
+64027301747,2564,SEL,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-04-30,2021-09-30,1917,at or after end
+63107233617,2564,SEL,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2020-11-30,2021-09-30,1917,at or after end
+63117349635,2564,SEL,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2021-03-12,2021-11-07,1879,at or after end
+63127391521,2564,SEL,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2021-03-19,2021-12-14,1842,at or after end
+64087321731,2564,SEL,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2021-09-27,2022-06-24,1650,at or after end
+64067577311,2564,SEL,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2021-08-18,2022-04-15,1720,at or after end
+64077467376,2564,SEL,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2021-09-13,2022-05-11,1694,at or after end
+63037610104,2564,SEL,no,ACT,progress,progress,po,2563,2025-05-31,1,in order,2021-01-28,2022-01-23,1802,at or after end
+63037608606,2564,SEL,no,ACT,progress,progress,po,2563,2025-05-31,1,in order,2020-12-30,2021-12-25,1831,at or after end
+64017011156,2564,SEL,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2021-05-24,2022-05-31,1674,at or after end
+63057092915,2564,SEL,no,ACT,progress,progress,po,2563,2025-05-31,1,in order,2020-12-07,2021-12-02,1854,at or after end
+63127015267,2564,SEL,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2021-01-27,2021-09-30,1917,at or after end
+64017012017,2564,SEL,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-04-22,2022-04-30,1705,at or after end
+64027207318,2564,SEL,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2021-03-31,2021-09-30,1917,at or after end
+63107270395,2564,SEL,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2020-12-29,2021-09-30,1917,at or after end
+64047187051,2564,SEL,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-09-13,2022-09-30,1552,at or after end
+63117141415,2564,SEL,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-01-29,2021-09-30,1917,at or after end
+64017012787,2564,SEL,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-04-28,2022-04-30,1705,at or after end
+63097572191,2564,SEL,no,ACT,progress,progress,po,2563,2025-05-31,1,in order,2021-04-26,2022-04-30,1705,at or after end
+63107343089,2564,SEL,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2020-11-17,2021-09-30,1917,at or after end
+64037442565,2564,SEL,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-04-30,2021-09-30,1917,at or after end
+63107277946,2564,SEL,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2020-11-30,2021-09-30,1917,at or after end
+63087297136,2564,EB,no,ACT,progress,progress,po,2563,2025-05-31,1,in order,2021-01-26,2021-06-25,2014,at or after end
+63077237965,2564,EB,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2020-11-26,2021-09-01,1946,at or after end
+63127118896,2564,EB,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-04-23,2021-08-21,1957,at or after end
+64037213662,2564,EB,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2021-08-04,2022-04-01,1734,at or after end
+62127209213,2564,EB,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-06-22,2021-11-19,1867,at or after end
+63127167881,2564,EB,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-05-05,2021-09-02,1945,at or after end
+63127148227,2564,EB,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-04-21,2021-08-19,1959,at or after end
+64017406166,2564,EB,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-05-07,2021-12-03,1853,at or after end
+64067564242,2564,EB,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-08-25,2022-01-22,1803,at or after end
+64067060923,2564,EB,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-09-02,2022-03-01,1765,at or after end
+64037306985,2564,EB,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-06-30,2021-12-27,1829,at or after end
+64057379797,2564,EB,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-08-02,2022-02-04,1790,at or after end
+63127239565,2564,EB,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-05-05,2021-09-02,1945,at or after end
+64037246005,2564,EB,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-08-09,2021-12-07,1849,at or after end
+63117385011,2564,EB,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-02-25,2021-06-25,2014,at or after end
+64077290892,2564,EB,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-08-19,2021-12-17,1839,at or after end
+63097606997,2564,EB,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2020-12-15,2021-02-13,2146,at or after end
+64087082257,2564,EB,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-09-29,2021-12-28,1828,at or after end
+64047455674,2564,EB,yes,EGP,ended,ended,ended,2564,2025-05-31,1,in order,2021-06-28,2021-09-26,1921,at or after end
+64057216869,2564,EB,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-07-07,2021-11-04,1882,at or after end
+64077164495,2564,EB,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-08-11,2021-11-09,1877,at or after end
+64047134426,2564,EB,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-05-25,2021-08-23,1955,at or after end
+64027316739,2564,EB,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2021-09-29,2022-05-27,1678,at or after end
+64037029062,2564,EB,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2021-05-27,2021-09-24,1923,at or after end
+63127525529,2564,EB,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2021-03-29,2021-11-24,1862,at or after end
+63077230128,2564,EB,no,ACT,progress,progress,po,2563,2025-05-31,1,in order,2021-02-23,2021-12-20,1836,at or after end
+64037352548,2564,EB,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2021-06-30,2022-01-26,1799,at or after end
+64067281938,2564,EB,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2021-07-29,2022-03-29,1737,at or after end
+64027087812,2564,EB,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-04-27,2021-12-23,1833,at or after end
+63097069339,2564,EB,no,ACT,progress,progress,po,2562,2025-05-31,1,in order,2021-04-27,2022-02-21,1773,at or after end
+63117219129,2564,EB,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-04-21,2021-10-18,1899,at or after end
+64017484697,2564,EB,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-03-30,2022-08-12,1601,at or after end
+64027437902,2564,EB,no,ACT,progress,progress,po,2563,2025-05-31,1,in order,2021-09-06,2022-07-03,1641,at or after end
+63107292670,2564,EB,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-04-30,2022-04-25,1710,at or after end
+63087089545,2564,EB,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2020-11-12,2021-04-11,2089,at or after end
+64017101219,2564,EB,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2021-06-22,2021-07-22,1987,at or after end
+64027006299,2564,EB,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-05-27,2022-01-22,1803,at or after end
+63117048046,2564,EB,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-06-21,2022-05-27,1678,at or after end
+64077174621,2564,EB,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-09-14,2022-10-19,1533,at or after end
+64067216637,2564,EB,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2021-09-27,2022-03-26,1740,at or after end
+63087673438,2564,EB,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2020-11-24,2021-11-19,1867,at or after end
+64037608298,2564,EB,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2021-09-22,2022-06-19,1655,at or after end
+64067060601,2564,EB,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2021-09-28,2022-09-23,1559,at or after end
+64047350957,2564,EB,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2021-07-16,2026-07-31,152,before end
+63097377228,2564,EB,no,ACT,progress,progress,po,2563,2025-05-31,1,in order,2021-04-26,2022-04-21,1714,at or after end
+64047013938,2564,EB,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2021-07-19,2022-07-14,1630,at or after end
+64027267037,2564,EB,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2021-05-21,2022-03-17,1749,at or after end
+64027092861,2564,EB,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2021-07-19,2022-07-14,1630,at or after end
+63047509483,2564,EB,no,ACT,progress,progress,po,2563,2025-05-31,1,in order,2020-10-21,2021-08-17,1961,at or after end
+63107277410,2564,EB,no,ACT,progress,progress,po,2563,2025-05-31,1,in order,2021-01-27,2022-01-22,1803,at or after end
+64017387662,2564,EB,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2021-04-26,2021-10-23,1894,at or after end
+64057051763,2564,EB,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2021-07-30,2022-01-26,1799,at or after end
+63067225077,2564,EB,no,ACT,progress,progress,po,2563,2025-05-31,1,in order,2021-02-25,2021-12-22,1834,at or after end
+64017528522,2564,EB,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2021-03-31,2021-09-27,1920,at or after end
+64017152256,2564,EB,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2021-06-24,2021-07-24,1985,at or after end
+63107070544,2564,EB,no,ACT,progress,progress,po,2563,2025-05-31,1,in order,2021-06-17,2022-02-12,1782,at or after end
+63117149156,2564,EB,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2021-03-30,2022-03-30,1736,at or after end
+64027202848,2564,EB,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2021-05-21,2021-12-17,1839,at or after end
+63127419203,2564,EB,yes,EGP,progress,progress,progress,2564,2025-05-31,1,in order,2021-03-19,2022-01-13,1812,at or after end
+63077237961,2564,EB,no,ACT,progress,progress,po,2563,2025-05-31,1,in order,2021-03-30,2022-03-25,1741,at or after end
+64077134639,2564,EB,no,ACT,progress,progress,po,2563,2025-05-31,1,in order,2021-09-27,2022-09-22,1560,at or after end
+65017143495,2565,SEL,yes,EGP,progress,progress,progress,2565,2025-05-31,1,in order,2022-04-12,2022-09-30,1552,at or after end
+64097787503,2565,SEL,yes,EGP,progress,progress,progress,2565,2025-05-31,1,in order,2021-10-29,2022-09-30,1552,at or after end
+64107088536,2565,SEL,yes,EGP,progress,progress,progress,2565,2025-05-31,1,in order,2021-10-29,2022-09-30,1552,at or after end
+64107088844,2565,SEL,yes,EGP,progress,progress,progress,2565,2025-05-31,1,in order,2021-10-29,2022-09-30,1552,at or after end
+64107075277,2565,SEL,yes,EGP,progress,progress,progress,2565,2025-05-31,1,in order,2021-10-29,2022-09-30,1552,at or after end
+64127341793,2565,SEL,yes,EGP,progress,progress,progress,2565,2025-05-31,1,in order,2022-02-01,2022-09-30,1552,at or after end
+64107091146,2565,SEL,yes,EGP,progress,progress,progress,2565,2025-05-31,1,in order,2021-10-29,2022-09-30,1552,at or after end
+64107106455,2565,SEL,yes,EGP,progress,progress,progress,2565,2025-05-31,1,in order,2021-10-29,2022-09-30,1552,at or after end
+64107043877,2565,SEL,yes,EGP,progress,progress,progress,2565,2025-05-31,1,in order,2021-10-28,2022-09-30,1552,at or after end
+64107111634,2565,SEL,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2021-10-29,2022-09-30,1552,at or after end
+64107046826,2565,SEL,yes,EGP,progress,progress,progress,2565,2025-05-31,1,in order,2021-11-19,2022-03-31,1735,at or after end
+64107059571,2565,SEL,yes,EGP,progress,progress,progress,2565,2025-05-31,1,in order,2021-10-29,2022-09-30,1552,at or after end
+65077216871,2565,SEL,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2022-07-27,2022-09-30,1552,at or after end
+65037168357,2565,SEL,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2022-04-08,2023-01-03,1457,at or after end
+65047247804,2565,SEL,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2022-06-14,2023-08-08,1240,at or after end
+65037354356,2565,SEL,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2022-05-12,2022-11-08,1513,at or after end
+65087329809,2565,SEL,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2022-09-28,2023-04-26,1344,at or after end
+65077163746,2565,SEL,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2022-08-24,2023-04-21,1349,at or after end
+65087369197,2565,SEL,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2022-09-29,2023-03-28,1373,at or after end
+64117263832,2565,SEL,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2022-06-16,2023-06-11,1298,at or after end
+64097510259,2565,SEL,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2021-12-13,2022-09-30,1552,at or after end
+65047127358,2565,SEL,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2022-05-17,2022-12-13,1478,at or after end
+64107057922,2565,SEL,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2021-10-29,2022-09-30,1552,at or after end
+65077267567,2565,SEL,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2022-09-26,2023-07-23,1256,at or after end
+64107071647,2565,SEL,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2021-10-29,2022-09-30,1552,at or after end
+64107052822,2565,SEL,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2021-10-29,2022-09-30,1552,at or after end
+64107144620,2565,SEL,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2021-10-29,2022-09-30,1552,at or after end
+64107065601,2565,SEL,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2021-10-29,2022-09-30,1552,at or after end
+65017143414,2565,SEL,yes,EGP,progress,progress,progress,2565,2025-05-31,1,in order,2022-05-30,2022-09-30,1552,at or after end
+64107088851,2565,SEL,yes,EGP,progress,progress,progress,2565,2025-05-31,1,in order,2021-10-29,2022-09-30,1552,at or after end
+64107059685,2565,SEL,yes,EGP,progress,progress,progress,2565,2025-05-31,1,in order,2021-10-28,2022-09-30,1552,at or after end
+65017143649,2565,SEL,yes,EGP,progress,progress,progress,2565,2025-05-31,1,in order,2022-04-28,2022-09-30,1552,at or after end
+64117231579,2565,SEL,yes,EGP,progress,progress,progress,2565,2025-05-31,1,in order,2021-12-30,2022-09-30,1552,at or after end
+65037303692,2565,EB,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2022-09-12,2023-04-10,1360,at or after end
+65037466384,2565,EB,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2022-08-08,2023-08-03,1245,at or after end
+64067456885,2565,EB,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2022-02-14,2022-12-11,1480,at or after end
+64117104067,2565,EB,yes,EGP,progress,progress,progress,2565,2025-05-31,1,in order,2022-07-18,2023-01-14,1446,at or after end
+65047154209,2565,EB,yes,EGP,progress,progress,progress,2565,2025-05-31,1,in order,2022-08-24,2023-01-21,1439,at or after end
+64127111470,2565,EB,yes,EGP,progress,progress,progress,2565,2025-05-31,1,in order,2022-06-29,2023-01-25,1435,at or after end
+65037232996,2565,EB,yes,EGP,progress,progress,progress,2565,2025-05-31,1,in order,2022-06-27,2022-09-25,1557,at or after end
+65047134956,2565,EB,yes,EGP,progress,progress,progress,2565,2025-05-31,1,in order,2022-06-13,2022-09-11,1571,at or after end
+64117257857,2565,EB,yes,EGP,progress,progress,progress,2565,2025-05-31,1,in order,2022-03-31,2022-06-29,1645,at or after end
+64117110589,2565,EB,yes,EGP,progress,progress,progress,2565,2025-05-31,1,in order,2022-03-21,2022-06-19,1655,at or after end
+64097697000,2565,EB,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2022-09-30,2024-09-19,832,at or after end
+63097660505,2565,EB,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2022-04-07,2029-04-08,-830,before end
+65037262873,2565,EB,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2022-09-26,2023-07-23,1256,at or after end
+65037473290,2565,EB,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2022-09-28,2023-09-23,1194,at or after end
+64127236387,2565,EB,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2022-03-21,2022-09-17,1565,at or after end
+65057374613,2565,EB,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2022-09-12,2023-09-12,1205,at or after end
+64117247370,2565,EB,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2022-03-24,2023-03-19,1382,at or after end
+65077018025,2565,EB,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2022-08-24,2027-08-31,-244,before end
+64127248713,2565,EB,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2022-03-24,2022-07-22,1622,at or after end
+65057172793,2565,EB,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2022-07-25,2023-07-20,1259,at or after end
+65047025028,2565,EB,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2022-07-25,2023-05-21,1319,at or after end
+65017204975,2565,EB,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2022-08-24,2023-08-24,1224,at or after end
+64127201843,2565,EB,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2022-03-30,2023-03-25,1376,at or after end
+64117286814,2565,EB,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2022-04-19,2023-04-14,1356,at or after end
+64107339177,2565,EB,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2022-01-25,2022-11-21,1500,at or after end
+64127133073,2565,EB,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2022-03-22,2023-01-16,1444,at or after end
+64077133079,2565,EB,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2022-02-21,2023-05-17,1323,at or after end
+64107353346,2565,EB,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2022-04-18,2022-12-14,1477,at or after end
+64127235641,2565,EB,no,ACT,progress,progress,po,2564,2025-05-31,1,in order,2022-03-10,2022-04-09,1726,at or after end
+65027082663,2565,EB,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2022-07-20,2023-07-15,1264,at or after end
+66089185264,2566,SEL,no,ACT,progress,progress,po,2566,2026-12-15,1,in order,2023-09-25,2024-03-23,1012,at or after end
+65097275274,2566,SEL,no,ACT,progress,progress,po,2566,2026-12-15,1,in order,2022-12-14,2023-09-30,1187,at or after end
+66027537823,2566,SEL,no,ACT,progress,progress,po,2565,2026-12-15,1,in order,2023-04-19,2023-09-16,1201,at or after end
+65097275332,2566,SEL,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2022-11-25,2023-09-30,1187,at or after end
+66027488506,2566,SEL,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2023-05-30,2023-10-27,1160,at or after end
+65097457448,2566,SEL,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2022-12-14,2023-09-30,1187,at or after end
+65097364192,2566,SEL,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2022-12-07,2023-09-30,1187,at or after end
+65097275555,2566,SEL,no,ACT,progress,progress,po,2566,2026-12-15,1,in order,2022-11-25,2023-09-30,1187,at or after end
+65097208305,2566,SEL,no,ACT,progress,progress,po,2566,2026-12-15,1,in order,2022-11-11,2023-09-28,1189,at or after end
+65097347528,2566,SEL,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2022-11-28,2023-09-30,1187,at or after end
+65097223828,2566,SEL,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2022-11-24,2023-09-30,1187,at or after end
+65097275493,2566,SEL,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2022-12-13,2023-09-30,1187,at or after end
+65097250292,2566,SEL,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2022-12-09,2023-09-30,1187,at or after end
+65097275593,2566,SEL,no,ACT,progress,progress,po,2566,2026-12-15,1,in order,2022-11-25,2023-09-01,1216,at or after end
+65097286486,2566,SEL,no,ACT,progress,progress,po,2566,2026-12-15,1,in order,2022-11-25,2023-09-30,1187,at or after end
+65087330548,2566,SEL,no,ACT,progress,progress,po,2565,2026-12-15,1,in order,2023-01-05,2024-01-06,1089,at or after end
+65097337354,2566,SEL,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2022-12-06,2023-09-30,1187,at or after end
+65097288156,2566,SEL,no,ACT,progress,progress,po,2566,2026-12-15,1,in order,2022-12-22,2023-09-30,1187,at or after end
+65097250766,2566,SEL,no,ACT,progress,progress,po,2565,2026-12-15,1,in order,2022-12-09,2023-09-30,1187,at or after end
+65097275175,2566,SEL,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2022-12-08,2023-09-30,1187,at or after end
+65097407348,2566,SEL,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2022-12-06,2023-09-30,1187,at or after end
+65097346507,2566,SEL,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2022-12-16,2023-09-30,1187,at or after end
+65097310374,2566,SEL,no,ACT,progress,progress,po,2566,2025-05-31,1,in order,2022-12-08,2023-09-30,1187,at or after end
+66027347280,2566,SEL,no,ACT,progress,progress,po,2566,2025-05-31,1,in order,2023-03-31,2023-09-30,1187,at or after end
+65097261722,2566,SEL,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2022-12-15,2023-09-30,1187,at or after end
+65097346334,2566,SEL,no,ACT,progress,progress,po,2566,2025-05-31,1,in order,2022-12-23,2023-09-30,1187,at or after end
+65097285170,2566,SEL,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2022-12-22,2023-09-30,1187,at or after end
+65097326629,2566,SEL,no,ACT,progress,progress,po,2566,2025-05-31,1,in order,2022-12-08,2023-09-30,1187,at or after end
+65097344089,2566,SEL,no,ACT,progress,progress,po,2566,2025-05-31,1,in order,2022-12-08,2023-09-30,1187,at or after end
+65097257209,2566,SEL,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2022-12-06,2023-09-30,1187,at or after end
+65097311653,2566,SEL,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2022-12-09,2023-09-30,1187,at or after end
+66027170416,2566,SEL,no,ACT,progress,progress,po,2566,2025-05-31,1,in order,2023-02-28,2023-08-31,1217,at or after end
+66089659989,2566,SEL,no,ACT,progress,progress,po,2566,2025-05-31,1,in order,2023-09-05,2023-09-26,1191,at or after end
+65097257345,2566,SEL,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2022-12-09,2023-09-30,1187,at or after end
+65097261476,2566,SEL,no,ACT,progress,progress,po,2566,2025-05-31,1,in order,2022-11-29,2023-09-30,1187,at or after end
+65117048259,2566,SEL,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2022-11-30,2023-09-30,1187,at or after end
+65127203717,2566,SEL,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2022-12-29,2023-09-30,1187,at or after end
+66049067761,2566,SEL,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2023-05-31,2023-09-30,1187,at or after end
+65107013923,2566,SEL,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2022-11-14,2023-09-30,1187,at or after end
+65057119312,2566,EB,no,ACT,progress,progress,progress,2565,2026-12-15,1,in order,2023-05-16,2030-05-18,-1235,before end
+65077186802,2566,EB,no,ACT,progress,progress,po,2565,2026-12-15,1,in order,2022-12-26,2024-03-20,1015,at or after end
+66017233653,2566,EB,no,ACT,progress,progress,po,2566,2026-12-15,1,in order,2023-03-30,2024-01-24,1071,at or after end
+66059189427,2566,EB,no,ACT,progress,progress,po,2566,2026-12-15,1,in order,2023-09-26,2024-12-09,751,at or after end
+64027305677,2566,EB,no,ACT,progress,progress,po,2564,2026-12-15,1,in order,2023-01-09,2024-01-04,1091,at or after end
+66017217364,2566,EB,no,ACT,progress,progress,po,2566,2026-12-15,1,in order,2023-03-28,2024-01-22,1073,at or after end
+65107094274,2566,EB,yes,EGP,progress,multiple,progress,2566,2025-05-31,2,multiple rows,multiple,multiple,outside,outside
+65087251464,2566,EB,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2022-12-26,2023-07-24,1255,at or after end
+66037430997,2566,EB,no,ACT,progress,progress,po,2566,2026-12-15,1,in order,2023-06-14,2028-07-15,-563,before end
+65087304870,2566,EB,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2023-08-09,2023-09-08,1209,at or after end
+65127308773,2566,EB,no,ACT,progress,progress,po,2565,2026-12-15,1,in order,2023-04-24,2024-07-17,896,at or after end
+66037298094,2566,EB,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2023-06-22,2023-07-22,1257,at or after end
+66017403090,2566,EB,yes,EGP,progress,progress,progress,2566,2025-05-30,1,in order,2023-04-26,2024-04-20,984,at or after end
+64067176772,2566,EB,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2022-12-28,2023-10-24,1163,at or after end
+65117454179,2566,EB,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2023-02-06,2023-12-03,1123,at or after end
+66059046567,2566,EB,no,ACT,progress,progress,po,2566,2026-12-15,1,in order,2023-08-09,2024-07-10,903,at or after end
+65127363861,2566,EB,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2023-03-30,2023-11-25,1131,at or after end
+66059447134,2566,EB,no,ACT,progress,progress,po,2566,2026-12-15,1,in order,2023-09-29,2024-06-25,918,at or after end
+65087331746,2566,EB,no,ACT,progress,progress,po,2566,2026-12-15,1,in order,2023-06-01,2024-07-09,904,at or after end
+65127017955,2566,EB,no,ACT,progress,progress,po,2566,2026-12-15,1,in order,2023-05-30,2024-05-24,950,at or after end
+65107077470,2566,EB,no,ACT,progress,progress,po,2565,2026-12-15,1,in order,2022-12-29,2023-09-26,1191,at or after end
+66069130341,2566,EB,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2023-09-14,2024-03-12,1023,at or after end
+66017418270,2566,EB,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2023-03-17,2023-11-12,1144,at or after end
+66037131984,2566,EB,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2023-05-22,2023-09-19,1198,at or after end
+66017514513,2566,EB,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2023-03-28,2023-09-14,1203,at or after end
+65127118271,2566,EB,no,ACT,progress,progress,po,2565,2025-05-31,1,in order,2023-04-07,2023-07-06,1273,at or after end
+66017194559,2566,EB,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2023-05-30,2023-09-27,1190,at or after end
+66017412922,2566,EB,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2023-03-14,2023-09-10,1207,at or after end
+65087591309,2566,EB,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2023-09-20,2024-01-18,1077,at or after end
+65127290479,2566,EB,yes,EGP,progress,progress,progress,2566,2025-05-31,1,in order,2023-04-28,2023-09-25,1192,at or after end
+66119043372,2567,SEL,no,ACT,progress,progress,po,2567,2026-12-15,1,in order,2024-01-09,2024-08-06,876,at or after end
+66119038573,2567,SEL,no,ACT,progress,progress,po,2567,2026-12-15,1,in order,2024-01-09,2024-09-05,846,at or after end
+67029307968,2567,SEL,no,ACT,progress,progress,po,2567,2026-12-15,1,in order,2024-05-07,2025-01-02,727,at or after end
+66099479593,2567,SEL,no,ACT,progress,progress,po,2566,2026-12-15,1,in order,2023-12-14,2024-06-11,932,at or after end
+66099485874,2567,SEL,no,ACT,progress,progress,po,2567,2026-12-15,1,in order,2023-12-12,2024-09-30,821,at or after end
+66099452427,2567,SEL,no,ACT,progress,progress,po,2567,2026-12-15,1,in order,2023-11-24,2024-09-30,821,at or after end
+66099564234,2567,SEL,no,ACT,progress,progress,po,2567,2026-12-15,1,in order,2023-12-21,2024-09-30,821,at or after end
+66099425672,2567,SEL,no,ACT,progress,progress,po,2567,2026-12-15,1,in order,2023-11-24,2024-09-30,821,at or after end
+66099439524,2567,SEL,no,ACT,progress,progress,po,2567,2026-12-15,1,in order,2023-11-27,2024-09-30,821,at or after end
+66099566507,2567,SEL,no,ACT,progress,progress,po,2567,2026-12-15,1,in order,2023-12-21,2024-09-30,821,at or after end
+66119364195,2567,SEL,no,ACT,progress,progress,po,2567,2026-12-15,1,in order,2024-01-31,2024-09-30,821,at or after end
+66099438784,2567,SEL,no,ACT,progress,progress,po,2567,2026-12-15,1,in order,2023-11-20,2024-09-30,821,at or after end
+66099425183,2567,SEL,no,ACT,progress,progress,po,2567,2026-12-15,1,in order,2023-11-22,2024-09-30,821,at or after end
+66119200974,2567,SEL,no,ACT,progress,progress,po,2567,2026-12-15,1,in order,2023-12-14,2024-02-12,1052,at or after end
+66099609674,2567,SEL,no,ACT,progress,progress,po,2567,2026-12-15,1,in order,2023-12-15,2024-09-30,821,at or after end
+66099596861,2567,SEL,no,ACT,progress,progress,po,2567,2026-12-15,1,in order,2023-12-22,2024-09-30,821,at or after end
+66099473464,2567,SEL,no,ACT,progress,progress,po,2567,2025-05-31,1,in order,2023-12-27,2024-09-30,821,at or after end
+66099609069,2567,SEL,no,ACT,progress,progress,po,2567,2025-05-31,1,in order,2023-12-21,2024-09-30,821,at or after end
+67059564011,2567,SEL,no,ACT,progress,progress,po,2567,2025-05-31,1,in order,2024-07-01,2024-07-13,900,at or after end
+66119191833,2567,SEL,no,ACT,progress,progress,po,2567,2025-05-31,1,in order,2023-11-30,2024-05-31,943,at or after end
+66099475374,2567,SEL,no,ACT,progress,progress,po,2567,2025-05-31,1,in order,2024-01-08,2024-09-30,821,at or after end
+66099643405,2567,SEL,no,ACT,progress,progress,po,2566,2025-05-31,1,in order,2023-10-30,2024-09-30,821,at or after end
+66099625938,2567,SEL,no,ACT,progress,progress,po,2567,2025-05-31,1,in order,2023-11-28,2024-09-30,821,at or after end
+66129292038,2567,SEL,no,ACT,progress,progress,po,2567,2025-05-31,1,in order,2024-03-22,2024-09-30,821,at or after end
+66069162121,2567,EB,yes,EGP,progress,progress,progress,2567,2025-05-31,1,in order,2024-04-24,2025-04-23,616,at or after end
+66089696107,2567,EB,no,ACT,progress,progress,po,2566,2026-12-15,1,in order,2024-06-26,2025-01-22,707,at or after end
+66099423865,2567,EB,no,ACT,progress,progress,po,2566,2026-12-15,1,in order,2024-08-22,2025-03-20,650,at or after end
+67039342972,2567,EB,yes,EGP,progress,progress,progress,2567,2025-06-01,1,in order,2024-09-24,2025-03-23,647,at or after end
+66089064487,2567,EB,yes,EGP,progress,progress,unavailable,unknown,unknown,1,in order,2024-01-30,2025-01-24,705,unknown
+67029546187,2567,EB,no,ACT,progress,progress,po,2567,2026-12-15,1,in order,2024-05-14,2025-02-08,690,at or after end
+67049125822,2567,EB,no,ACT,progress,progress,po,2567,2026-12-15,1,in order,2024-08-19,2025-06-15,563,at or after end
+66119269013,2567,EB,no,ACT,progress,progress,po,2567,2026-12-15,1,in order,2023-12-28,2024-10-23,798,at or after end
+66089164279,2567,EB,no,ACT,progress,progress,po,2566,2026-12-15,1,in order,2024-01-17,2024-05-16,958,at or after end
+67019061847,2567,EB,no,ACT,progress,progress,po,2567,2026-12-15,1,in order,2024-08-20,2025-02-16,682,at or after end
+67059468795,2567,EB,no,ACT,progress,progress,po,2567,2026-12-15,1,in order,2024-08-01,2025-03-29,641,at or after end
+67039120853,2567,EB,no,ACT,progress,progress,po,2567,2026-12-15,1,in order,2024-06-27,2025-03-24,646,at or after end
+67059110332,2567,EB,no,ACT,progress,progress,po,2567,2025-05-31,1,in order,2024-08-29,2025-01-26,703,at or after end
+67069386078,2567,EB,no,ACT,progress,progress,po,2567,2025-05-31,1,in order,2024-08-01,2025-02-03,695,at or after end
+67079362693,2567,EB,no,ACT,progress,progress,po,2567,2025-05-31,1,in order,2024-08-29,2025-05-26,583,at or after end
+66129082805,2567,EB,no,ACT,progress,progress,po,2567,2025-05-31,1,in order,2024-01-23,2024-07-29,884,at or after end
+67059490229,2567,EB,no,ACT,progress,progress,po,2567,2025-05-31,1,in order,2024-07-03,2024-12-20,740,at or after end
+67069497360,2567,EB,yes,EGP,progress,progress,progress,2567,2025-06-01,1,in order,2024-09-20,2025-01-18,711,at or after end
+66099088575,2567,EB,no,ACT,progress,progress,po,2566,2025-05-31,1,in order,2024-01-18,2024-06-16,927,at or after end
+66089365376,2567,EB,no,ACT,progress,progress,po,2566,2025-05-31,1,in order,2023-11-09,2024-02-07,1057,at or after end
+66089440419,2567,EB,no,ACT,progress,progress,po,2567,2026-12-15,1,in order,2023-11-06,2028-11-11,-682,before end
+66089351991,2567,EB,no,ACT,progress,progress,po,2566,2026-12-15,1,in order,2023-12-13,2024-12-07,753,at or after end
+66069513999,2567,EB,no,ACT,progress,progress,po,2566,2026-12-15,1,in order,2024-02-15,2025-02-09,689,at or after end
+67079098180,2567,EB,yes,EGP,progress,progress,po,2567,2025-06-01,1,in order,2024-09-30,2025-01-28,701,at or after end
+67039334324,2567,EB,yes,EGP,progress,progress,progress,2567,2025-06-01,1,in order,2024-09-30,2025-02-27,671,at or after end
+67069412508,2567,EB,yes,EGP,progress,progress,progress,2567,2025-06-01,1,in order,2024-09-09,2024-10-09,812,at or after end
+67029524043,2567,EB,no,ACT,progress,progress,po,2567,2026-12-15,1,in order,2024-08-08,2025-08-03,514,at or after end
+66099456774,2567,EB,no,ACT,progress,progress,po,2566,2026-12-15,1,in order,2023-12-20,2024-01-19,1076,at or after end
+66089368315,2567,EB,no,ACT,progress,progress,po,2566,2026-12-15,1,in order,2023-12-19,2024-10-14,807,at or after end
+67039338032,2567,EB,yes,EGP,progress,multiple,unavailable,unknown,unknown,3,multiple rows,multiple,multiple,outside,unknown
+67059525347,2567,EB,no,ACT,progress,progress,po,2567,2026-12-15,1,in order,2024-08-05,2025-12-21,374,at or after end
+66099005441,2567,EB,no,ACT,progress,progress,po,2566,2026-12-15,1,in order,2024-04-22,2024-12-18,742,at or after end
+67069606584,2567,EB,no,ACT,progress,progress,po,2567,2026-12-15,1,in order,2024-08-26,2025-09-30,456,at or after end
+67019511901,2567,EB,no,ACT,progress,progress,po,2567,2026-12-15,1,in order,2024-06-17,2025-04-13,626,at or after end
+66099139689,2567,EB,no,ACT,progress,progress,po,2566,2026-12-15,1,in order,2024-01-31,2024-09-27,824,at or after end
+66089147041,2567,EB,no,ACT,progress,progress,po,2566,2026-12-15,1,in order,2024-02-21,2025-02-15,683,at or after end
+67049101056,2567,EB,no,ACT,progress,progress,po,2567,2026-12-15,1,in order,2024-07-09,2025-03-06,664,at or after end
+66089244684,2567,EB,yes,EGP,progress,progress,progress,2567,2025-05-31,1,in order,2024-02-07,2024-10-04,817,at or after end
+67029038405,2567,EB,no,ACT,progress,progress,po,2567,2026-12-15,1,in order,2024-08-16,2025-08-11,506,at or after end
+67039406484,2567,EB,yes,EGP,progress,progress,progress,2567,2025-05-31,1,in order,2024-08-28,2025-05-25,584,at or after end
+67049258158,2567,EB,no,ACT,progress,progress,po,2567,2025-05-31,1,in order,2024-08-29,2025-02-25,673,at or after end
+67019576356,2567,EB,no,ACT,progress,progress,po,2567,2025-05-31,1,in order,2024-06-17,2024-09-15,836,at or after end
+67029172914,2567,EB,no,ACT,progress,progress,po,2567,2025-05-31,1,in order,2024-04-03,2024-08-01,881,at or after end
+67089034783,2568,SEL,no,XLSX,progress,progress,progress,2568,2025-06-01,1,in order,2025-01-06,2025-09-03,483,before end
+67089597889,2568,SEL,no,XLSX,progress,progress,progress,2568,2025-06-01,1,in order,2025-01-06,2025-09-03,483,before end
+67099418128,2568,SEL,no,XLSX,progress,progress,progress,2568,2025-06-01,1,in order,2024-12-26,2025-09-30,456,before end
+68029406154,2568,SEL,yes,EGP,progress,progress,progress,2568,2025-07-25,1,in order,2025-05-01,2025-08-29,488,before end
+67099651126,2568,SEL,no,XLSX,progress,progress,progress,2568,2025-06-01,1,in order,2024-12-16,2025-09-30,456,before end
+67099427294,2568,SEL,no,XLSX,progress,progress,progress,2568,2025-06-01,1,in order,2024-12-12,2025-09-30,456,before end
+67099422829,2568,SEL,yes,EGP,progress,progress,progress,2568,2025-06-01,1,in order,2024-12-16,2025-09-30,456,before end
+67119545177,2568,SEL,yes,EGP,progress,progress,progress,2568,2025-06-01,1,in order,2025-01-03,2025-10-30,426,before end
+68029130193,2568,SEL,yes,EGP,progress,progress,progress,2568,2025-07-25,1,in order,2025-04-08,2025-07-07,541,at or after end
+67099484990,2568,SEL,no,XLSX,progress,progress,progress,2568,2025-06-01,1,in order,2024-12-26,2025-09-30,456,before end
+67099511972,2568,SEL,no,XLSX,progress,progress,progress,2568,2025-06-01,1,in order,2024-12-16,2025-09-30,456,before end
+67099510328,2568,SEL,no,XLSX,progress,progress,progress,2568,2025-06-01,1,in order,2025-01-22,2025-09-30,456,before end
+67099551787,2568,SEL,yes,EGP,progress,progress,progress,2568,2025-06-01,1,in order,2024-12-20,2025-09-30,456,before end
+67119102563,2568,SEL,no,XLSX,progress,progress,progress,2568,2025-06-01,1,in order,2024-12-27,2025-09-30,456,before end
+67099551533,2568,SEL,yes,EGP,progress,progress,progress,2568,2025-06-01,1,in order,2024-12-20,2025-09-30,456,before end
+67129440340,2568,SEL,yes,EGP,progress,progress,progress,2568,2025-07-25,1,in order,2025-02-13,2025-05-14,595,at or after end
+67129108270,2568,SEL,no,XLSX,progress,progress,progress,2568,2025-06-01,1,in order,2025-01-24,2025-09-30,456,before end
+68039120126,2568,EB,yes,EGP,progress,progress,progress,2568,2025-06-02,1,in order,2025-05-07,2025-09-04,482,before end
+67109033360,2568,EB,yes,EGP,progress,progress,progress,2568,2025-06-02,1,in order,2025-07-14,2026-05-10,234,before end
+67049399846,2568,EB,no,XLSX,progress,progress,progress,2568,2025-06-01,1,in order,2024-11-29,2025-02-27,671,at or after end
+67049135784,2568,EB,no,XLSX,progress,progress,progress,2568,2025-06-01,1,in order,2024-12-06,2025-03-06,664,at or after end
+67049400500,2568,EB,no,XLSX,progress,progress,progress,2568,2025-06-01,1,in order,2024-11-27,2025-03-27,643,at or after end
+67099251932,2568,EB,yes,EGP,progress,progress,progress,2568,2025-06-02,1,in order,2025-04-08,2025-12-04,391,before end
+68049142355,2568,EB,yes,EGP,progress,progress,progress,2568,2025-06-02,1,in order,2025-07-15,2025-11-12,413,before end
+68069613513,2568,EB,no,XLSX,progress,progress,progress,2568,2025-07-22,1,in order,2025-09-11,2025-11-10,415,before end
+67099598574,2568,EB,yes,EGP,progress,progress,progress,2568,2025-06-01,1,in order,2024-11-20,2025-04-19,620,at or after end
+68039325515,2568,EB,yes,EGP,progress,progress,progress,2568,2025-06-02,1,in order,2025-05-08,2025-08-06,511,before end
+67049294119,2568,EB,no,XLSX,progress,progress,progress,2568,2025-06-01,1,in order,2024-10-28,2025-02-25,673,at or after end
+68039536052,2568,EB,yes,EGP,progress,progress,progress,2568,2025-07-13,1,in order,2025-06-30,2025-08-29,488,before end
+67049377040,2568,EB,no,XLSX,progress,progress,progress,2568,2025-06-01,1,in order,2024-10-31,2025-03-01,669,at or after end
+67129514936,2568,EB,no,XLSX,progress,progress,progress,2568,2025-06-02,1,in order,2025-09-22,2026-05-20,224,before end
+68019219100,2568,EB,no,XLSX,progress,progress,progress,2568,2025-06-02,1,in order,2025-07-14,2026-07-14,169,before end
+67089364949,2568,EB,yes,EGP,progress,progress,progress,2567,2025-06-02,1,in order,2025-06-18,2026-06-13,200,before end
+67109034579,2568,EB,no,XLSX,progress,progress,progress,2568,2025-06-02,1,in order,2025-04-30,2025-10-27,429,before end
+68019273071,2568,EB,no,XLSX,progress,progress,progress,2568,2025-06-02,1,in order,2025-09-25,2026-09-20,101,before end
+68049455098,2568,EB,no,XLSX,progress,progress,progress,2568,2025-07-13,1,in order,2025-09-05,2025-10-05,451,before end
+67119126631,2568,EB,no,XLSX,progress,progress,progress,2568,2025-06-02,1,in order,2025-04-30,2025-12-26,369,before end
+67059626749,2568,EB,no,XLSX,progress,progress,progress,2567,2025-06-02,1,in order,2025-07-22,2026-05-18,226,before end
+66099420080,2568,EB,no,XLSX,progress,progress,progress,2568,2025-07-25,1,in order,2025-02-18,2025-09-16,470,before end
+67119077086,2568,EB,no,XLSX,progress,progress,progress,2568,2025-06-02,1,in order,2025-07-08,2025-11-05,420,before end
+66109208823,2568,EB,no,XLSX,progress,progress,progress,2568,2025-06-01,1,in order,2025-01-27,2025-05-27,582,at or after end
+67059575943,2568,EB,yes,EGP,progress,progress,progress,2567,2025-06-02,1,in order,2025-04-08,2025-12-04,391,before end
+67049310800,2568,EB,yes,EGP,progress,progress,progress,2567,2025-06-02,1,in order,2025-05-02,2025-11-29,396,before end
+67069083858,2568,EB,yes,EGP,progress,progress,progress,2568,2025-07-25,1,in order,2025-03-03,2026-02-11,322,before end
+67129514271,2568,EB,no,XLSX,progress,progress,progress,2568,2025-06-02,1,in order,2025-08-18,2025-12-16,379,before end
+67119278315,2568,EB,yes,EGP,progress,progress,progress,2568,2025-06-02,1,in order,2025-06-16,2026-04-12,262,before end
+67049136224,2568,EB,no,XLSX,progress,progress,progress,2568,2025-06-01,1,in order,2024-12-20,2025-04-19,620,at or after end
+67109189272,2568,EB,no,XLSX,progress,progress,progress,2568,2025-06-01,1,in order,2024-12-27,2025-09-30,456,before end
+66129280321,2568,EB,no,XLSX,progress,progress,progress,2568,2025-07-25,1,in order,2025-03-13,2025-11-08,417,before end
+67049455603,2568,EB,no,XLSX,progress,progress,progress,2568,2025-06-01,1,in order,2024-11-27,2025-02-25,673,at or after end
+69069043393,2569,SEL,no,DGA,progress,progress,unavailable,unknown,unknown,1,in order,2026-08-13,2027-02-09,-41,unknown
+69089141550,2569,SEL,no,DGA,progress,progress,unavailable,unknown,unknown,1,in order,2026-09-23,2027-03-22,-82,unknown
+69019455861,2569,SEL,no,DGA,progress,progress,unavailable,unknown,unknown,1,in order,2026-03-30,2026-09-26,95,unknown
+68109060883,2569,SEL,no,DGA,progress,progress,unavailable,unknown,unknown,1,in order,2025-12-26,2026-06-24,189,unknown
+68099609990,2569,SEL,no,XLSX,progress,progress,unavailable,unknown,unknown,1,in order,2026-01-20,2026-09-30,91,unknown
+68099649580,2569,SEL,no,ACT,progress,progress,po,2569,2026-12-19,1,in order,2026-01-20,2026-09-30,91,at or after end
+68099386066,2569,SEL,no,XLSX,progress,progress,po,2569,2026-12-19,1,in order,2026-01-12,2026-09-30,91,at or after end
+68099400450,2569,SEL,yes,EGP,progress,progress,unavailable,unknown,unknown,1,in order,2026-01-14,2026-09-30,91,unknown
+68099388312,2569,SEL,no,XLSX,progress,progress,unavailable,unknown,unknown,1,in order,2026-01-19,2026-09-30,91,unknown
+68099557092,2569,SEL,no,XLSX,progress,progress,unavailable,unknown,unknown,1,in order,2026-01-22,2026-09-30,91,unknown
+68099456146,2569,SEL,no,XLSX,progress,progress,unavailable,unknown,unknown,1,in order,2026-01-13,2026-09-30,91,unknown
+68099642202,2569,SEL,no,DGA,progress,progress,unavailable,unknown,unknown,1,in order,2026-01-20,2026-09-30,91,unknown
+68099458410,2569,SEL,no,XLSX,progress,progress,unavailable,unknown,unknown,1,in order,2026-01-13,2026-09-30,91,unknown
+68099520666,2569,SEL,no,XLSX,progress,progress,unavailable,unknown,unknown,1,in order,2026-01-20,2026-09-30,91,unknown
+68099490321,2569,SEL,no,DGA,progress,progress,unavailable,unknown,unknown,1,in order,2026-01-20,2026-09-26,95,unknown
+68119011251,2569,SEL,no,DGA,progress,progress,unavailable,unknown,unknown,1,in order,2025-12-08,2026-03-08,297,unknown
+68099508180,2569,SEL,no,ACT,progress,progress,po,2568,2026-12-16,1,in order,2026-01-27,2026-09-30,91,at or after end
+68099469420,2569,SEL,no,XLSX,progress,progress,unavailable,unknown,unknown,1,in order,2026-01-28,2026-09-30,91,unknown
+68099591385,2569,SEL,no,XLSX,progress,progress,po,2569,2026-11-25,1,in order,2026-02-13,2026-09-30,91,at or after end
+68099469706,2569,SEL,yes,EGP,progress,progress,unavailable,unknown,unknown,1,in order,2026-01-19,2026-09-30,91,unknown
+68099488863,2569,SEL,no,XLSX,progress,progress,po,2569,2026-11-26,1,in order,2026-02-13,2026-09-30,91,at or after end
+68099524664,2569,SEL,no,XLSX,progress,progress,unavailable,unknown,unknown,1,in order,2026-01-22,2026-09-30,91,unknown
+68099573628,2569,SEL,no,DGA,progress,progress,unavailable,unknown,unknown,1,in order,2026-01-28,2026-09-30,91,unknown
+68099593253,2569,SEL,no,DGA,progress,progress,unavailable,unknown,unknown,1,in order,2026-01-27,2026-09-30,91,unknown
+68099464707,2569,SEL,no,DGA,progress,progress,unavailable,unknown,unknown,1,in order,2026-01-30,2026-09-30,91,unknown
+68109133081,2569,SEL,no,DGA,progress,progress,unavailable,unknown,unknown,1,in order,2026-02-27,2026-09-30,91,unknown
+68099590426,2569,SEL,no,DGA,progress,progress,unavailable,unknown,unknown,1,in order,2026-01-30,2026-09-30,91,unknown
+68109122640,2569,SEL,no,ACT,progress,progress,po,2569,2026-11-26,1,in order,2025-12-29,2026-09-30,91,at or after end
+68099590519,2569,SEL,no,ACT,progress,progress,po,2568,2026-12-24,1,in order,2026-02-04,2026-09-30,91,at or after end
+68119204456,2569,SEL,no,DGA,progress,progress,unavailable,unknown,unknown,1,in order,2026-01-30,2026-09-30,91,unknown
+68099521729,2569,SEL,no,DGA,progress,progress,unavailable,unknown,unknown,1,in order,2026-02-04,2026-09-30,91,unknown
+68099493849,2569,SEL,no,XLSX,progress,progress,unavailable,unknown,unknown,1,in order,2026-01-19,2026-09-30,91,unknown
+68109157563,2569,SEL,no,ACT,progress,progress,po,2569,2026-12-01,1,in order,2026-01-30,2026-09-30,91,at or after end
+68109117465,2569,SEL,no,ACT,progress,progress,po,2569,2026-11-26,1,in order,2026-03-04,2026-09-30,91,at or after end
+68099676809,2569,SEL,no,DGA,progress,progress,unavailable,unknown,unknown,1,in order,2026-01-30,2026-09-30,91,unknown
+68099674396,2569,SEL,no,DGA,progress,progress,unavailable,unknown,unknown,1,in order,2026-02-13,2026-09-30,91,unknown
+68099495536,2569,SEL,no,XLSX,progress,progress,po,2569,2026-12-12,1,in order,2026-01-22,2026-09-30,91,at or after end
+68109223410,2569,EB,no,DGA,progress,progress,unavailable,unknown,unknown,1,in order,2026-03-27,2026-06-25,188,unknown
+68109223046,2569,EB,no,ACT,progress,progress,po,2569,2026-12-14,1,in order,2026-03-27,2026-06-25,188,at or after end
+68109222637,2569,EB,no,DGA,progress,progress,unavailable,unknown,unknown,1,in order,2026-03-31,2026-06-29,184,unknown
+69059325843,2569,EB,no,DGA,progress,progress,progress,2569,2026-10-27,1,in order,2026-08-10,2026-11-08,52,before end
+69029163566,2569,EB,no,DGA,progress,progress,unavailable,unknown,unknown,1,in order,2026-03-31,2026-06-29,184,unknown
+69079272768,2569,EB,no,DGA,progress,progress,progress,2569,2026-10-27,1,in order,2026-09-08,2026-11-07,53,before end
+68119549414,2569,EB,no,DGA,progress,progress,progress,2569,2026-09-17,1,in order,2026-08-31,2026-09-30,91,before end
+69029221406,2569,EB,no,DGA,progress,progress,progress,2569,2026-10-27,1,in order,2026-08-10,2027-06-06,-158,before end
+68109071588,2569,EB,no,ACT,progress,progress,po,2569,2026-11-24,1,in order,2026-03-16,2027-03-16,-76,before end
+68069415545,2569,EB,no,ACT,progress,progress,po,2568,2026-11-21,1,in order,2026-02-27,2027-02-28,-60,before end
+68109283386,2569,EB,no,DGA,progress,progress,progress,2569,2026-05-06,1,in order,2026-03-31,2026-10-27,64,before end
+69059110469,2569,EB,no,ACT,progress,progress,po,2569,2026-09-17,1,in order,2026-07-21,2027-03-18,-78,before end
+68109277964,2569,EB,no,DGA,progress,progress,unavailable,unknown,unknown,1,in order,2026-03-31,2026-07-29,154,unknown
+69049020291,2569,EB,no,DGA,progress,progress,progress,2569,2026-05-28,1,in order,2026-07-03,2026-11-01,59,before end
+68109218364,2569,EB,no,DGA,progress,progress,progress,2569,2026-05-06,1,in order,2026-04-29,2026-09-30,91,before end
+69029166470,2569,EB,no,DGA,progress,progress,progress,2569,2026-09-17,1,in order,2026-03-27,2026-11-22,38,before end
+68069511395,2569,EB,no,DGA,progress,progress,progress,2568,2025-09-03,1,in order,2026-04-23,2026-08-21,131,before end
+69019246830,2569,EB,no,ACT,progress,progress,progress,2569,2026-11-19,1,in order,2026-08-24,2027-02-20,-52,before end
+69039222832,2569,EB,no,DGA,progress,progress,progress,2569,2026-09-17,1,in order,2026-04-21,2026-10-18,73,before end
+69079409572,2569,EB,no,DGA,progress,progress,progress,2569,2026-09-17,1,in order,2026-09-29,2026-12-28,2,before end
+69039359512,2569,EB,no,ACT,progress,progress,po,2569,2026-11-26,1,in order,2026-07-03,2027-01-31,-32,before end
+68129280329,2569,EB,no,DGA,progress,progress,progress,2569,2026-05-07,1,in order,2026-06-23,2027-04-19,-110,before end
+68069485523,2569,EB,no,DGA,progress,progress,progress,2568,2025-11-17,1,in order,2026-06-09,2026-10-07,84,before end
+68119269530,2569,EB,no,DGA,progress,progress,progress,2569,2026-05-08,1,in order,2026-02-13,2026-09-11,110,before end
+69029446362,2569,EB,no,DGA,progress,progress,progress,2569,2026-09-17,1,in order,2026-08-26,2026-12-24,6,before end
+69049179118,2569,EB,no,ACT,progress,progress,po,2569,2026-12-07,1,in order,2026-07-17,2026-11-14,46,at or after end
+68129386083,2569,EB,no,ACT,progress,progress,po,2569,2026-09-17,1,in order,2026-02-10,2026-08-09,143,at or after end
+69039492232,2569,EB,no,DGA,progress,progress,progress,2569,2026-09-17,1,in order,2026-09-07,2027-09-07,-251,before end
+68119006172,2569,EB,no,DGA,progress,progress,progress,2569,2026-05-07,1,in order,2026-07-06,2027-05-02,-123,before end
+68069335890,2569,EB,no,DGA,progress,progress,unavailable,unknown,unknown,1,in order,2026-05-11,2027-03-07,-67,unknown
+68109082244,2569,EB,no,DGA,progress,progress,progress,2569,2026-09-17,1,in order,2026-08-31,2027-08-26,-239,before end
+68119013523,2569,EB,no,DGA,progress,progress,progress,2569,2026-09-17,1,in order,2026-09-28,2027-09-23,-267,before end
+69069042465,2569,EB,no,DGA,progress,progress,progress,2569,2026-09-17,1,in order,2026-09-28,2027-01-26,-27,before end
+68119139934,2569,EB,no,DGA,progress,progress,progress,2569,2026-09-17,1,in order,2026-09-30,2027-09-25,-269,before end
+69039436824,2569,EB,no,DGA,progress,progress,progress,2569,2026-05-08,1,in order,2026-06-29,2026-10-27,64,before end
+67049454539,2569,EB,no,DGA,progress,multiple,unavailable,unknown,unknown,3,multiple rows,multiple,multiple,outside,unknown
+68109072201,2569,EB,no,DGA,progress,progress,progress,2569,2026-05-06,1,in order,2026-04-29,2026-08-27,125,before end
+69069041697,2569,EB,no,DGA,progress,progress,progress,2569,2026-09-17,1,in order,2026-09-23,2027-09-18,-262,before end
+68109079096,2569,EB,no,DGA,progress,progress,unavailable,unknown,unknown,1,in order,2026-03-18,2026-07-16,167,unknown
+68109195150,2569,EB,no,DGA,progress,multiple,unavailable,unknown,unknown,3,multiple rows,multiple,multiple,outside,unknown
+68019459507,2569,EB,no,DGA,progress,progress,progress,2568,2026-05-08,1,in order,2026-07-09,2027-07-04,-186,before end
+69069438145,2569,EB,no,DGA,progress,progress,progress,2569,2026-10-27,1,in order,2026-08-28,2027-08-28,-241,before end
+68109081357,2569,EB,no,DGA,progress,progress,unavailable,unknown,unknown,1,in order,2026-03-18,2026-07-16,167,unknown
+69039027217,2569,EB,no,DGA,progress,progress,progress,2569,2026-10-27,1,in order,2026-08-25,2027-08-21,-234,before end
+69059270300,2569,EB,no,DGA,progress,progress,progress,2569,2026-09-17,1,in order,2026-09-30,2026-10-30,61,before end
+68109309498,2569,EB,no,DGA,progress,progress,unavailable,unknown,unknown,1,in order,2026-03-13,2026-08-10,142,unknown
+68099072480,2569,EB,no,ACT,progress,progress,po,2569,2026-12-10,1,in order,2026-03-04,2026-12-29,1,before end

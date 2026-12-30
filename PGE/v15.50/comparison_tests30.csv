@@ -1,0 +1,7 @@
+scope,records,day_equal,budget_equal,reference_equal,agreement_equal,joint_equal,gap_satang,sum_abs_satang
+all,31,28,31,21,27,16,1084390000,1089410000
+same_day,28,28,28,19,25,16,-2510000,2510000
+march,12,10,12,10,9,6,1085490000,1088310000
+non_march,19,18,19,11,18,10,-1100000,1100000
+one_component,29,27,29,19,26,15,-2510000,2510000
+omit_88,30,28,30,20,27,16,-2510000,2510000

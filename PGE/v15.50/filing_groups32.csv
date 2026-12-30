@@ -1,0 +1,14 @@
+scope,key_rule,projects,recipient_filing_key,recipient_filing_label,filing_qualification_label,winner_contract_key,winner_filing_label,two_labels,units
+named,blank,9,0,0,0,9,0,0,
+named,other13,26,26,26,3,24,3,0,
+named,other_length,304,304,304,53,267,0,0,
+named,same,917,917,917,414,917,883,469,
+reverse_1,other_length,1,1,1,0,1,0,0,
+reverse_1,same,4,4,4,2,4,4,2,
+reverse_2,other_length,1,1,1,0,1,0,0,
+reverse_2,same,3,3,3,1,3,3,2,
+archive,typed_rows,,,,,,,,37576
+archive,with_key,,,,,,,,7150
+archive,multiple_keys,,,,,,,,821
+archive,with_13,,,,,,,,5575
+archive,multiple_13,,,,,,,,29

@@ -1,0 +1,6 @@
+id,location,first_satang,second_satang,revised_satang,dga_satang,act_satang,revised_minus_dga_satang,revised_minus_act_satang,scope,locality,sensitivity
+61067298418,Phimai,173760000,695190000,868950000,633248100,633248100,235701900,235701900,place and work description,not excluded,retain
+61037231645,Pong Nam Ron,187030000,552870000,739900000,739900000,739900000,0,0,place and work description,place detail changes across books,set aside
+60127451436,Prachin Buri,357200000,1237800000,1595000000,1595000000,1464887375,0,130112625,place and work description,book and service place detail differ,set aside
+61037167811,Amnat Charoen,357010000,1122990000,1480000000,1480000000,1480000000,0,0,place and work description,not excluded,retain
+61017007061,Mukdahan,380370000,1150630000,1531000000,1531000000,1531000000,0,0,place and work description,not excluded,retain

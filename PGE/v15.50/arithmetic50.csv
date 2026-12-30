@@ -1,0 +1,5 @@
+id,set,step_satang,rates,max_milli,pairs,exact,closest_satang
+61077369414,observed_rates,40544,11,58,121,0,586
+61077369414,all_integer_rates,40544,59,58,3481,0,2
+63107292670,observed_rates,56780,39,104,1521,0,31
+63107292670,all_integer_rates,56780,105,104,11025,0,1
