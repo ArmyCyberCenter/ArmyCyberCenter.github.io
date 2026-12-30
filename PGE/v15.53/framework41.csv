@@ -1,0 +1,9 @@
+key,page,guidance,action
+authority,PDF 1,The notice replaces DGA 8-2565. Internal guidance at DGA and recommendations for government agencies.,Use the framework for the present release. No historical compliance finding.
+edition,PDF 1 and index,The signed notice and page body agree. A download label carries a different notice number.,Use DGA 8-2569 version 2.0 dated 2026-12-28. Preserve the mismatch and identical PDF digest.
+combination,PDF 17-18,"Review content and sensitivity after combining sources, even when inputs were public.",Test the linked output separately. Only publish minimized comparisons.
+safeguards,PDF 20-21,"Consider confidentiality, integrity and availability.","Limit released fields, record hashes and supply an offline verifier."
+levels,PDF 21-25,"Open, Private, Confidential, Secret and Top Secret are separate handling levels.",Do not assign an official classification to a project or a missing record.
+handling,PDF 37-39,Access and handling depend on the assessment of the information.,Keep supplier keys and working joins out of the release. Retain source locators for permitted review.
+review,PDF 22 and 41,"The framework describes stewardship, approval and reassessment as information changes.","Recheck before adding records, changing granularity or joining further sources. Publication by this project is not agency approval."
+impact,PDF 33-36,Evaluate consequences of disclosure in context.,Check what an earlier publication plus a new result can reveal. Withhold speculative identity matches.

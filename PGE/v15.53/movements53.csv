@@ -1,0 +1,625 @@
+key,category,code,page,opening_satang,debit_satang,signed_credit_satang,closing_satang,status
+B2019-10,prior receipts,g4206010102,6,0,0,-1558733,-1558733,visible
+B2019-10,treasury transfer,g5210010103,9,0,3110065676,-175624879,2934440797,visible
+B2019-10,construction in progress,g1211010101,3,1241408100,295487317,0,1536895417,visible
+B2019-10,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+B2019-10,internal transfer,g4308010118,6,0,0,-589487600,-589487600,visible
+B2019-10,office buildings,g1205020101,2,1393002098,0,0,1393002098,visible
+B2019-10,other buildings,g1205030101,2,126293202,0,0,126293202,visible
+B2019-10,structures,g1205040101,2,266227220,0,0,266227220,visible
+B2019-11,prior receipts,g4206010102,6,-1558733,0,-1130100,-2688833,visible
+B2019-11,treasury transfer,g5210010103,9,2934440797,3248837006,-44116751,6139161052,visible
+B2019-11,construction in progress,g1211010101,3,1536895417,0,0,1536895417,visible
+B2019-11,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+B2019-11,internal transfer,g4308010118,6,-589487600,0,-59516200,-649003800,visible
+B2019-11,office buildings,g1205020101,2,1393002098,0,0,1393002098,visible
+B2019-11,other buildings,g1205030101,2,126293202,0,0,126293202,visible
+B2019-11,structures,g1205040101,2,266227220,0,0,266227220,visible
+B2019-12,prior receipts,g4206010102,6,-2688833,0,-227000,-2915833,visible
+B2019-12,treasury transfer,g5210010103,9,6139161052,3716949285,0,9856110337,visible
+B2019-12,construction in progress,g1211010101,3,1536895417,0,0,1536895417,visible
+B2019-12,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+B2019-12,internal transfer,g4308010118,6,-649003800,0,-32767000,-681770800,visible
+B2019-12,office buildings,g1205020101,2,1393002098,0,0,1393002098,visible
+B2019-12,other buildings,g1205030101,2,126293202,0,0,126293202,visible
+B2019-12,structures,g1205040101,2,266227220,0,0,266227220,visible
+B2020-01,prior receipts,g4206010102,6,-2915833,0,0,-2915833,visible
+B2020-01,treasury transfer,g5210010103,9,9856110337,3147116061,-12345523,12990880875,visible
+B2020-01,construction in progress,g1211010101,3,1536895417,0,0,1536895417,visible
+B2020-01,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+B2020-01,internal transfer,g4308010118,6,-681770800,0,-2105370,-683876170,visible
+B2020-01,office buildings,g1205020101,2,1393002098,0,0,1393002098,visible
+B2020-01,other buildings,g1205030101,2,126293202,0,0,126293202,visible
+B2020-01,structures,g1205040101,2,266227220,0,0,266227220,visible
+B2020-02,prior receipts,g4206010102,6,-2915833,0,-186900,-3102733,visible
+B2020-02,treasury transfer,g5210010103,9,12990880875,2882037568,-45427442,15827491001,visible
+B2020-02,construction in progress,g1211010101,3,1536895417,0,0,1536895417,visible
+B2020-02,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+B2020-02,internal transfer,g4308010118,6,-683876170,0,-10421000,-694297170,visible
+B2020-02,office buildings,g1205020101,2,1393002098,0,0,1393002098,visible
+B2020-02,other buildings,g1205030101,2,126293202,0,0,126293202,visible
+B2020-02,structures,g1205040101,2,266227220,0,0,266227220,visible
+B2020-03,prior receipts,g4206010102,6,-3102733,0,-1677100,-4779833,visible
+B2020-03,treasury transfer,g5210010103,9,15827491001,2660917371,-235111,18488173261,visible
+B2020-03,construction in progress,g1211010101,3,1536895417,0,0,1536895417,visible
+B2020-03,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+B2020-03,internal transfer,g4308010118,6,-694297170,0,-510261150,-1204558320,visible
+B2020-03,office buildings,g1205020101,2,1393002098,0,0,1393002098,visible
+B2020-03,other buildings,g1205030101,2,126293202,0,0,126293202,visible
+B2020-03,structures,g1205040101,2,266227220,0,0,266227220,visible
+B2020-04,prior receipts,g4206010102,6,-4779833,0,-808773,-5588606,visible
+B2020-04,treasury transfer,g5210010103,9,18488173261,1434778353,0,19922951614,visible
+B2020-04,construction in progress,g1211010101,3,1536895417,0,0,1536895417,visible
+B2020-04,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+B2020-04,internal transfer,g4308010118,6,-1204558320,0,-885000,-1205443320,visible
+B2020-04,office buildings,g1205020101,2,1393002098,0,0,1393002098,visible
+B2020-04,other buildings,g1205030101,2,126293202,0,0,126293202,visible
+B2020-04,structures,g1205040101,2,266227220,0,0,266227220,visible
+B2020-05,prior receipts,g4206010102,6,-5588606,0,-565500,-6154106,visible
+B2020-05,treasury transfer,g5210010103,9,19922951614,3426594682,0,23349546296,visible
+B2020-05,construction in progress,g1211010101,3,1536895417,75893000,-1612788417,0,visible
+B2020-05,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+B2020-05,internal transfer,g4308010118,6,-1205443320,0,-77843800,-1283287120,visible
+B2020-05,office buildings,g1205020101,2,1393002098,1211179118,0,2604181216,visible
+B2020-05,other buildings,g1205030101,2,126293202,37316122,0,163609324,visible
+B2020-05,structures,g1205040101,2,266227220,300492977,-75893000,490827197,visible
+B2020-06,prior receipts,g4206010102,6,-6154106,0,-130000,-6284106,visible
+B2020-06,treasury transfer,g5210010103,9,23349546296,2760128403,-434965,26109239734,visible
+B2020-06,construction in progress,g1211010101,3,0,0,0,0,visible
+B2020-06,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+B2020-06,internal transfer,g4308010118,6,-1283287120,0,-9761000,-1293048120,visible
+B2020-06,office buildings,g1205020101,2,2604181216,0,0,2604181216,visible
+B2020-06,other buildings,g1205030101,2,163609324,0,0,163609324,visible
+B2020-06,structures,g1205040101,2,490827197,0,0,490827197,visible
+B2020-07,prior receipts,g4206010102,6,-6284106,0,-450000,-6734106,visible
+B2020-07,treasury transfer,g5210010103,9,26109239734,2428658586,0,28537898320,visible
+B2020-07,construction in progress,g1211010101,3,0,0,0,0,visible
+B2020-07,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+B2020-07,internal transfer,g4308010118,6,-1293048120,0,-1463045434,-2756093554,visible
+B2020-07,office buildings,g1205020101,2,2604181216,1291909036,-660426004,3235664248,visible
+B2020-07,other buildings,g1205030101,2,163609324,99711310,-50972584,212348050,visible
+B2020-07,structures,g1205040101,2,490827197,248436322,-125060604,614202915,visible
+B2020-08,prior receipts,g4206010102,6,-6734106,0,-1634500,-8368606,visible
+B2020-08,treasury transfer,g5210010103,9,28537898320,2614457071,0,31152355391,visible
+B2020-08,construction in progress,g1211010101,3,0,0,0,0,visible
+B2020-08,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+B2020-08,internal transfer,g4308010118,6,-2756093554,0,-5653000,-2761746554,visible
+B2020-08,office buildings,g1205020101,2,3235664248,0,0,3235664248,visible
+B2020-08,other buildings,g1205030101,2,212348050,0,0,212348050,visible
+B2020-08,structures,g1205040101,2,614202915,0,0,614202915,visible
+B2020-09,prior receipts,g4206010102,6,-8368606,0,-468254,-8836860,visible
+B2020-09,treasury transfer,g5210010103,9,31152355391,2502765533,-85441829,33569679095,visible
+B2020-09,construction in progress,g1211010101,3,0,0,0,0,visible
+B2020-09,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+B2020-09,internal transfer,g4308010118,6,-2761746554,0,-82903665,-2844650219,visible
+B2020-09,office buildings,g1205020101,2,3235664248,0,0,3235664248,visible
+B2020-09,other buildings,g1205030101,2,212348050,0,0,212348050,visible
+B2020-09,structures,g1205040101,2,614202915,0,0,614202915,visible
+B2020-10,prior receipts,g4206010102,6,0,0,-1240000,-1240000,visible
+B2020-10,treasury transfer,g5210010103,9,0,2458428713,-7096789,2451331924,visible
+B2020-10,construction in progress,g1211010101,NA,NA,NA,NA,NA,not displayed
+B2020-10,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+B2020-10,internal transfer,g4308010118,6,0,0,-396849500,-396849500,visible
+B2020-10,office buildings,g1205020101,2,3235664248,0,0,3235664248,visible
+B2020-10,other buildings,g1205030101,2,212348050,0,0,212348050,visible
+B2020-10,structures,g1205040101,2,614202915,0,0,614202915,visible
+B2020-11,prior receipts,g4206010102,6,-1240000,0,-1650521,-2890521,visible
+B2020-11,treasury transfer,g5210010103,9,2451331924,2626036678,0,5077368602,visible
+B2020-11,construction in progress,g1211010101,NA,NA,NA,NA,NA,not displayed
+B2020-11,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+B2020-11,internal transfer,g4308010118,6,-396849500,0,-145671000,-542520500,visible
+B2020-11,office buildings,g1205020101,2,3235664248,0,0,3235664248,visible
+B2020-11,other buildings,g1205030101,2,212348050,0,0,212348050,visible
+B2020-11,structures,g1205040101,2,614202915,0,0,614202915,visible
+B2020-12,prior receipts,g4206010102,6,-2890521,0,-408900,-3299421,visible
+B2020-12,treasury transfer,g5210010103,9,5077368602,3351774707,0,8429143309,visible
+B2020-12,construction in progress,g1211010101,NA,NA,NA,NA,NA,not displayed
+B2020-12,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+B2020-12,internal transfer,g4308010118,6,-542520500,0,-422191000,-964711500,visible
+B2020-12,office buildings,g1205020101,2,3235664248,0,0,3235664248,visible
+B2020-12,other buildings,g1205030101,2,212348050,0,0,212348050,visible
+B2020-12,structures,g1205040101,2,614202915,0,0,614202915,visible
+B2021-01,prior receipts,g4206010102,6,-3299421,8503293,-17984686,-12780814,visible
+B2021-01,treasury transfer,g5210010103,9,8429143309,2600218114,-8503293,11020858130,visible
+B2021-01,construction in progress,g1211010101,NA,NA,NA,NA,NA,not displayed
+B2021-01,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+B2021-01,internal transfer,g4308010118,6,-964711500,0,-6145000,-970856500,visible
+B2021-01,office buildings,g1205020101,2,3235664248,0,0,3235664248,visible
+B2021-01,other buildings,g1205030101,2,212348050,0,0,212348050,visible
+B2021-01,structures,g1205040101,2,614202915,0,0,614202915,visible
+B2021-02,prior receipts,g4206010102,6,-12780814,900000,-2080900,-13961714,visible
+B2021-02,treasury transfer,g5210010103,9,11020858130,2479682537,0,13500540667,visible
+B2021-02,construction in progress,g1211010101,NA,NA,NA,NA,NA,not displayed
+B2021-02,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+B2021-02,internal transfer,g4308010118,6,-970856500,0,-13539800,-984396300,visible
+B2021-02,office buildings,g1205020101,2,3235664248,0,0,3235664248,visible
+B2021-02,other buildings,g1205030101,2,212348050,0,0,212348050,visible
+B2021-02,structures,g1205040101,2,614202915,0,0,614202915,visible
+B2021-03,prior receipts,g4206010102,6,-13961714,0,-6102392,-20064106,visible
+B2021-03,treasury transfer,g5210010103,9,13500540667,2601278855,0,16101819522,visible
+B2021-03,construction in progress,g1211010101,NA,NA,NA,NA,NA,not displayed
+B2021-03,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+B2021-03,internal transfer,g4308010118,6,-984396300,0,-390875765,-1375272065,visible
+B2021-03,office buildings,g1205020101,2,3235664248,0,0,3235664248,visible
+B2021-03,other buildings,g1205030101,2,212348050,0,0,212348050,visible
+B2021-03,structures,g1205040101,2,614202915,0,0,614202915,visible
+B2021-04,prior receipts,g4206010102,6,-20064106,0,0,-20064106,visible
+B2021-04,treasury transfer,g5210010103,9,16101819522,2192137650,0,18293957172,visible
+B2021-04,construction in progress,g1211010101,NA,NA,NA,NA,NA,not displayed
+B2021-04,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+B2021-04,internal transfer,g4308010118,6,-1375272065,0,-90774500,-1466046565,visible
+B2021-04,office buildings,g1205020101,2,3235664248,0,0,3235664248,visible
+B2021-04,other buildings,g1205030101,2,212348050,0,0,212348050,visible
+B2021-04,structures,g1205040101,2,614202915,0,0,614202915,visible
+B2021-05,prior receipts,g4206010102,6,-20064106,0,-201800,-20265906,visible
+B2021-05,treasury transfer,g5210010103,9,18293957172,1898978041,-2955,20192932258,visible
+B2021-05,construction in progress,g1211010101,NA,NA,NA,NA,NA,not displayed
+B2021-05,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+B2021-05,internal transfer,g4308010118,6,-1466046565,0,-77350000,-1543396565,visible
+B2021-05,office buildings,g1205020101,2,3235664248,0,0,3235664248,visible
+B2021-05,other buildings,g1205030101,2,212348050,0,0,212348050,visible
+B2021-05,structures,g1205040101,2,614202915,0,0,614202915,visible
+B2021-06,prior receipts,g4206010102,6,-20265906,0,0,-20265906,visible
+B2021-06,treasury transfer,g5210010103,9,20192932258,2375833368,-10492945,22558272681,visible
+B2021-06,construction in progress,g1211010101,NA,NA,NA,NA,NA,not displayed
+B2021-06,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+B2021-06,internal transfer,g4308010118,6,-1543396565,0,-23082050,-1566478615,visible
+B2021-06,office buildings,g1205020101,2,3235664248,0,0,3235664248,visible
+B2021-06,other buildings,g1205030101,2,212348050,0,0,212348050,visible
+B2021-06,structures,g1205040101,2,614202915,0,0,614202915,visible
+B2021-07,prior receipts,g4206010102,6,-20265906,0,-469700,-20735606,visible
+B2021-07,treasury transfer,g5210010103,9,22558272681,2025342731,0,24583615412,visible
+B2021-07,construction in progress,g1211010101,NA,NA,NA,NA,NA,not displayed
+B2021-07,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+B2021-07,internal transfer,g4308010118,6,-1566478615,0,-88938750,-1655417365,visible
+B2021-07,office buildings,g1205020101,2,3235664248,0,0,3235664248,visible
+B2021-07,other buildings,g1205030101,2,212348050,0,0,212348050,visible
+B2021-07,structures,g1205040101,2,614202915,0,0,614202915,visible
+B2021-08,prior receipts,g4206010102,6,-20735606,0,0,-20735606,visible
+B2021-08,treasury transfer,g5210010103,9,24583615412,1921753753,-38575518,26466793647,visible
+B2021-08,construction in progress,g1211010101,NA,NA,NA,NA,NA,not displayed
+B2021-08,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+B2021-08,internal transfer,g4308010118,6,-1655417365,0,0,-1655417365,visible
+B2021-08,office buildings,g1205020101,2,3235664248,0,0,3235664248,visible
+B2021-08,other buildings,g1205030101,2,212348050,0,0,212348050,visible
+B2021-08,structures,g1205040101,2,614202915,0,0,614202915,visible
+B2021-09,prior receipts,g4206010102,6,-20735606,0,0,-20735606,visible
+B2021-09,treasury transfer,g5210010103,9,26466793647,2142681072,-10963139,28598511580,visible
+B2021-09,construction in progress,g1211010101,NA,NA,NA,NA,NA,not displayed
+B2021-09,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+B2021-09,internal transfer,g4308010118,6,-1655417365,0,0,-1655417365,visible
+B2021-09,office buildings,g1205020101,2,3235664248,0,0,3235664248,visible
+B2021-09,other buildings,g1205030101,2,212348050,0,0,212348050,visible
+B2021-09,structures,g1205040101,2,614202915,0,0,614202915,visible
+U2022-04,prior receipts,g4206010102,7,-1299524,0,0,-1299524,visible
+U2022-04,treasury transfer,g5210010103,11,763369269,52847150,-2343432,813872987,visible
+U2022-04,construction in progress,g1211010101,4,593239965,113560000,0,706799965,visible
+U2022-04,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2022-04,internal transfer,g4308010118,8,-622167916,0,-21360000,-643527916,visible
+U2022-04,office buildings,g1205020101,2,3192703550,0,0,3192703550,visible
+U2022-04,other buildings,g1205030101,NA,NA,NA,NA,NA,not displayed
+U2022-04,structures,g1205040101,2,64714694,0,0,64714694,visible
+U2022-05,prior receipts,g4206010102,7,-1299524,0,0,-1299524,visible
+U2022-05,treasury transfer,g5210010103,11,813872987,119791207,0,933664194,visible
+U2022-05,construction in progress,g1211010101,4,706799965,0,0,706799965,visible
+U2022-05,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2022-05,internal transfer,g4308010118,8,-643527916,0,-1012800,-644540716,visible
+U2022-05,office buildings,g1205020101,2,3192703550,0,0,3192703550,visible
+U2022-05,other buildings,g1205030101,NA,NA,NA,NA,NA,not displayed
+U2022-05,structures,g1205040101,2,64714694,0,0,64714694,visible
+U2022-06,prior receipts,g4206010102,6,-1299524,0,0,-1299524,visible
+U2022-06,treasury transfer,g5210010103,10,157117575,30676373,0,187793948,visible
+U2022-06,construction in progress,g1211010101,4,706799965,311608628,-322964628,695443965,visible
+U2022-06,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2022-06,internal transfer,g4308010118,7,-644540716,1470000,-5111200,-648181916,visible
+U2022-06,office buildings,g1205020101,2,1035000000,0,0,1035000000,visible
+U2022-06,other buildings,g1205030101,NA,NA,NA,NA,NA,not displayed
+U2022-06,structures,g1205040101,2,64714694,0,0,64714694,visible
+U2022-07,prior receipts,g4206010102,7,-1299524,0,0,-1299524,visible
+U2022-07,treasury transfer,g5210010103,11,1050273590,72879322,0,1123152912,visible
+U2022-07,construction in progress,g1211010101,4,1077732589,0,0,1077732589,visible
+U2022-07,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2022-07,internal transfer,g4308010118,8,-648181916,1400000,-9910000,-656691916,visible
+U2022-07,office buildings,g1205020101,2,3192703550,0,0,3192703550,visible
+U2022-07,other buildings,g1205030101,NA,NA,NA,NA,NA,not displayed
+U2022-07,structures,g1205040101,2,64714694,0,0,64714694,visible
+U2022-08,prior receipts,g4206010102,6,-1299524,0,0,-1299524,visible
+U2022-08,treasury transfer,g5210010103,10,199030428,13051000,0,212081428,visible
+U2022-08,construction in progress,g1211010101,4,1248072589,0,0,1248072589,visible
+U2022-08,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2022-08,internal transfer,g4308010118,7,-656691916,0,-500000,-657191916,visible
+U2022-08,office buildings,g1205020101,2,1035000000,0,0,1035000000,visible
+U2022-08,other buildings,g1205030101,NA,NA,NA,NA,NA,not displayed
+U2022-08,structures,g1205040101,2,64714694,0,0,64714694,visible
+U2022-09,prior receipts,g4206010102,6,-1299524,0,0,-1299524,visible
+U2022-09,treasury transfer,g5210010103,10,212081428,307078358,0,519159786,visible
+U2022-09,construction in progress,g1211010101,4,1154680593,204408000,0,1359088593,visible
+U2022-09,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2022-09,internal transfer,g4308010118,7,-657191916,0,-77135904,-734327820,visible
+U2022-09,office buildings,g1205020101,2,1035000000,0,0,1035000000,visible
+U2022-09,other buildings,g1205030101,NA,NA,NA,NA,NA,not displayed
+U2022-09,structures,g1205040101,2,64714694,0,0,64714694,visible
+U2022-10,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2022-10,treasury transfer,g5210010103,6,0,19322501,0,19322501,visible
+U2022-10,construction in progress,g1211010101,NA,NA,NA,NA,NA,not displayed
+U2022-10,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2022-10,internal transfer,g4308010118,5,0,196164000,-482218000,-286054000,visible
+U2022-10,office buildings,g1205020101,2,1035000000,0,0,1035000000,visible
+U2022-10,other buildings,g1205030101,NA,NA,NA,NA,NA,not displayed
+U2022-10,structures,g1205040101,2,64714694,0,0,64714694,visible
+U2022-11,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2022-11,treasury transfer,g5210010103,8,19322501,18479348,0,37801849,visible
+U2022-11,construction in progress,g1211010101,NA,NA,NA,NA,NA,not displayed
+U2022-11,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2022-11,internal transfer,g4308010118,5,-286054000,0,-14192580,-300246580,visible
+U2022-11,office buildings,g1205020101,2,1035000000,0,0,1035000000,visible
+U2022-11,other buildings,g1205030101,NA,NA,NA,NA,NA,not displayed
+U2022-11,structures,g1205040101,2,64714694,0,0,64714694,visible
+U2022-12,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2022-12,treasury transfer,g5210010103,9,37801849,15580760,0,53382609,visible
+U2022-12,construction in progress,g1211010101,4,0,0,0,0,visible
+U2022-12,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2022-12,internal transfer,g4308010118,6,-300246580,0,-23600000,-323846580,visible
+U2022-12,office buildings,g1205020101,2,1035000000,0,0,1035000000,visible
+U2022-12,other buildings,g1205030101,NA,NA,NA,NA,NA,not displayed
+U2022-12,structures,g1205040101,2,64714694,0,0,64714694,visible
+U2023-01,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2023-01,treasury transfer,g5210010103,10,53382609,12582647,0,65965256,visible
+U2023-01,construction in progress,g1211010101,4,0,0,0,0,visible
+U2023-01,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2023-01,internal transfer,g4308010118,6,-323846580,0,0,-323846580,visible
+U2023-01,office buildings,g1205020101,2,1035000000,0,0,1035000000,visible
+U2023-01,other buildings,g1205030101,NA,NA,NA,NA,NA,not displayed
+U2023-01,structures,g1205040101,2,64714694,0,0,64714694,visible
+U2023-02,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2023-02,treasury transfer,g5210010103,10,65965256,18827788,0,84793044,visible
+U2023-02,construction in progress,g1211010101,4,0,0,0,0,visible
+U2023-02,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2023-02,internal transfer,g4308010118,6,-323846580,0,-2177000,-326023580,visible
+U2023-02,office buildings,g1205020101,2,1035000000,0,0,1035000000,visible
+U2023-02,other buildings,g1205030101,NA,NA,NA,NA,NA,not displayed
+U2023-02,structures,g1205040101,2,64714694,0,0,64714694,visible
+U2023-03,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2023-03,treasury transfer,g5210010103,10,84793044,15078906,0,99871950,visible
+U2023-03,construction in progress,g1211010101,4,0,0,0,0,visible
+U2023-03,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2023-03,internal transfer,g4308010118,6,-326023580,0,-105093400,-431116980,visible
+U2023-03,office buildings,g1205020101,2,1035000000,0,0,1035000000,visible
+U2023-03,other buildings,g1205030101,NA,NA,NA,NA,NA,not displayed
+U2023-03,structures,g1205040101,2,64714694,0,0,64714694,visible
+U2023-04,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2023-04,treasury transfer,g5210010103,12,695399999,89528899,0,784928898,visible
+U2023-04,construction in progress,g1211010101,4,0,0,0,0,visible
+U2023-04,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2023-04,internal transfer,g4308010118,8,-439116980,0,-141520000,-580636980,visible
+U2023-04,office buildings,g1205020101,2,4014363794,0,0,4014363794,visible
+U2023-04,other buildings,g1205030101,2,66733287,0,0,66733287,visible
+U2023-04,structures,g1205040101,2,428407405,0,0,428407405,visible
+U2023-05,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2023-05,treasury transfer,g5210010103,10,116252950,10481203,0,126734153,visible
+U2023-05,construction in progress,g1211010101,4,0,0,0,0,visible
+U2023-05,compensation,g5104030217,9,0,17787744,0,17787744,visible
+U2023-05,internal transfer,g4308010118,6,-559636980,0,-29376744,-589013724,visible
+U2023-05,office buildings,g1205020101,2,1035000000,0,0,1035000000,visible
+U2023-05,other buildings,g1205030101,NA,NA,NA,NA,NA,not displayed
+U2023-05,structures,g1205040101,2,64714694,0,0,64714694,visible
+U2023-06,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2023-06,treasury transfer,g5210010103,10,126734153,12976000,0,139710153,visible
+U2023-06,construction in progress,g1211010101,4,0,0,0,0,visible
+U2023-06,compensation,g5104030217,9,17787744,0,0,17787744,visible
+U2023-06,internal transfer,g4308010118,6,-589013724,0,-2376200,-591389924,visible
+U2023-06,office buildings,g1205020101,2,1035000000,0,0,1035000000,visible
+U2023-06,other buildings,g1205030101,NA,NA,NA,NA,NA,not displayed
+U2023-06,structures,g1205040101,2,64714694,0,0,64714694,visible
+U2023-07,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2023-07,treasury transfer,g5210010103,12,950946056,80758645,0,1031704701,visible
+U2023-07,construction in progress,g1211010101,4,0,0,0,0,visible
+U2023-07,compensation,g5104030217,11,17787744,0,0,17787744,visible
+U2023-07,internal transfer,g4308010118,8,-612389924,0,-829800,-613219724,visible
+U2023-07,office buildings,g1205020101,2,4014363794,0,0,4014363794,visible
+U2023-07,other buildings,g1205030101,2,66733287,0,0,66733287,visible
+U2023-07,structures,g1205040101,2,428407405,0,0,428407405,visible
+U2023-08,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2023-08,treasury transfer,g5210010103,12,1031704701,119312162,0,1151016863,visible
+U2023-08,construction in progress,g1211010101,4,0,0,0,0,visible
+U2023-08,compensation,g5104030217,11,17787744,0,0,17787744,visible
+U2023-08,internal transfer,g4308010118,8,-613219724,0,-11028300,-624248024,visible
+U2023-08,office buildings,g1205020101,2,4014363794,0,0,4014363794,visible
+U2023-08,other buildings,g1205030101,2,66733287,0,0,66733287,visible
+U2023-08,structures,g1205040101,2,428407405,0,0,428407405,visible
+U2023-09,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2023-09,treasury transfer,g5210010103,12,1151016863,107686483,0,1258703346,visible
+U2023-09,construction in progress,g1211010101,4,0,0,0,0,visible
+U2023-09,compensation,g5104030217,11,17787744,0,0,17787744,visible
+U2023-09,internal transfer,g4308010118,8,-624248024,0,-77282060,-701530084,visible
+U2023-09,office buildings,g1205020101,2,4014363794,0,0,4014363794,visible
+U2023-09,other buildings,g1205030101,2,66733287,0,0,66733287,visible
+U2023-09,structures,g1205040101,2,428407405,0,0,428407405,visible
+U2023-10,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2023-10,treasury transfer,g5210010103,7,0,17320498,0,17320498,visible
+U2023-10,construction in progress,g1211010101,4,0,0,0,0,visible
+U2023-10,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2023-10,internal transfer,g4308010118,6,0,0,-280222000,-280222000,visible
+U2023-10,office buildings,g1205020101,2,1035000000,0,0,1035000000,visible
+U2023-10,other buildings,g1205030101,NA,NA,NA,NA,NA,not displayed
+U2023-10,structures,g1205040101,2,64714694,0,0,64714694,visible
+U2023-11,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2023-11,treasury transfer,g5210010103,9,17320498,22646755,0,39967253,visible
+U2023-11,construction in progress,g1211010101,4,0,0,0,0,visible
+U2023-11,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2023-11,internal transfer,g4308010118,6,-280222000,0,-32767084,-312989084,visible
+U2023-11,office buildings,g1205020101,2,1035000000,0,0,1035000000,visible
+U2023-11,other buildings,g1205030101,NA,NA,NA,NA,NA,not displayed
+U2023-11,structures,g1205040101,2,64714694,0,0,64714694,visible
+U2023-12,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2023-12,treasury transfer,g5210010103,9,39967253,38217171,0,78184424,visible
+U2023-12,construction in progress,g1211010101,4,0,0,0,0,visible
+U2023-12,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2023-12,internal transfer,g4308010118,7,-312989084,0,0,-312989084,visible
+U2023-12,office buildings,g1205020101,2,1035000000,0,0,1035000000,visible
+U2023-12,other buildings,g1205030101,NA,NA,NA,NA,NA,not displayed
+U2023-12,structures,g1205040101,2,64714694,0,0,64714694,visible
+U2024-01,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2024-01,treasury transfer,g5210010103,10,78184424,8306164,0,86490588,visible
+U2024-01,construction in progress,g1211010101,4,0,0,0,0,visible
+U2024-01,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2024-01,internal transfer,g4308010118,7,-312989084,0,-406600,-313395684,visible
+U2024-01,office buildings,g1205020101,2,1035000000,0,0,1035000000,visible
+U2024-01,other buildings,g1205030101,NA,NA,NA,NA,NA,not displayed
+U2024-01,structures,g1205040101,2,64714694,0,0,64714694,visible
+U2024-02,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2024-02,treasury transfer,g5210010103,12,747426228,196627569,0,944053797,visible
+U2024-02,construction in progress,g1211010101,4,0,0,0,0,visible
+U2024-02,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2024-02,internal transfer,g4308010118,8,-313395684,0,-6898000,-320293684,visible
+U2024-02,office buildings,g1205020101,2,4014363794,0,0,4014363794,visible
+U2024-02,other buildings,g1205030101,2,66733287,0,0,66733287,visible
+U2024-02,structures,g1205040101,2,428407405,0,0,428407405,visible
+U2024-03,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2024-03,treasury transfer,g5210010103,12,944053797,236378727,0,1180432524,visible
+U2024-03,construction in progress,g1211010101,4,0,0,0,0,visible
+U2024-03,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2024-03,internal transfer,g4308010118,8,-320293684,0,-11444800,-331738484,visible
+U2024-03,office buildings,g1205020101,2,4014363794,0,0,4014363794,visible
+U2024-03,other buildings,g1205030101,2,66733287,0,0,66733287,visible
+U2024-03,structures,g1205040101,2,428407405,0,0,428407405,visible
+U2024-04,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2024-04,treasury transfer,g5210010103,12,1180432524,149384447,0,1329816971,visible
+U2024-04,construction in progress,g1211010101,4,0,0,0,0,visible
+U2024-04,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2024-04,internal transfer,g4308010118,8,-331738484,0,-227915000,-559653484,visible
+U2024-04,office buildings,g1205020101,2,4014363794,0,0,4014363794,visible
+U2024-04,other buildings,g1205030101,2,66733287,0,0,66733287,visible
+U2024-04,structures,g1205040101,2,428407405,0,0,428407405,visible
+U2024-05,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2024-05,treasury transfer,g5210010103,12,1329816971,141363704,0,1471180675,visible
+U2024-05,construction in progress,g1211010101,4,0,0,0,0,visible
+U2024-05,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2024-05,internal transfer,g4308010118,8,-559653484,0,-358053820,-917707304,visible
+U2024-05,office buildings,g1205020101,2,4014363794,0,0,4014363794,visible
+U2024-05,other buildings,g1205030101,2,66733287,0,0,66733287,visible
+U2024-05,structures,g1205040101,2,428407405,13999880,0,442407285,visible
+U2024-06,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2024-06,treasury transfer,g5210010103,12,1471180675,108115980,0,1579296655,visible
+U2024-06,construction in progress,g1211010101,4,0,0,0,0,visible
+U2024-06,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2024-06,internal transfer,g4308010118,8,-917707304,0,0,-917707304,visible
+U2024-06,office buildings,g1205020101,2,4014363794,0,0,4014363794,visible
+U2024-06,other buildings,g1205030101,2,66733287,0,0,66733287,visible
+U2024-06,structures,g1205040101,2,442407285,0,0,442407285,visible
+U2024-07,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2024-07,treasury transfer,g5210010103,12,1579296655,136428842,0,1715725497,visible
+U2024-07,construction in progress,g1211010101,4,0,0,0,0,visible
+U2024-07,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2024-07,internal transfer,g4308010118,8,-917707304,0,-1984533,-919691837,visible
+U2024-07,office buildings,g1205020101,2,4014363794,0,0,4014363794,visible
+U2024-07,other buildings,g1205030101,2,66733287,0,0,66733287,visible
+U2024-07,structures,g1205040101,2,442407285,0,0,442407285,visible
+U2024-08,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2024-08,treasury transfer,g5210010103,10,198244717,30673125,0,228917842,visible
+U2024-08,construction in progress,g1211010101,4,0,0,0,0,visible
+U2024-08,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2024-08,internal transfer,g4308010118,7,-581308617,0,-16214613,-597523230,visible
+U2024-08,office buildings,g1205020101,2,1035000000,0,0,1035000000,visible
+U2024-08,other buildings,g1205030101,NA,NA,NA,NA,NA,not displayed
+U2024-08,structures,g1205040101,2,64714694,0,0,64714694,visible
+U2024-09,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2024-09,treasury transfer,g5210010103,10,228917842,9556755,0,238474597,visible
+U2024-09,construction in progress,g1211010101,4,0,0,0,0,visible
+U2024-09,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2024-09,internal transfer,g4308010118,7,-597523230,0,-12355400,-609878630,visible
+U2024-09,office buildings,g1205020101,2,1035000000,0,0,1035000000,visible
+U2024-09,other buildings,g1205030101,NA,NA,NA,NA,NA,not displayed
+U2024-09,structures,g1205040101,2,64714694,0,0,64714694,visible
+U2024-10,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2024-10,treasury transfer,g5210010103,7,0,12529500,0,12529500,visible
+U2024-10,construction in progress,g1211010101,NA,NA,NA,NA,NA,not displayed
+U2024-10,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2024-10,internal transfer,g4308010118,5,0,0,-290660200,-290660200,visible
+U2024-10,office buildings,g1205020101,2,1035000000,0,0,1035000000,visible
+U2024-10,other buildings,g1205030101,NA,NA,NA,NA,NA,not displayed
+U2024-10,structures,g1205040101,2,64714694,0,0,64714694,visible
+U2024-11,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2024-11,treasury transfer,g5210010103,8,12529500,35970970,0,48500470,visible
+U2024-11,construction in progress,g1211010101,NA,NA,NA,NA,NA,not displayed
+U2024-11,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2024-11,internal transfer,g4308010118,6,-290660200,0,-31656000,-322316200,visible
+U2024-11,office buildings,g1205020101,2,1035000000,0,0,1035000000,visible
+U2024-11,other buildings,g1205030101,NA,NA,NA,NA,NA,not displayed
+U2024-11,structures,g1205040101,2,64714694,0,0,64714694,visible
+U2024-12,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2024-12,treasury transfer,g5210010103,8,48500470,6139960,0,54640430,visible
+U2024-12,construction in progress,g1211010101,NA,NA,NA,NA,NA,not displayed
+U2024-12,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2024-12,internal transfer,g4308010118,6,-322316200,0,0,-322316200,visible
+U2024-12,office buildings,g1205020101,2,1035000000,0,0,1035000000,visible
+U2024-12,other buildings,g1205030101,NA,NA,NA,NA,NA,not displayed
+U2024-12,structures,g1205040101,2,64714694,0,0,64714694,visible
+U2025-01,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2025-01,treasury transfer,g5210010103,9,54640430,10791064,0,65431494,visible
+U2025-01,construction in progress,g1211010101,3,0,14710400,0,14710400,visible
+U2025-01,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2025-01,internal transfer,g4308010118,6,-322316200,0,-1097500,-323413700,visible
+U2025-01,office buildings,g1205020101,2,1035000000,0,0,1035000000,visible
+U2025-01,other buildings,g1205030101,NA,NA,NA,NA,NA,not displayed
+U2025-01,structures,g1205040101,2,64714694,0,0,64714694,visible
+U2025-02,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2025-02,treasury transfer,g5210010103,9,65431494,6672000,-200000,71903494,visible
+U2025-02,construction in progress,g1211010101,3,14710400,0,0,14710400,visible
+U2025-02,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2025-02,internal transfer,g4308010118,6,-323413700,0,-269400,-323683100,visible
+U2025-02,office buildings,g1205020101,2,1035000000,0,0,1035000000,visible
+U2025-02,other buildings,g1205030101,NA,NA,NA,NA,NA,not displayed
+U2025-02,structures,g1205040101,2,64714694,0,0,64714694,visible
+U2025-03,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2025-03,treasury transfer,g5210010103,9,71903494,8675000,0,80578494,visible
+U2025-03,construction in progress,g1211010101,3,14710400,15200000,0,29910400,visible
+U2025-03,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2025-03,internal transfer,g4308010118,6,-323683100,0,-330619224,-654302324,visible
+U2025-03,office buildings,g1205020101,2,1035000000,0,0,1035000000,visible
+U2025-03,other buildings,g1205030101,NA,NA,NA,NA,NA,not displayed
+U2025-03,structures,g1205040101,2,64714694,0,0,64714694,visible
+U2025-04,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2025-04,treasury transfer,g5210010103,9,80578494,6535529,0,87114023,visible
+U2025-04,construction in progress,g1211010101,4,29910400,45207270,-75117670,0,visible
+U2025-04,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2025-04,internal transfer,g4308010118,6,-654302324,0,-66857064,-721159388,visible
+U2025-04,office buildings,g1205020101,2,1035000000,0,0,1035000000,visible
+U2025-04,other buildings,g1205030101,2,0,75117670,0,75117670,visible
+U2025-04,structures,g1205040101,2,64714694,0,0,64714694,visible
+U2025-05,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2025-05,treasury transfer,g5210010103,9,87114023,6625000,0,93739023,visible
+U2025-05,construction in progress,g1211010101,4,0,0,0,0,visible
+U2025-05,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2025-05,internal transfer,g4308010118,6,-721159388,0,-42034540,-763193928,visible
+U2025-05,office buildings,g1205020101,2,1035000000,0,0,1035000000,visible
+U2025-05,other buildings,g1205030101,2,75117670,0,0,75117670,visible
+U2025-05,structures,g1205040101,2,64714694,0,0,64714694,visible
+U2025-06,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2025-06,treasury transfer,g5210010103,9,93739023,14311607,0,108050630,visible
+U2025-06,construction in progress,g1211010101,4,0,0,0,0,visible
+U2025-06,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2025-06,internal transfer,g4308010118,6,-763193928,0,-586200,-763780128,visible
+U2025-06,office buildings,g1205020101,2,1035000000,0,0,1035000000,visible
+U2025-06,other buildings,g1205030101,2,75117670,0,0,75117670,visible
+U2025-06,structures,g1205040101,2,64714694,0,0,64714694,visible
+U2025-07,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2025-07,treasury transfer,g5210010103,9,108050630,10165442,0,118216072,visible
+U2025-07,construction in progress,g1211010101,4,0,0,0,0,visible
+U2025-07,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2025-07,internal transfer,g4308010118,6,-763780128,0,-343400,-764123528,visible
+U2025-07,office buildings,g1205020101,2,1035000000,0,0,1035000000,visible
+U2025-07,other buildings,g1205030101,2,75117670,0,0,75117670,visible
+U2025-07,structures,g1205040101,2,64714694,0,0,64714694,visible
+U2025-08,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2025-08,treasury transfer,g5210010103,10,118216072,25617442,0,143833514,visible
+U2025-08,construction in progress,g1211010101,4,0,0,0,0,visible
+U2025-08,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2025-08,internal transfer,g4308010118,6,-764123528,0,-3393400,-767516928,visible
+U2025-08,office buildings,g1205020101,2,1035000000,0,0,1035000000,visible
+U2025-08,other buildings,g1205030101,2,75117670,0,0,75117670,visible
+U2025-08,structures,g1205040101,2,64714694,0,0,64714694,visible
+U2025-09,prior receipts,g4206010102,NA,NA,NA,NA,NA,not displayed
+U2025-09,treasury transfer,g5210010103,11,2187923848,175682641,0,2363606489,visible
+U2025-09,construction in progress,g1211010101,4,0,0,0,0,visible
+U2025-09,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2025-09,internal transfer,g4308010118,8,-1021625750,0,-67980061,-1089605811,visible
+U2025-09,office buildings,g1205020101,2,4014363794,0,0,4014363794,visible
+U2025-09,other buildings,g1205030101,2,141850957,0,0,141850957,visible
+U2025-09,structures,g1205040101,2,451843869,0,0,451843869,visible
+U2025-11,prior receipts,g4206010102,6,-389053,0,-288728,-677781,visible
+U2025-11,treasury transfer,g5210010103,9,213057295,182392166,0,395449461,visible
+U2025-11,construction in progress,g1211010101,NA,NA,NA,NA,NA,not displayed
+U2025-11,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2025-11,internal transfer,g4308010118,7,-339181432,0,-420600,-339602032,visible
+U2025-11,office buildings,g1205020101,2,4014363794,0,0,4014363794,visible
+U2025-11,other buildings,g1205030101,2,141850957,0,0,141850957,visible
+U2025-11,structures,g1205040101,2,451843869,0,0,451843869,visible
+U2025-12,prior receipts,g4206010102,7,-677781,0,0,-677781,visible
+U2025-12,treasury transfer,g5210010103,10,395449461,317334521,0,712783982,visible
+U2025-12,construction in progress,g1211010101,NA,NA,NA,NA,NA,not displayed
+U2025-12,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2025-12,internal transfer,g4308010118,7,-339602032,0,-25443472,-365045504,visible
+U2025-12,office buildings,g1205020101,2,4014363794,0,0,4014363794,visible
+U2025-12,other buildings,g1205030101,2,141850957,0,0,141850957,visible
+U2025-12,structures,g1205040101,2,451843869,0,0,451843869,visible
+U2026-01,prior receipts,g4206010102,7,-677781,0,0,-677781,visible
+U2026-01,treasury transfer,g5210010103,11,712783982,290589426,0,1003373408,visible
+U2026-01,construction in progress,g1211010101,NA,NA,NA,NA,NA,not displayed
+U2026-01,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2026-01,internal transfer,g4308010118,8,-365045504,0,-17103989,-382149493,visible
+U2026-01,office buildings,g1205020101,2,4014363794,0,0,4014363794,visible
+U2026-01,other buildings,g1205030101,2,141850957,0,0,141850957,visible
+U2026-01,structures,g1205040101,2,451843869,0,0,451843869,visible
+U2026-02,prior receipts,g4206010102,7,-677781,0,0,-677781,visible
+U2026-02,treasury transfer,g5210010103,11,1003373408,230199054,0,1233572462,visible
+U2026-02,construction in progress,g1211010101,NA,NA,NA,NA,NA,not displayed
+U2026-02,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2026-02,internal transfer,g4308010118,8,-394231236,0,-1566600,-395797836,visible
+U2026-02,office buildings,g1205020101,2,4014363794,0,0,4014363794,visible
+U2026-02,other buildings,g1205030101,2,141850957,0,0,141850957,visible
+U2026-02,structures,g1205040101,2,451843869,0,0,451843869,visible
+U2026-03,prior receipts,g4206010102,7,-677781,0,0,-677781,visible
+U2026-03,treasury transfer,g5210010103,11,1233572462,241414512,0,1474986974,visible
+U2026-03,construction in progress,g1211010101,NA,NA,NA,NA,NA,not displayed
+U2026-03,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2026-03,internal transfer,g4308010118,8,-395797836,0,-91684000,-487481836,visible
+U2026-03,office buildings,g1205020101,2,4014363794,0,0,4014363794,visible
+U2026-03,other buildings,g1205030101,2,141850957,0,0,141850957,visible
+U2026-03,structures,g1205040101,2,451843869,0,0,451843869,visible
+U2026-04,prior receipts,g4206010102,7,-677781,0,0,-677781,visible
+U2026-04,treasury transfer,g5210010103,11,1474986974,167590028,0,1642577002,visible
+U2026-04,construction in progress,g1211010101,NA,NA,NA,NA,NA,not displayed
+U2026-04,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2026-04,internal transfer,g4308010118,8,-487481836,155076400,-311671816,-644077252,visible
+U2026-04,office buildings,g1205020101,2,4014363794,0,0,4014363794,visible
+U2026-04,other buildings,g1205030101,2,141850957,0,0,141850957,visible
+U2026-04,structures,g1205040101,2,451843869,0,0,451843869,visible
+U2026-05,prior receipts,g4206010102,6,-677781,0,-16500,-694281,visible
+U2026-05,treasury transfer,g5210010103,9,113436514,7074126,0,120510640,visible
+U2026-05,construction in progress,g1211010101,NA,NA,NA,NA,NA,not displayed
+U2026-05,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2026-05,internal transfer,g4308010118,6,-644077252,0,-23138722,-667215974,visible
+U2026-05,office buildings,g1205020101,2,1035000000,0,0,1035000000,visible
+U2026-05,other buildings,g1205030101,2,75117670,0,0,75117670,visible
+U2026-05,structures,g1205040101,2,64714694,0,0,64714694,visible
+U2026-06,prior receipts,g4206010102,7,-694281,0,0,-694281,visible
+U2026-06,treasury transfer,g5210010103,11,1817962027,172933946,0,1990895973,visible
+U2026-06,construction in progress,g1211010101,NA,NA,NA,NA,NA,not displayed
+U2026-06,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2026-06,internal transfer,g4308010118,8,-667215974,0,-15750000,-682965974,visible
+U2026-06,office buildings,g1205020101,2,4014363794,0,0,4014363794,visible
+U2026-06,other buildings,g1205030101,2,141850957,0,0,141850957,visible
+U2026-06,structures,g1205040101,2,451843869,0,0,451843869,visible
+U2026-07,prior receipts,g4206010102,7,-694281,0,0,-694281,visible
+U2026-07,treasury transfer,g5210010103,11,1990895973,196107387,0,2187003360,visible
+U2026-07,construction in progress,g1211010101,NA,NA,NA,NA,NA,not displayed
+U2026-07,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2026-07,internal transfer,g4308010118,8,-682965974,0,-1130600,-684096574,visible
+U2026-07,office buildings,g1205020101,2,4014363794,0,0,4014363794,visible
+U2026-07,other buildings,g1205030101,2,141850957,0,0,141850957,visible
+U2026-07,structures,g1205040101,2,451843869,0,0,451843869,visible
+U2026-08,prior receipts,g4206010102,7,-694281,0,0,-694281,visible
+U2026-08,treasury transfer,g5210010103,11,2187003360,164221975,0,2351225335,visible
+U2026-08,construction in progress,g1211010101,NA,NA,NA,NA,NA,not displayed
+U2026-08,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2026-08,internal transfer,g4308010118,8,-684096574,0,-764000,-684860574,visible
+U2026-08,office buildings,g1205020101,2,4014363794,0,0,4014363794,visible
+U2026-08,other buildings,g1205030101,2,141850957,0,0,141850957,visible
+U2026-08,structures,g1205040101,2,451843869,0,0,451843869,visible
+U2026-09,prior receipts,g4206010102,7,-694281,0,0,-694281,visible
+U2026-09,treasury transfer,g5210010103,11,2351225335,163737094,0,2514962429,visible
+U2026-09,construction in progress,g1211010101,NA,NA,NA,NA,NA,not displayed
+U2026-09,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2026-09,internal transfer,g4308010118,8,-684860574,0,-159604638,-844465212,visible
+U2026-09,office buildings,g1205020101,2,4014363794,0,0,4014363794,visible
+U2026-09,other buildings,g1205030101,2,141850957,0,0,141850957,visible
+U2026-09,structures,g1205040101,2,451843869,0,0,451843869,visible
+U2026-10,prior receipts,g4206010102,6,0,0,-1537202,-1537202,visible
+U2026-10,treasury transfer,g5210010103,9,0,182320952,0,182320952,visible
+U2026-10,construction in progress,g1211010101,NA,NA,NA,NA,NA,not displayed
+U2026-10,compensation,g5104030217,NA,NA,NA,NA,NA,not displayed
+U2026-10,internal transfer,g4308010118,7,0,0,-317427232,-317427232,visible
+U2026-10,office buildings,g1205020101,2,4014363794,0,0,4014363794,visible
+U2026-10,other buildings,g1205030101,2,141850957,0,0,141850957,visible
+U2026-10,structures,g1205040101,2,451843869,0,0,451843869,visible

@@ -1,0 +1,12 @@
+key,source,locator,rule,limit
+ceiling,scope,answer 1,An agency can handle additional construction compensation up to the stated contract ceiling.,A service amount screens possible scope. It does not establish eligibility.
+central,scope,answer 2,Above the ceiling the FAQ describes prior Budget Bureau review.,Contract terms and funding records remain necessary.
+date,order,PDF pages 5 and 7,The reproduced approval and recovery procedure specifies fiscal 2002 onward and a ceiling of fifty million baht.,Historical procedure. Later and case-specific directions may qualify it.
+evidence,order,PDF pages 7 and 8 items 1 and 2,The head of the agency reviews the papers. Use the signed contract for the calculation.,A draft cannot establish the final terms.
+funding,order,PDF pages 8 and 9 item 3,Distinguish own resources and transfers from a request for central funds. The central request calls for contract and payment detail.,No central funding request is assumed.
+recovery,order,PDF page 9 item 5,For a recovery the contracting agency checks the documents and calculates what to reclaim.,No reduction is attributed to this procedure.
+notice,order,PDF page 10 items 7 and 8,Other funds may be used. The text contains a reporting step within fifteen days for specified events.,A report to the Bureau need not be a line in the monthly approval index. No trigger date inferred.
+prior,chart,PDF page 83,General ledger code g4206010102 concerns earlier fiscal balances.,This line alone cannot determine the accounting route.
+central_gl,chart,PDF page 89,General ledger code g4307010108 records central budget transfers.,A monthly credit is an aggregate.
+intra,chart,PDF page 91,General ledger code g4308010118 records transfers within a department.,A change between opening and prior closing balances needs the underlying journals.
+cost,chart,PDF page 104,General ledger code g5104030217 records compensation under adjustable construction contracts.,Expense type only. No project key is implied.

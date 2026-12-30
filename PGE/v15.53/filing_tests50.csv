@@ -1,0 +1,24 @@
+test_key,project_id,evidence_key,test_description,outcome,missing_record
+check_sa_open,62087576777,sa_open,Can an annual amount identify the bidder?,A project minimum has no individual receipt reference.,Eight original quotations and linked successful receipts
+check_sa_end,62087576777,sa_end,Is a missing original price recoverable by subtraction?,The gap does not link a person to a quotation.,Full submission register and price evaluation
+check_sa_index,62087576777,sa_index,Do the two links represent separate project registers?,Both concern one annual account.,Scope definition and underlying project register
+check_sa_scope,62087576777,sa_scope,Does the aggregate identify a missing regional tender?,The totals give no project-level allocation.,Itemized crosswalk from the plan to each agreement
+check_sa_actual,62087576777,sa_actual,Can a subtotal and its component prices both be counted?,Count main rows once. Subitems describe their composition.,Regional schedule with project and contract references
+check_sa_precision,62087576777,sa_precision,Would keeping the printed decimals recover the missing offer?,The annual precision comparison is separate from the bid evidence.,Original price schedule for the project
+check_sa_month,62087576777,sa_month,Can a nearby September link fill this gap?,A different year is not a match.,September 2019 report with confirmed scope and project number
+check_sa_route,62087576777,sa_route,Does this establish a separate paper record?,The clause provides for another method.,Contract version and actual transmission history
+check_sa_circular,62087576777,sa_circular,Would no paper dispatch prove no agreement was recorded?,There was an electronic route.,"Original e-GP agreement file, version record and any transmission confirmation"
+check_sa_policy,62087576777,sa_policy,Does the contract file replace a complete bid file?,The agency lists the proposals separately.,Project file inventory and the offers as received
+check_ink_open,66037298094,ink_open,Does the minimum establish the filing sequence?,The count and price cannot identify the two quotations.,Both successful receipts and original quotations
+check_ink_end,66037298094,ink_end,Does an annual agreement row resolve the gap?,It relates to the selected agreement.,Both price proposals and their evaluation records
+check_ink_cells,66037298094,ink_cells,Would summing only numeric cells cover all e-bidding amounts?,Five text cells would be skipped.,Underlying line allocations and contract references
+check_ink_table,66037298094,ink_table,Do the multiline values reconcile to a published breakdown?,All four categories match table 3.,Transaction-level support for each line
+check_ink_formula,66037298094,ink_formula,Does F6 link directly to M86?,The amounts reconcile without an explicit cell reference.,Calculation source and method mapping used for the summary
+check_ink_split,66037298094,ink_split,Is a change to the toner price needed for a numerical fit?,The four summary counts and amounts can be reproduced without changing a price.,Original summary methodology and reconciliation
+check_ink_model,66037298094,ink_model,Is this a unique account of what happened?,It is unique only among tests moving at most two complete rows with prices fixed.,Documented mapping or source formulas explaining the allocations
+check_ink_market,66037298094,ink_market,Is the modeled e-bidding label confirmed?,The public project record says e-market.,Documented reason for the summary allocation
+check_ink_specific,66037298094,ink_specific,Is the modeled e-market label confirmed?,The public record supports the specific method.,Documented summary allocation and extract history
+check_ink_repeat,66037298094,ink_repeat,Can the second component be discarded because the response has one agreement?,Retain the source value and record the differing coverage.,Agreement or allocation evidence for the second component
+check_ink_pair,66037298094,ink_pair,Would keeping only one row per project preserve these values?,It would omit one documented amount.,Contract references and agreement-level mapping
+check_ink_difference,66037298094,ink_difference,"Can the annual comparison explain the 2,450 offer gap?",No bidder price follows from the category totals.,Original confirmed prices and the year-end calculation records
+check_ink_savings,66037298094,ink_savings,Can this cell be used as an independently reconciled saving?,Its displayed operands do not reproduce the stated saving.,Original savings calculation and any adjustments

@@ -1,0 +1,52 @@
+test,result,unit,description
+udon_before,4465575842,satang,September signed closing total
+udon_after,3106487249,satang,October signed opening total
+udon_drop,1359088593,satang,Difference in signed totals at fiscal change
+udon_wip,1359088593,satang,September construction in progress
+udon_residual,0,satang,Residual after removing the earlier construction line
+udon_rebound,3101397827,satang,Next annual change in signed totals only
+korat_debit,8503293,satang,Prior fiscal receipts debit
+korat_credit,17984686,satang,Prior fiscal receipts credit magnitude
+korat_offset,8503293,satang,Opposite side in the separate transfer line
+korat_distance,89390,satang,Contract difference less debit
+korat_count,24,months,Report matches the intended office
+korat_lines,3804,rows,Monthly general ledger observations
+korat_monthly,22,boundaries,Adjacent files in stated period
+korat_monthly_common,3487,line pairs,Common codes or unequal closing and opening values
+korat_monthly_changed,0,line pairs,Common codes or unequal closing and opening values
+korat_monthly_unequal,0,boundaries,At least one common value changes
+korat_annual,1,boundaries,Adjacent files in stated period
+korat_annual_common,147,line pairs,Common codes or unequal closing and opening values
+korat_annual_changed,92,line pairs,Common codes or unequal closing and opening values
+korat_annual_unequal,1,boundaries,At least one common value changes
+korat_excluded,0,boundaries,Adjacent files in stated period
+korat_cost_visible,0,months,Compensation line visible
+korat_cost_active,0,months,Compensation debit above zero
+korat_cost_total,unknown,satang,Visible debits only
+udon_count,54,months,Report matches the intended office
+udon_lines,6373,rows,Monthly general ledger observations
+udon_monthly,48,boundaries,Adjacent files in stated period
+udon_monthly_common,5527,line pairs,Common codes or unequal closing and opening values
+udon_monthly_changed,582,line pairs,Common codes or unequal closing and opening values
+udon_monthly_unequal,19,boundaries,At least one common value changes
+udon_annual,4,boundaries,Adjacent files in stated period
+udon_annual_common,322,line pairs,Common codes or unequal closing and opening values
+udon_annual_changed,146,line pairs,Common codes or unequal closing and opening values
+udon_annual_unequal,4,boundaries,At least one common value changes
+udon_excluded,2,boundaries,Adjacent files in stated period
+udon_cost_visible,5,months,Compensation line visible
+udon_cost_active,1,months,Compensation debit above zero
+udon_cost_total,17787744,satang,Visible debits only
+debit_equal,0,windows,Exact total among 300 contiguous windows
+debit_nearest,8503293,satang,Nearest total across all 300 windows
+debit_capable,128,windows,Total at least the contract difference
+signed_credit_equal,0,windows,Exact total among 300 contiguous windows
+signed_credit_nearest,8624648,satang,Nearest total across all 300 windows
+signed_credit_capable,161,windows,Total at least the contract difference
+net_equal,0,windows,Exact total among 300 contiguous windows
+net_nearest,8624648,satang,Nearest total across all 300 windows
+net_capable,158,windows,Total at least the contract difference
+switch_True,10,boundaries,One signed report total zero and the other nonzero
+switch_changes_True,10,boundaries,At least one common line changes
+switch_False,38,boundaries,One signed report total zero and the other nonzero
+switch_changes_False,9,boundaries,At least one common line changes

@@ -1,0 +1,9 @@
+id,source,branch,record_to_seek,scope,outcome
+62087576777,guide22,after_signing,Conversion certificate and contract addendum with Form 002,Guidance postdates case,Unverified in this project
+62087576777,guide23,after_signing,Amended contract and conversion certificate with Form 002,Guidance postdates case,Unverified in this project
+62087576777,example23,request_date,Dated request and disposition plus any field change log,Separate project in Saraburi,Request date precedes amendment date. Completion unknown.
+66037298094,guide22,after_signing,Compare signing and registration dates,Guide predates case,After-signing branch does not fit
+66037298094,guide23,before_signing,Winner decision date and conversion certificate with Form 002,Guidance postdates case,Registration predates award notice. Winner status then unknown.
+66037298094,example23,request_date,Dated request and disposition plus any field change log,Separate project in Saraburi,No inference about the toner filing
+62087576777,award62087576777,award_notice,Receipt linked to quotation and committee disposition,Notice uses earlier legal form,Filer unverified
+66037298094,award66037298094,award_notice,Receipt linked to quotation and committee disposition,Notice uses earlier legal form,Filer unverified

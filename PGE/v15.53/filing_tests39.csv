@@ -1,0 +1,14 @@
+test_key,project_id,evidence_key,test_description,outcome,missing_record
+check_forward,62087576777,forward,Does the link go beyond a similar trading name?,"Yes, it resolves to the later record",Official conversion record identifying both registrations
+check_reverse,62087576777,reverse,Do the profiles point to each other?,"Yes, in the indexed views",Reciprocal registry notes or a certified extract
+check_partnership,62087576777,partnership,Does the former record supply the later registration number?,No direct key in this response,Registry annotation naming the successor and effective date
+check_company,62087576777,company,Can equal business attributes verify a filing?,No filing reference in either response,Successful submission record linked to the original quotation
+check_duration,62087576777,duration,Does the signature alone settle the work period?,The terms give two starting points,"Signed terms, start instruction and any extension"
+check_span,62087576777,span,Did the later registration fall inside the recorded interval?,"Yes, inside a 93-day interval",Dated acceptance record and any signed amendment identifying both parties
+check_previous,66037298094,previous,Does the directory link the two legal forms?,"Yes, in the indexed view",Dated registration certificate or original registry note
+check_return,66037298094,return,Does the return link recover the earlier record?,"Yes, it resolves to the earlier registration",Original bidder details tied to each of the two quotations
+check_old,66037298094,old,Is paid-up capital available for the earlier record?,The field is empty,Dated records if capital is material to a comparison
+check_new,66037298094,new,Would the same comparison used for Sa Kaeo retain this pair?,"No, both values differ",Registry history and the evidence actually checked at filing
+check_samples,66037298094,samples,Can the dates order the conversion and the handover?,"No, the scheduled day is the same","Dated sample inventory, handover record and reference to each electronic filing"
+check_security,66037298094,security,Would every bidder produce a paper receipt at this step?,The requirement depends on the instrument,"Instrument type and its filing reference, plus a delivery receipt if applicable"
+check_signed,66037298094,signed,Can the later contract identify the unnamed submission?,The original link remains unverified,"Successful submission record, quotation and dated committee disposition"

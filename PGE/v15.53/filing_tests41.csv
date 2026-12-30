@@ -1,0 +1,16 @@
+test_key,project_id,evidence_key,test_description,outcome,missing_record
+check_sa_schedule,62087576777,sa_schedule,Is a date on a quotation enough to verify timely filing?,The schedule supplies a benchmark only.,System receipt time and final status for each quotation
+check_sa_opening,62087576777,sa_opening,Can the recipient count stand in for the bidder count?,The two counts differ.,Original submission register for Sa Kaeo
+check_sa_offers,62087576777,sa_offers,Can the award fill the gap?,The filing link remains unverified.,Each submitted quotation and its corresponding committee decision
+check_ink_schedule,66037298094,ink_schedule,Is a date on a quotation enough to verify timely filing?,The schedule supplies a benchmark only.,System receipt time and final status for each quotation
+check_ink_opening,66037298094,ink_opening,Can the recipient count stand in for the bidder count?,The two counts differ.,Original submission register for Toner
+check_ink_offers,66037298094,ink_offers,Can the award fill the gap?,The filing link remains unverified.,Each submitted quotation and its corresponding committee decision
+check_earlier,62087576777,earlier,Does a quotation number prove a completed bid?,A number alone lacks the completed status.,Contemporaneous confirmation and matching quotation
+check_receipt,62087576777,receipt,Does receipt establish an exact content match?,The two findings need separate evidence.,"Matching sent and received versions, or a verified comparison"
+check_archive,62087576777,archive,Can a later printout date stand in for the original receipt time?,A later rendering may have a different date.,Preserved receipt metadata tied to the original offer
+check_linkage,62087576777,linkage,Does a public award authorize publication of the linked working file?,Keep the file out of both site and paper.,Specific assessment of disclosure risk and authority for any wider release
+check_preview,66037298094,preview,Does a numbered printout establish receipt?,Printing is possible before confirmation.,Final submission record tied to the printed offer
+check_pending,66037298094,pending,Is a storage reference alone conclusive?,The pending example also carries one.,Final confirmation linked to the original quotation and receipt time
+check_clocks,66037298094,clocks,Is sender time sufficient to verify the deadline?,The tender specifies system time.,"Receiving system event, time basis and final status"
+check_technical,66037298094,technical,Does technical confirmation establish eligibility?,The evaluation needs separate evidence.,Assessment and reasons linked to each submission
+check_release,66037298094,release,Would a verified receipt automatically change disclosure status?,Review the combined data again before release.,New risk review and release decision covering the proposed fields

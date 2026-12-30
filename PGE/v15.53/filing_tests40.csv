@@ -1,0 +1,14 @@
+test_key,project_id,evidence_key,test_description,outcome,missing_record
+check_count,62087576777,count,Can the document list establish who filed?,No. It counts 24 more entries than the bidder total.,Successful submission reference for each of the eight bids
+check_rows,62087576777,rows,Do matching totals establish a complete set of quotations?,No. The offer table alone is short by one row.,The eight original quotations linked to successful submissions
+check_record,62087576777,record,Can the agreement supply the full evaluation?,The rule lists distinct records.,Project file index with original submissions and evaluation report
+check_rank,62087576777,rank,Could the seven offer rows be a single such ranking?,No. Seven exceeds the stated limit by four.,Full report and separate ranking under the tender criteria
+check_all,62087576777,all,Which report section can test the full count?,Item ข covers all bidders. Item ค describes a screened group.,All eight entries with quotation references and dated decisions
+check_citation,62087576777,citation,Does the printed reference locate the five items?,No. Clause 54 on page 18 addresses bidding time and submission.,The actual Sa Kaeo report and its attachments
+check_total,66037298094,total,Can all nine recipients be counted as bidders?,No. The opening summary distinguishes the two totals.,Submission status and original quotation for each bidder
+check_pair,66037298094,pair,Does the separate award row supply the second offer?,The offer table remains one row short.,Both submitted quotations and their committee outcomes
+check_handover,66037298094,handover,Would a sample receipt establish electronic filing time?,No. The scheduled dates are two days apart.,Item inventory and handover linked to a successful electronic submission
+check_review,66037298094,review,Is a delivery record enough to show the evaluation outcome?,The committee assessment is a separate step.,Dated sample assessment and reasons for the decision on each bid
+check_return,66037298094,return,Is there a possible check beyond paper delivery?,An electronic return could corroborate the instrument reference.,Instrument type and original reference with any matching return record
+check_printing,66037298094,printing,Can this release establish who signed the original review copies?,No. It describes a later change to clause 55(1).,Dated committee copies and any instructions used at the time
+check_access,66037298094,access,Does inability to print establish that no bid was submitted?,No. The audit records both bids despite the access problem.,"Successful submission entries, linked quotations and any contemporaneous access report"

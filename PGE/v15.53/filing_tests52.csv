@@ -1,0 +1,25 @@
+test_key,project_id,evidence_key,test_description,outcome,missing_record
+check_sa_open,62087576777,sa_open,Can the opening figure identify its submitter?,The summary cannot establish a filing link.,All 8 original quotations linked to successful receipts
+check_sa_end,62087576777,sa_end,Does the agreement fill the price record?,The count and gap remain open at submission level.,Original price register and evaluation by receipt
+check_ink_open,66037298094,ink_open,Can the opening figure identify its submitter?,The summary cannot establish a filing link.,All 2 original quotations linked to successful receipts
+check_ink_end,66037298094,ink_end,Does the agreement fill the price record?,The count and gap remain open at submission level.,Original price register and evaluation by receipt
+check_sa_scan,62087576777,sa_scan,Could an attachment or unused image in this file supply the missing text?,No such object was found in the downloaded copy.,Original distributed tender package and dated file inventory
+check_sa_terms,62087576777,sa_terms,Can a qualification amount be read as an offer?,It describes prior work and cannot replace an offer.,"Complete clause 7, qualification report and submitted prices"
+check_sa_branch,62087576777,sa_branch,Can this nearby clause 7 supply the housing conditions?,Its first share contradicts the visible housing term.,Project-specific payment annex and acceptance milestones
+check_sa_fence,62087576777,sa_fence,Is the number of instalments constant across these works?,Two files specify two payments and this file specifies five.,Signed housing schedule with payment conditions
+check_sa_join,62087576777,sa_join,Do the repeated headings restore the original words?,They identify where to check the package. They do not supply the missing sentences.,Original source document with page sequence and any amendments
+check_ink_archive,66037298094,ink_archive,Can a common title and archive heading identify the tender?,The notices and outcomes differ.,Original versioned invitation and filing register for each procedure
+check_ink_first,66037298094,ink_first,Can this invitation be combined with the later one?,Retain its date and outcome separately.,Submission packet for the specific invitation
+check_ink_cancel,66037298094,ink_cancel,Can the cancellation explain the target offer gap?,The notice concerns another invitation.,Target evaluation records and any case-specific decision
+check_ink_early,66037298094,ink_early,Can an older tender serve as the operative version?,Its section sequence differs.,Versioned terms and amendments for each invitation
+check_ink_next,66037298094,ink_next,Does an identical reference identify the procedure?,The invitations share figures but have different dates and conditions.,Dated notice attached to each price record
+check_ink_changes,66037298094,ink_changes,Does a stated comparison rule establish its application?,Actual evaluation requires the eligibility and decision records.,"Qualification evidence, classified bids and award reasons"
+check_ink_award,66037298094,ink_award,Can an award total identify individual product prices?,It covers the four items together.,Item-level accepted price schedule
+check_ink_record,66037298094,ink_record,Does the match link a 2023 submission?,It verifies fields for an earlier purchase only.,Target-specific offer-to-receipt linkage
+check_ink_rates,66037298094,ink_rates,Which figure reproduces the historical reference?,The first schedule matches the reference.,Original dated market quotations with individual unit rates
+check_ink_repeat,66037298094,ink_repeat,Could file count double the number of price observations?,"The listed quantities, date and amounts repeat.",Dated source quotations and version trail
+check_ink_target,66037298094,ink_target,Do matching product codes imply identical quantities?,Black drops by 300 boxes and each colour by 50.,Original target quotations showing all four quantities and unit prices
+check_ink_rule,66037298094,ink_rule,Can the terms assign the second price?,No individual ranking or receipt follows from the printed conditions.,"Successful submissions, qualification documents and evaluation by filing"
+check_ink_words,66037298094,ink_words,Is the wording difference the same as the offer gap?,The two differences concern separate records and have different values.,"Original market response, final calculation sheet and confirmed offers"
+check_ink_reprice,66037298094,ink_reprice,Which earlier schedule would reproduce the later reference?,The third matches by value. That does not show which evidence was used.,Contemporaneous quotations and reference approval
+check_ink_combinations,66037298094,ink_combinations,Does any combination recover a target offer?,No total in this restricted set equals either control. The nearest value occurs in three combinations.,Original units and adjustments linked to each accepted receipt
