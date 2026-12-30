@@ -1,0 +1,7 @@
+id,book_row,period,page,printed_row,reference_occurrences,schedule_signed,reading,filings,offer_names,selection_names,same_label,separate_prices,reference_link,detail_digest
+64067176772,65,2022-12,11,40,5,2022-12-29,standard,3,1,1,yes,not_visible,absent,287c6673931dc1a5c2125dc9984f797d67c6bd7032b730793477bf0bc97cc47c
+65117454179,73,2023-02,5,2,3,2023-02-07,standard,2,1,1,yes,not_visible,absent,c4811f78140aeff48299458c99588eefe5ebf60bcf98b0f2644ab290e55f4ec1
+65127363861,81,2023-03,5,1,4,2023-03-31,standard,3,1,1,yes,not_visible,absent,63d7392e980dc14bec82cfac53525d8c02c0a1871f212a224f6a567782012b1d
+66037298094,94,2023-06,4,2,3,2023-06-22,lower,2,1,1,yes,not_visible,absent,c9aa04e286e47ff1ef66e03a27acba072daffb1581dfc5b14433a0816eab8a36
+65087304870,96,2023-08,4,1,3,2023-08-09,lower,2,1,1,yes,not_visible,absent,c28a2fce418a506bce47e3c566d32ef809cf5023f437e3986d340976e3f29faa
+65087591309,97,2023-09,7,1,3,2023-09-21,standard,3,1,1,yes,not_visible,absent,55a0950b21f94e7b2f5da3cfc5fa0a23e2655f840e74fd498b1bdd2f05665296

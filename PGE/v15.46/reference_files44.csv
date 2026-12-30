@@ -1,0 +1,91 @@
+key,locator,meaning,coverage,source_mode,checked,sha256
+2561-part1,https://data.go.th/dataset/63f8f18a-1393-4f85-8289-9ddf29d3bd62/resource/fc1e2e63-db02-4b34-90aa-462d5fea9a90/download/2561-cgd-contract-1.csv,first CSV only,546068,retrieved,2026-12-30,b5e831a35b4dbb58b217ea9e6470ae21cd78e2cb099cf096d19c78b7cdd4260b
+2562-part1,https://data.go.th/dataset/cdb8156b-4348-420f-b372-3467edb11520/resource/5aa78e7b-49b7-4dd0-983e-8c0d3255f5c5/download/2562-cgd-contract-1.csv,first CSV only,516118,retained,2026-12-30,0a933e59104640d80e22b59b1a9194e233efcd6daa52e2433f8e3d4901235d2e
+2563-part1,https://data.go.th/dataset/299391fb-9e4a-4de1-a130-83d81724c2b0/resource/77ee205a-bc72-469f-8e53-74052b7897b7/download/2563-cgd-contract-1.csv,first CSV only,517244,retained,2026-12-30,8899f170f69b5b48a2bb6b5754c7ce2acf29dfd5d1f670bb2573599f983c07c9
+2564-part1,https://data.go.th/dataset/c9ff64b4-c021-43a9-aeac-e930e72dc4d3/resource/dfe005a1-7b6f-4047-a377-e53042eecdab/download/2564-cgd-contract-1.csv,first CSV only,519158,retrieved,2026-12-30,7bad2df0755bb8f7eac0e7429283313fa1963c52cea50571c0395c289e3a524a
+2565-part1,https://data.go.th/dataset/d08ecfff-5073-4461-bf74-48fcf4d1c601/resource/a04cdeac-8566-4d29-a452-733ec7d8bc98/download/2565-cgd-contract-1.csv,first CSV only,516569,retrieved,2026-12-30,fa340e354bd52f96cb550482c92e2079ed378b5987866ab405e053dff67929df
+2566-part1,https://data.go.th/dataset/3a441174-0645-4a74-af79-695a5b076a09/resource/0adf0fe6-428a-43fb-8b64-ea9c03dd8742/download/2566-cgd-contract-1.csv,first CSV only,511947,retained,2026-12-30,5020765615f69f20dffe7023d29ed11288efe5dab3d8db2e7709518c4fb11c36
+phimai,https://api-govspending.data.go.th/api/get/egp/project_detail?project_id=61067298418&year=2561,comparison,1,retrieved,2026-12-30,c6751f239b27952d562dfbb89dafeebdf7d61208b6f164622980b53675d85383
+C02,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,0943d17baab65613edc7c711b06ab0ea66cc96bfb344d6a317dfbb62e8507fb5
+C03,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,9e929d0ecff6c13baae2a31bb3b07815909c59fc2e35f2f4169657141c146409
+C04,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,bfbcfcd5a745a2c28b376ed892fc2b785ff2cc5cc571a08913c7fee094997969
+C05,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,40a9236bef097c07046524a05b9906ffb5b07b3a0b3c374184420f3b78e412fb
+C06,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,b72fa8ede2956b0e73989c4ed869793cc81eeeaddf0532d36756786763d92156
+C07,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,5a9d15c7e201cdfba36064551d1ec5bb82e1bfcf52f983565e3feb004aca87f6
+C08,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,715e1ae287e981b525fa9e4ced05f80769ced2378e467453499adbf1bec8e31a
+C09,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,e213f7c136d1b6deb892fc5ca139ba36c6b02699bfb066448c89f70e0bf8df9a
+C11,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,c9859f041682a03bf1e4fcdb78e3f6b5cda84a6e061750e32893444334d9b182
+C12,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,e6f76ca16428c922fc857f158035089eb890b1786505ca6cd7beaa324d2942ab
+C13,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,d5fbfa9c42781533f82d5274c6f3b5357613b97f254e032bd378f8de73da259c
+C14,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,ca8bcc0cb710bb3fea03b1b2b9269b669625c8a0f9d42fb103afb5292cd48a5f
+C15,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,973ea4d062e069b0d5ed7fb7b21cf65d4ee4288c2fa1a1eecae04e628820f7ed
+C16,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,819f48c574d015ae9406db1aee882887cf248033f2d6789cb590b955aefac2e3
+C17,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,23d8f6287a9507d1659a166a134ec62542c12856c826be61b0c4e5f02ef16df2
+C18,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,0ccb257d731706180db836e09076aa2ecd54daba1c4efa6c5a8b4202c73fdf50
+C19,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,438223338b23e46100e1818d3dd3467415edefc62a8a46afa6281a2529f18313
+C20,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,e9717aa775f9b80feeed91929dbae0e3ac3b40ead77e126c71408a069f084a2f
+C21,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,09eaae677272716a3e6fca10d261488e87b4637275874d1e8be277ec1e742cdb
+C22,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,8f57191cfc59f2419a2b98a1a1e5e053b126f8e3b5d7727828efa7c8099499db
+C23,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,f02b1103e7611ec326afb4dd2f68580b2673ec60a7d670157f6c6682e5624a29
+C24,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,b7b1ed2ed0c682bf34ee8db967bd883f09509ebf920fbe2717bada12a782bdb1
+C25,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,8ccb62f4797f3b0171cc511423dc18ac0f1ce535ab1700b6b5f82dc581a7dd31
+C26,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,109aea2ba44820fa7858bd7b243b9c3ac982e4d1c5baddf3c578604ea39b8826
+C27,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,304889b410909feb101cd191a1da0e16cac9060470b2a9d465bf86857969cd7f
+C28,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,a2dc87249cf2a90a11b13bb5e159fda077e081062299decfc669c9b8e060cd5b
+C29,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,52a3ce7949f78fd63e13e9aa079e780fbc532e85e54cd08e768691e83373c982
+C30,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,5bc882e43644732f9385cc44a80a0a3131303c35ecc5e89f2b7201a859a2585d
+C31,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,94249fcab9497b7a571aacf544164a3bb8417046818bffe8f8706d84477d420d
+C32,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,af20921afaf797b3fe4c59e6aaf345d304a094eeecf5287bba133549e69b4b62
+C33,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,d38ce1e4024a4d41af3af23861edbea137b2b1622ecd1ba5ccd80ba145b9e656
+C34,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,d2aafaa88765eee239f571881fcde7dc9e0d532a4881045107b57ae2dfe508fb
+C35,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,f2a52391f404d7948ad0a4450fd2e4416afb2d3354c6c9067acb1e891eeab95b
+C36,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,e0968c74e99acddbd4af9aeaa98c882118414415caddd293fbda648a7dd3e0f5
+C37,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,9427e90929e36e9f26427eee9e207fd95190d831058e30e21b6ff0da1ede99e7
+C38,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,37c90abd81fbd37f34ed1088ea15823c7152a03622ae0d60c96f6922aee8ee8f
+C39,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,8489940a4b9d13de6f85465c1c4dab7f45a3b7ea0d687aa8901a77c7679c3be6
+C40,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,9425d060d4c9b2e4f3091a3bcdcec68d8f28844e6381d8971625104b773a6286
+C41,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,99c9c2cdbb364c4c1e60c6bd7190ba823563c14f43fe15380139598f3bb26dd4
+C42,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,fee6f4565ee479aff9a04739b83ae9d2cb7c1baa02f23fbcea52ddc7b802b2f0
+C43,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,7410c959f23331a6dcc2b127edd566a60b2129847ff1247174fd186711407f08
+C44,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,a8bd81684846070d14c50032ed16cf85dccd5062acb5d103b810178f0592771e
+C46,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,e145b0900949c29a5dac6f7af2e43bf13d2c7959e77a5283196bcd0489783b99
+C47,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,4f0fc738af1710e4044d30c2d2ade1cc15f9fb07c84a226fafd3c7058a9fcb1a
+C48,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,62b3e957e4c0c260b2c5d359afe3e3e9073b8b4d80a649fdfb4684b0c336e02d
+C49,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,46af3ac3da77e1f09fb3f685021b4f8794f29601a4c57059c7a71948ea28ba95
+C50,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,39680930f9e5b4f390e5289a2cbd14b8da71db1dc0cbde02b9c6e284a0f2304a
+C51,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,19f347065fbca05207618e2a524a009cc83efcaa47ad94ef6b7100960c00022f
+C52,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,eb8452a0749e4468c1251c6c63cb87390012e06b75af47dad43a5d9d3f5deca1
+C53,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,8fb6920e905a43a32cfb0a14d125af02d0c7a3f094ce86288ed6c079560e8b2c
+C54,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,793e0a934e0837faa721f1e91ea2d0a6733f73e4c3446bf631f96f27c9b75515
+C55,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,d8b64e56d8c0b47be29f107cd746d3b63102978c9873626557679ebd32781ff6
+C56,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,c1d505fb2d831e562f3ff8ef54da3893438e1b363b5a7af94e657c888050b6a6
+C57,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,b04fa117a63154e7dce8ae25a1cdfc07fa9b83896857cf20cc0338328dc5eab2
+C58,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,acedebf468be2b61fadb5877674c663921d759e3729144e6f2b3ad257d300534
+C59,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,4975a20ae511e6a637cea7dbaad748a771b0b6bff87a98acf035b1cb0afb6249
+C60,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,325799236e15ecff9d625a66c529d044e20d9302966aac9095244047568c4c1b
+C61,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,8694fe72a47fd885d8efdcca0c3c783d279821e2af6259d7ac35ff7cf6642b02
+C62,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,f063a485d372a7b598a7f43995575af9abbf09e859063191f470bb41321b7250
+C63,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,e10ed85d595c73b2044286fd8a10784eb905884218e6c400eb11d56d3312aae3
+C64,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,4c699f8b9c57e7a234c45643326f4236225dd3e72fdbc38562f1b8a0340a4097
+C65,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,c5ef221ed5010a5323757e1626e1de8076ee96b200c983dacd11296d7bedc1c5
+C66,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,345a6f23b2278bdcb7a8bf44285daddbf97ae8233f85d3cdfe1a265cd190ac80
+C67,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,39009879618def168ee3a2521a4ccf46ad01dcb990e77c1444519db760f7ad96
+C68,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,8f89730a41c67d9c9c2fb102221c1129798e5664ecc767038a9ca4acbe3bf53c
+C69,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,1c162cc03e28b82f07cc51b30ce69b2006e6b16639a16716dabcaa9b0a33487f
+C70,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,edeeab69c9d31f30dc6c8891f1263a35f056574d058f5362a8c6d6c6497740dc
+C71,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,6f90e1791ca0fe87687c1ad048849503354704ee733719a56effc97f07a368f6
+C72,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,f48ad1bd50df7d2a2c8e4e79b971da3cdc9ecc0fd137439a58928199d6ffa5bf
+C73,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,dc51531e12286fe4311e18a51a6fea98b4dcc37f869db260c1a424eb1fab5d3d
+C74,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,63658b4e1562928e99194c04d030f1fe65ccc74312d34203eec3cf10dcd60601
+C75,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,639b5bbf9d1a8f8e9abb4127b4bca993a5185490799b9dcd4a8a62af3a1dc21e
+C76,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,128a5e6029f956719fd93520e8356295d6a818964e2fc876970166d5318179fa
+C77,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,bb70e9680c954eeea44b073aa21a5cd6a8fdf60457eed64bd04ff616269a1994
+C78,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,557d4db769f8cf6db7f1012b429c61705168add2cee7df6602ac034e20e5508c
+C79,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,0a38408c640f0f7cfd527908aacb414c83f26c972b289a9e18dfcb80d0087599
+C80,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,bad4b994f85da49c5fa4919194368dc0bf9abea9be512ee8db1ecdd253f6a6ba
+C81,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,710e93ea618f1857445b95643f092e96b3d87118c42a656646abc658f60f719f
+C82,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,93cb3b6696ddc38f7bb5f12e3449ef798f28018e74902c0d58dc1e48510466a9
+C83,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,ee3d211de7f931845ef9caca2b55960dd6aa11915a9a65377bedc62dfc153297
+C84,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,a863d8944face1dd542e5fb61abcdc35e18b90f149adb634532dc7db83ed2a19
+C85,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,bffae8f6276f93bca179bea78c88e6418d214f1ee466962be7ae0349d3494809
+C86,https://govspending.data.go.th/,project detail for linkage42 code,1,rechecked,2026-12-30,2dde41ad02931ecdc66b030d8c3e96965b5999b95b95bcc298248ee466d9f94b
