@@ -1,0 +1,6 @@
+sample,compared,observed,known_difference,missing,unresolved_differences,low,high
+all,78,29,24,49,3,21,27
+literal,50,19,15,31,2,13,17
+different,28,10,9,18,1,8,10
+without_previous,76,28,23,48,3,20,26
+primary,70,24,20,46,3,17,23
