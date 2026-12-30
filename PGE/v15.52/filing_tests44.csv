@@ -1,0 +1,18 @@
+test_key,project_id,evidence_key,test_description,outcome,missing_record
+check_sa_count,62087576777,sa_count,Which count should the notice register cover?,Check 8 bidder entries and account for any duplicate or revised notices.,Original register and dated copies for each bidder
+check_sa_lists,62087576777,sa_lists,Does a blank display show that the agency excluded a bidder?,No exclusion is established.,"Original lists, historical display data and decision for the corresponding bid"
+check_sa_total,62087576777,sa_total,Does a lowest price alone establish the decision?,A reasoned selection record is still needed.,"Committee decision, original quotation and any clarification"
+check_ink_count,66037298094,ink_count,Which count should the notice register cover?,Check 2 bidder entries and account for any duplicate or revised notices.,Original register and dated copies for each bidder
+check_ink_lists,66037298094,ink_lists,Does a blank display show that the agency excluded a bidder?,No exclusion is established.,"Original lists, historical display data and decision for the corresponding bid"
+check_ink_total,66037298094,ink_total,Does a lowest price alone establish the decision?,A reasoned selection record is still needed.,"Committee decision, original quotation and any clarification"
+check_sa_day,62087576777,sa_day,Is the award date a receipt date?,It dates the award document.,Outgoing notice register and delivery record
+check_sa_post,62087576777,sa_post,Does the later listing prove that a bidder was notified late?,It establishes no delivery time.,e-GP award publication record and notice history
+check_sa_reason,62087576777,sa_reason,Does losing the award establish failure at review?,The manual allows a qualified bidder to lose on price.,Individual result and reasons for each nonselection
+check_sa_print,62087576777,sa_print,Does a printable notice prove that it was sent?,The steps separate printing from signing and registration.,Signed copy and dispatch history for each notice
+check_sa_number,62087576777,sa_number,Could notices with the same date concern different bids?,Yes. The example assigns distinct numbers on the same date.,Project and notice register linked to the evaluated submissions
+check_ink_dates,66037298094,ink_dates,Which record dates the start of each procedure?,Keep draft publication and formal invitation separate.,Dated e-GP publication history for both stages
+check_ink_terms,66037298094,ink_terms,Does a later invitation alone determine which tender form was used?,The earlier draft matters for the tender form.,Original draft publication record and tender version
+check_ink_rule,66037298094,ink_rule,Must the invitation and result forms come from the same version?,The two circulars describe different triggering events.,Official invitation event and version of each notice actually used
+check_ink_sets,66037298094,ink_sets,Can a single award announcement account for both notices?,The public award cannot establish individual notification.,"Two bidder notices, committee explanations and upload records"
+check_ink_rank,66037298094,ink_rank,Can a price rank identify an unnamed filing by row position?,Rank and filing order describe different events.,Completed rank forms linked to confirmed quotations and successful receipts
+check_ink_outcome,66037298094,ink_outcome,Would every bidder necessarily have a failure explanation?,The failure form is conditional.,Individual outcomes and any recorded grounds for exclusion

@@ -1,0 +1,35 @@
+key,tested,result,unit,interpretation
+works_within,172,167,fiscal entries,Classified by service row count and value only
+works_above,172,4,fiscal entries,Classified by service row count and value only
+works_multiple,172,1,fiscal entries,Classified by service row count and value only
+works_unknown,172,0,fiscal entries,Classified by service row count and value only
+register_retained,87,86,fiscal entries,Single rows within threshold
+register_other,84,81,fiscal entries,Single rows within threshold
+works_unique,172,172,projects,Do not sum repeated fiscal entries
+margin_61077369414,1,4011867000,satang,Threshold minus service amount
+margin_63107292670,1,3583450035,satang,Threshold minus service amount
+old_peak,12,1677100,satang,Largest single month in the selected old balance account
+old_total,12,8836860,satang,Total credit over fiscal year
+old_unallocated,12,244177,satang,Arithmetic remainder if entire difference used this account
+old_august,11,8368606,satang,Credits through August
+old_windows,78,1,windows,Contiguous month sums at least the difference
+old_equal,78,0,windows,Contiguous month sums equal to the difference
+old_november,1,1130100,satang,November old balance credit
+fine_november,1,32324820,satang,Other fines are a distinct account
+expense_visible,12,5,months,No value imputed for an absent line
+expense_once,5,17787744,satang,Total of displayed debits only
+expense_quiet,5,4,months,Both flows displayed at zero
+expense_naive,5,88938720,satang,Erroneous result from summing monthly balances
+central_peak,11,9844520,satang,Credit volume in the largest displayed month
+may_central,1,100000,satang,Displayed office credit
+excess_central,1,-17687744,satang,Credit less office compensation debit
+may_internal,1,29376744,satang,Displayed office credit
+excess_internal,1,11589000,satang,Credit less office compensation debit
+may_suppliers,1,29306294,satang,Displayed office credit
+excess_suppliers,1,11518550,satang,Credit less office compensation debit
+breaks_internal,11,3,boundaries,Changes across monthly snapshots
+net_internal,11,-8000000,satang,Signed net of changes across adjacent snapshots
+breaks_expense,4,0,boundaries,Changes across monthly snapshots
+net_expense,4,0,satang,Signed net of changes across adjacent snapshots
+breaks_old,11,0,boundaries,Changes across monthly snapshots
+net_old,11,0,satang,Signed net of changes across adjacent snapshots

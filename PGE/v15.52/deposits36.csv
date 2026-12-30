@@ -1,0 +1,13 @@
+item,first_line,next_line,first_satang,next_satang,first_minus_next_satang,scope
+local_collection,1,1,252511917111,252501667647,10249464,department
+stamp,2,10,158622325118,158622325118,0,department
+public_media_income,3,8,25218479593,25218479593,0,department
+public_media_cost,4,9,4609530620,4609530620,0,department
+local_distribution,5,3,1387975590,209106920,1178868670,department
+training,6,6,494478500,494478500,0,department
+excise_deposit,8,7,5174098565,5035303440,138795125,department
+examination,9,4,116244000,116244000,0,department
+older_persons,10,5,34150372877,34150372877,0,department
+rewards,11,2,4113006189,4113006189,0,department
+tax_refunds,12,11,2743295431,2743295431,0,department
+printed_total,13,12,489141723548,487813810335,1327913213,department

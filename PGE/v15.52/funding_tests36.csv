@@ -1,0 +1,8 @@
+key,project_id,scope,left_satang,right_satang,difference_satang,limitation
+finance61,61077369414,ministry,32844040000,32844040000,0,Three other offices in the transfer list. No project posting.
+deposit_sum,61077369414,department,489141723594,489141723548,46,Published numeric components only. Research line is a dash for this year.
+same_date,61077369414,different_units_of_observation,10249464,8592683,1656781,Do not offset a department balance against a contract difference.
+investment,63107292670,draft_and_annual,971960000,631290000,340670000,Assumes the other three draft lines and scope stayed fixed.
+full_draft,63107292670,conditional_net_plan,1703340000,340670000,1362670000,Assumes the entire proposed item transferred without replacement.
+service_gap,63107292670,agreement_vs_plan,1416549965,1362670000,53879965,"No item-level proof of financing, reinstatement or a second amendment."
+named_change,63107292670,plan_vs_print,1362670000,1359088593,3581407,Compare the reduction named in the Excise carryover report.

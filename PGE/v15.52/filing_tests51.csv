@@ -1,0 +1,17 @@
+test_key,project_id,evidence_key,test_description,outcome,missing_record
+check_sa_open,62087576777,sa_open,Does the total identify the filing that set the minimum?,No price-to-receipt link is visible.,All 8 original quotations and their successful submission references
+check_sa_end,62087576777,sa_end,Does one fewer visible price establish what was submitted?,A missing link leaves the identity and original price unverified.,Original opening entries that join each successful receipt to a price
+check_ink_open,66037298094,ink_open,Does the total identify the filing that set the minimum?,No price-to-receipt link is visible.,All 2 original quotations and their successful submission references
+check_ink_end,66037298094,ink_end,Does one fewer visible price establish what was submitted?,A missing link leaves the identity and original price unverified.,Original opening entries that join each successful receipt to a price
+check_sa_security,62087576777,sa_security,Does the contract security reproduce the gap?,"The two values differ, and security belongs to a later stage.","Signed agreement, actual security instrument and original offer records"
+check_sa_split,62087576777,sa_split,Can a payment share recover the first offer?,A share based on the agreement gives no independent bid information.,"Signed payment annex, inspections and vouchers linked to this project"
+check_sa_break,62087576777,sa_break,Can the second instalment conditions be read from these pages?,The remaining percentage alone cannot recover a milestone or a due date.,"Complete tender as issued, amendments and the signed payment schedule"
+check_sa_news,62087576777,sa_news,Does this response supply a project document?,Only a heading and placeholder are visible in the main block.,Historical procurement file index and complete signed package
+check_sa_trial,62087576777,sa_trial,Does this response supply a project document?,Only a heading and placeholder are visible in the main block.,Regional period reports and project ledger with source vouchers
+check_ink_basket,66037298094,ink_basket,Does the reference represent the opening minimum?,"The reference is 17,450 above the opening minimum.",Original offer schedule for each bidder and the four line prices
+check_ink_reading,66037298094,ink_reading,Would the alternate reading affect a comparison?,"The yellow words exceed the digits by 326,750. Both readings remain distinct.",Original survey quotations and the approved calculation sheet
+check_ink_mix,66037298094,ink_mix,Does the difference require a price cut?,The quantity change alone reproduces the comparison.,Dated line prices underlying the later first quote
+check_ink_nine,66037298094,ink_nine,Does the third schedule reproduce the second later quote?,The calculated total exceeds it by 500.,"Separate quotations with quantity, tax and rounding details"
+check_ink_joint,66037298094,ink_joint,Could any later quote recover either earlier price on this basis?,No pair passes the stated test. This is a limitation of the assumption.,"Original item prices, taxes, adjustments and accepted electronic offers for the earlier purchase"
+check_ink_scope,66037298094,ink_scope,Is the entire later reference comparable?,It covers a second group as well.,Separate schedules for the two groups
+check_ink_award,66037298094,ink_award,Can the later award supply prices for the four earlier items?,A combined award leaves both the price allocation and the earlier receipts unresolved.,Itemised award annex and the two earlier submission records

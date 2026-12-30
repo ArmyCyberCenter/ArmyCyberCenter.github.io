@@ -1,0 +1,19 @@
+test_key,project_id,evidence_key,test_description,outcome,missing_record
+check_sa_schedule,62087576777,sa_schedule,Is a date on a quotation enough to verify timely filing?,The schedule supplies a benchmark only.,System receipt time and final status for each quotation
+check_sa_opening,62087576777,sa_opening,Can the recipient count stand in for the bidder count?,The two counts differ.,Original submission register for Sa Kaeo
+check_sa_offers,62087576777,sa_offers,Can the award fill the gap?,The filing link remains unverified.,Each submitted quotation and its corresponding committee decision
+check_sa_limit,62087576777,sa_limit,Does a missing quotation attachment establish withdrawal?,The form can exist independently of attachments.,Original electronic quotation and event history
+check_sa_low,62087576777,sa_low,Does a price match identify who filed?,The same amount can appear at several stages.,Individual prices linked to confirmed receipts
+check_sa_budget,62087576777,sa_budget,Do the visible figures show an over-budget price?,All displayed offers and the award are below the published budget.,"Approved spending limit, original evaluation and any negotiation record"
+check_ink_schedule,66037298094,ink_schedule,Is a date on a quotation enough to verify timely filing?,The schedule supplies a benchmark only.,System receipt time and final status for each quotation
+check_ink_opening,66037298094,ink_opening,Can the recipient count stand in for the bidder count?,The two counts differ.,Original submission register for Toner
+check_ink_offers,66037298094,ink_offers,Can the award fill the gap?,The filing link remains unverified.,Each submitted quotation and its corresponding committee decision
+check_ink_limit,66037298094,ink_limit,Does a missing quotation attachment establish withdrawal?,The form can exist independently of attachments.,Original electronic quotation and event history
+check_ink_low,66037298094,ink_low,Does a price match identify who filed?,The same amount can appear at several stages.,Individual prices linked to confirmed receipts
+check_ink_budget,66037298094,ink_budget,Do the visible figures show an over-budget price?,All displayed offers and the award are below the published budget.,"Approved spending limit, original evaluation and any negotiation record"
+check_sa_round,62087576777,sa_round,Does a later price document increase the original bidder count?,First establish its round and link it to the initial offer.,"Dated invitation, eligible list and responses for each round"
+check_ink_round,66037298094,ink_round,Does a later price document increase the original bidder count?,First establish its round and link it to the initial offer.,"Dated invitation, eligible list and responses for each round"
+check_delay,66037298094,delay,Does an upload failure prove an extended deadline?,A failure report alone cannot establish a change.,Applicable postponement notice and revised deadline
+check_edit,66037298094,edit,Does a later label establish that the supplier edited the confirmed bid?,The prompt gives no evidence of a particular edit.,Original confirmed version and dated change log showing the fields affected
+check_works,62087576777,works,Can a cost schedule supply the missing quotation?,Its total could differ from the confirmed figure.,Original quotation and contemporaneous bill of quantities for each bidder
+check_alignment,62087576777,alignment,Does a matching contract schedule establish the amount at opening?,The schedule may have changed before or after signature.,Dated schedule versions and any reconciliation decision

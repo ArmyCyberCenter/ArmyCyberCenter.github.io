@@ -1,0 +1,13 @@
+test_key,project_id,evidence_key,test_description,outcome,missing_record
+check_draft,62087576777,draft,Does a numbered quotation establish completion?,Confirmation still required in the example,Successful submission record and original quotation
+check_price,62087576777,price,Can the agreed amount fill a missing offer?,Separate price fields,"Case review export with offer time, quotation and agreed price"
+check_order,62087576777,order,Is row position stable across the two views?,Two positions change,Case cross-reference from successful submission to review row
+check_crossref,62087576777,crossref,Can registration dates establish a particular predecessor?,Reciprocal entries unverified,Both registry annotations and any contract amendment
+check_certificate,62087576777,certificate,Does the sample identify the actual predecessor?,Example only,Case certificate retaining the predecessor note
+check_approval,66037298094,approval,Did approval precede filing?,"Yes, by eight days",Selection decision and successful submission record
+check_conversion,66037298094,conversion,Does the disclosure link the two names?,"Yes, at issuer level only","Registry certificate, project change history and original quotations"
+check_notice,66037298094,notice,Does the award label identify which receipt was accepted?,Unverified,Dated committee decision linked to the quotation and receipt
+check_agreement,66037298094,agreement,Does the later name establish a change to a particular bid?,Unverified,Before and after records for any project edit
+check_exclude,66037298094,exclude,Is the described December contract a match?,Excluded on date and amount,Original June agreement and corresponding submission
+check_request,66037298094,request,Is this a supplier submission receipt?,Agency correction request,Project-specific request and supporting certificate
+check_status,66037298094,status,Does approval to send establish a completed change?,Separate stages,"Request disposition, affected fields and dated change log"

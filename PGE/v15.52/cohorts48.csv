@@ -1,0 +1,13 @@
+population,route,tested,comparable,same,different,missing,empty,zero,different_scope,print_tests,print_equal
+all,summary,274,268,268,0,4,0,2,0,16,14
+all,line,274,256,256,0,0,15,0,3,15,13
+single,summary,270,265,265,0,3,0,2,0,15,13
+single,line,270,256,256,0,0,14,0,0,15,13
+multiple,summary,4,3,3,0,1,0,0,0,1,1
+multiple,line,4,0,0,0,0,1,0,3,0,0
+works,summary,88,88,88,0,0,0,0,0,5,3
+works,line,88,83,83,0,0,4,0,1,4,2
+other,summary,186,180,180,0,4,0,2,0,11,11
+other,line,186,173,173,0,0,11,0,2,11,11
+printed,summary,16,16,16,0,0,0,0,0,16,14
+printed,line,16,15,15,0,0,0,0,1,15,13
