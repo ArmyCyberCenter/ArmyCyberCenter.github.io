@@ -1,0 +1,29 @@
+source,url,sha256,locator,records,retained
+2563-1,https://data.go.th/dataset/299391fb-9e4a-4de1-a130-83d81724c2b0/resource/77ee205a-bc72-469f-8e53-74052b7897b7/download/2563-cgd-contract-1.csv,8899f170f69b5b48a2bb6b5754c7ce2acf29dfd5d1f670bb2573599f983c07c9,CGD,517244,1
+2563-2,https://data.go.th/dataset/299391fb-9e4a-4de1-a130-83d81724c2b0/resource/5b312026-8628-47f6-b7aa-5589f77ddf81/download/2563-cgd-contract-2.csv,01a1debb4c2e5d29eebd20211465987f9ae592a7933baaf89dd7c8f6dfce258e,CGD,505521,7
+2563-3,https://data.go.th/dataset/299391fb-9e4a-4de1-a130-83d81724c2b0/resource/ab5d301d-a8a7-40f4-a07e-722f05ae5a28/download/2563-cgd-contract-3.csv,45c2676929d68731fcaeeb5b75a8e1164858f5fb008f741d49164768732d173b,CGD,503597,2
+2563-4,https://data.go.th/dataset/299391fb-9e4a-4de1-a130-83d81724c2b0/resource/6ddbf3b7-2ed0-48d7-aa98-74765b91a59e/download/2563-cgd-contract-4.csv,3a32b17d38b97c74fa3aba19840899bc0123339e090aafd68b7cbdb855d30090,CGD,502809,9
+2563-5,https://data.go.th/dataset/299391fb-9e4a-4de1-a130-83d81724c2b0/resource/8b679893-7634-4318-8469-79581a6c38c8/download/2563-cgd-contract-5.csv,84e2fa6ce97542696f447c75f7a3422cf74a421b5b3bc9168b96f2a387bf4ee1,CGD,502254,2
+2563-6,https://data.go.th/dataset/299391fb-9e4a-4de1-a130-83d81724c2b0/resource/d1455f55-4f01-4a93-af51-dfa4544ec74f/download/2563-cgd-contract-6.csv,c03782d8d3cf5b3077a0ea3b5caa5895c8c76c101ded86eb8ed94f6cde2b5091,CGD,501703,6
+2563-7,https://data.go.th/dataset/299391fb-9e4a-4de1-a130-83d81724c2b0/resource/6d9defa8-c32d-4d51-99e1-e0232f8e59ab/download/2563-cgd-contract-7.csv,9abc654fa6b49961e736f0e7fc5e5c5832081952c8b864121cb772e593f4dfe9,CGD,501334,2
+2563-8,https://data.go.th/dataset/299391fb-9e4a-4de1-a130-83d81724c2b0/resource/1abcb819-db49-4393-afd4-525a65d26564/download/2563-cgd-contract-8.csv,2770410755459cc8815805a43d7fd2c142852cad77610a796e9998f8e87d0989,CGD,501029,0
+2563-9,https://data.go.th/dataset/299391fb-9e4a-4de1-a130-83d81724c2b0/resource/e569629d-dfa4-4e46-8dd5-a2f6d4bd9122/download/2563-cgd-contract-9.csv,02aabfa4b83ff264e6baa470691e0411bf4e9a83cecf2ce3606b221dd0feb6c3,CGD,500690,1
+2563-10,https://data.go.th/dataset/299391fb-9e4a-4de1-a130-83d81724c2b0/resource/008aae4d-c7b5-4fa2-a9f6-a40854a8e1df/download/2563-cgd-contract-10.csv,f0d0cf82294f0a9c4e1c49b3dc96497881e9e51050cf04af24f90858302af21e,CGD,411505,0
+62087426399-0.html,https://admin-procurement.actai.co/project/62087426399/document,8364e5a3d37b4b9fc1aba4b6474a4f47f0abed7c81b1d4a401fe90cbe3fb02c4,ACT award,,
+62087426399-1.html,https://admin-procurement.actai.co/project/62087426399/document,631c0bc08f698b4ec5128271b10ba863198f805fc17fa77b9eee1d5707f2f916,ACT contract summary,,
+62087426399-DGA.json,https://api-govspending.data.go.th/api/get/egp/project_detail?project_id=62087426399&year=2562,851b50a21638d3604c93d33b72c31573810c80bdc17404c5c77b29135969403b,DGA,,
+62087426399-contract.json,https://admin-procurement.actai.co/project/62087426399/contract,e43eb4e6ec4886b031a1ca335090c6464023a9eb12a8437b19b8096d907f5fac,ACT,,
+62087426399-document.json,https://admin-procurement.actai.co/project/62087426399/document,3fd598fd1fff967efe6fadbe82aa4c8bfab1049b0caf89b7a0c168b90c84eaf7,ACT,,
+62087426399-summary.json,https://admin-procurement.actai.co/project/62087426399,285295d15de2fe61a50371fce4c099f682316a5ca52dfd71b8c5546c62eb6b50,ACT,,
+62097198039-DGA.json,https://api-govspending.data.go.th/api/get/egp/project_detail?project_id=62097198039&year=2562,515be003b68787545156ab18b72197e38628a59bcc25cede07720003e1be800f,DGA,,
+62097198039-contract.json,https://admin-procurement.actai.co/project/62097198039/contract,a676d65aa8f5ed33d6438c1572c6a33473febce1ba290d64df73cc942a4a8443,ACT,,
+62097198039-document.json,https://admin-procurement.actai.co/project/62097198039/document,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd,ACT,,
+62097198039-summary.json,https://admin-procurement.actai.co/project/62097198039,0871460abdac47027c956ba2322a7f2b41e821c14019ca231dff59cdc596f041,ACT,,
+62097647033-DGA.json,https://api-govspending.data.go.th/api/get/egp/project_detail?project_id=62097647033&year=2562,1264981fb669e9f6202c9dc6c5b6b57401cb5566f83194818042c445aa434272,DGA,,
+62097647033-contract.json,https://admin-procurement.actai.co/project/62097647033/contract,a7aa22d890d910e4d85b34caecb619097a598f749f1acfb795e38b69d40269cc,ACT,,
+62097647033-document.json,https://admin-procurement.actai.co/project/62097647033/document,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd,ACT,,
+62097647033-summary.json,https://admin-procurement.actai.co/project/62097647033,f67c4a4914049922ffc8c0da6a386e2eab5ebedb739032f9b9e537d98fe7f914,ACT,,
+62097647885-DGA.json,https://api-govspending.data.go.th/api/get/egp/project_detail?project_id=62097647885&year=2562,575a8ae44e8824f6e5a1809dd055944623d05184f7776affa12d3430df512f77,DGA,,
+62097647885-contract.json,https://admin-procurement.actai.co/project/62097647885/contract,b7248de20ee5a131c2160920dfc62fb7382d6e5806a22d41dd5581d5a304bf75,ACT,,
+62097647885-document.json,https://admin-procurement.actai.co/project/62097647885/document,c75b265fde72ed1c30de0f4d061eb1d4ec89fe741df4c97aa6d142c84883cbbd,ACT,,
+62097647885-summary.json,https://admin-procurement.actai.co/project/62097647885,b70546bef58addc273ca2a99cc203e8bba8415c0e5e34dd15b9c44e1a3c5083b,ACT,,

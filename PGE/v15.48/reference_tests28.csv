@@ -1,0 +1,13 @@
+scenario,scope,entries,agreed_above,quote_at,any_above,within
+book,all,38,1,15,5,34
+book,exclude_january,17,1,7,3,13
+book,two_services,2,0,1,1,2
+server,all,38,0,15,4,34
+server,exclude_january,17,0,7,2,13
+server,two_services,2,0,1,1,2
+diesel,all,38,1,14,4,34
+diesel,exclude_january,17,1,6,2,13
+diesel,two_services,2,0,0,0,2
+both,all,38,0,14,3,34
+both,exclude_january,17,0,6,1,13
+both,two_services,2,0,0,0,2

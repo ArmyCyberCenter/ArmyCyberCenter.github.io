@@ -1,0 +1,29 @@
+population,rate,tested,proxy,reference,later,budget
+all works,5,87,72,72,72,77
+all works,10,87,62,62,62,63
+all works,14,87,55,47,55,56
+all works,15,87,49,42,49,54
+all works,16,87,48,39,48,52
+all works,20,87,35,20,37,38
+all works,25,87,20,11,20,26
+electronic bidding,5,83,71,71,71,76
+electronic bidding,10,83,61,61,61,63
+electronic bidding,14,83,54,47,54,56
+electronic bidding,15,83,49,42,49,54
+electronic bidding,16,83,48,39,48,52
+electronic bidding,20,83,35,20,37,38
+electronic bidding,25,83,20,11,20,26
+selection,5,4,1,1,1,1
+selection,10,4,1,1,1,0
+selection,14,4,1,0,1,0
+selection,15,4,0,0,0,0
+selection,16,4,0,0,0,0
+selection,20,4,0,0,0,0
+selection,25,4,0,0,0,0
+excluding five examples,5,83,68,68,68,73
+excluding five examples,10,83,58,58,58,59
+excluding five examples,14,83,51,43,51,52
+excluding five examples,15,83,45,39,45,50
+excluding five examples,16,83,44,36,44,48
+excluding five examples,20,83,34,20,34,36
+excluding five examples,25,83,20,11,20,24
