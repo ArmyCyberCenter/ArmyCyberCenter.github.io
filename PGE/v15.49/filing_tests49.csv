@@ -1,0 +1,23 @@
+test_key,project_id,evidence_key,test_description,outcome,missing_record
+check_sa_open,62087576777,sa_open,Can the minimum identify the missing offer?,The summary gives only the project minimum.,Eight successful receipts linked to the original quotations
+check_sa_end,62087576777,sa_end,Could a single agreement explain the gap?,It cannot reconcile all eight bids.,Original offered prices and any later adjustments with reasons
+check_sa_annual,62087576777,sa_annual,Does absence here disprove the procurement?,The report has limited visible scope.,Area-level award file and original submission register
+check_sa_form,62087576777,sa_form,Would a completed front page alone reconcile eight offers?,Four printed lines cannot represent eight distinct quotations.,Any continuation pages and supporting price documents
+check_sa_appendix,62087576777,sa_appendix,Could the checklist supply a receipt time?,It identifies documents to compare. Each needs a link to the actual filing.,Complete referral package if any and the corresponding successful receipt events
+check_sa_dates,62087576777,sa_dates,Does sending an appeal prove timely arrival?,The instruction refers to arrival at the agency.,Original result publication and dated appeal intake record if any
+check_sa_notice,62087576777,sa_notice,Is the printed date enough to assess timing?,The e-GP posting date and applicable calendar remain necessary.,Time-stamped e-GP award publication and calendar
+check_sa_listing,62087576777,sa_listing,Do the two anchors produce the same seventh weekday?,The results differ by one calendar day.,"Actual e-GP posting, any objections and authority to proceed"
+check_sa_revision,62087576777,sa_revision,Could a search for อธ 1 alone identify the correct report?,The same code denotes different roles across versions.,"Form title, issue date, project and author role"
+check_ink_open,66037298094,ink_open,Can a single visible offer override the opening count?,These records describe different stages.,Both confirmed quotations and receiving events
+check_ink_end,66037298094,ink_end,Does a matching agreement supply the second filing?,It confirms an amount at a later stage.,Both original quotations and evaluation history
+check_ink_sole,66037298094,ink_sole,Does one row establish the sole-bidder condition?,The opening summary counts two bidders.,"Submission register, qualification outcomes and selection decision"
+check_ink_faq,66037298094,ink_faq,Would a single qualifying bid prove only one was filed?,The example expressly has two submissions.,"Individual outcomes, award publication and any appeal disposition"
+check_ink_index,66037298094,ink_index,Are the two files independent confirmations?,They are companion publications from the same authority.,Source extraction and publication history
+check_ink_filter,66037298094,ink_filter,Does the filtered view cover every purchase?,The saved view shows 163 of 223 rows.,Full detail sheet and saved filter definition
+check_ink_annex,66037298094,ink_annex,Does the PDF annex include the hidden e-bidding rows?,Its sequence matches only the visible rows.,Full unfiltered publication and export specification
+check_ink_summary,66037298094,ink_summary,Do equal totals prove matching methods?,The method breakdowns differ.,Row-to-summary mapping and counting rules
+check_ink_pdf,66037298094,ink_pdf,Can the aggregate resolve the toner price gap?,It summarizes multiple purchases.,Source totals and tender-level quotations
+check_ink_sum,66037298094,ink_sum,Is the 200 difference a bid adjustment?,It compares published category figures.,Category reconciliation and versioned inputs
+check_ink_row,66037298094,ink_row,Does the additional price field supply the missing quotation?,The field is labelled as the agreed amount.,Original e-GP quotations linked to the agreement
+check_ink_serial,66037298094,ink_serial,Can the stored dates be used without reconciliation?,Their years conflict with the project record.,Source date fields and the export conversion rule
+check_ink_contract,66037298094,ink_contract,Does interval agreement validate the encoded years?,Identical durations can survive the same year offset.,Original agreement dates and documented export mapping

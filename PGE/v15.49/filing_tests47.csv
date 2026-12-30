@@ -1,0 +1,19 @@
+test_key,project_id,evidence_key,test_description,outcome,missing_record
+check_sa_open,62087576777,sa_open,Does the minimum identify the bidder?,The figure is a project total.,Eight successful submissions with original quotations and receiving times
+check_sa_notice,62087576777,sa_notice,Can the notice date select the form revision?,The new circular uses the invitation date.,Published invitation and exact tender version
+check_sa_end,62087576777,sa_end,"Was 71,400 negotiated away?",The two amounts have no established link to the same filing.,"Original quotations, any revised offer and dated negotiation record"
+check_sa_parts,62087576777,sa_parts,Would searching item 3.2(4) alone locate the cost breakdown?,Here it is the inventory. The preceding item describes the breakdown.,"Part 2 list, received attachments and confirmed quotation for each submission"
+check_sa_priority,62087576777,sa_priority,Can a cost breakdown substitute for a missing quotation?,The guidance treats them as separate documents.,Original electronic quotation and cost schedule from the same filing
+check_sa_higher,62087576777,sa_higher,Does a higher visible offer trigger this comparison?,The relevant comparator is the cost schedule belonging to that offer.,"Contemporaneous schedule, completeness finding and any negotiation outcome"
+check_sa_lower,62087576777,sa_lower,Does an aligned schedule prove the submitted lines were unchanged?,The guidance describes a possible adjustment.,"First submission, revised schedule and version history"
+check_sa_form,62087576777,sa_form,Does the later template explain why no original schedule was recovered?,The dates and clause wording point to the earlier form.,Original document set and complete archive of submission attachments
+check_sa_cutoff,62087576777,sa_cutoff,Does signing after the circular was issued establish use of the revised process?,The entire observed sequence predates its invitation cutoff.,Invitation publication record and original confirmed offer package
+check_ink_open,66037298094,ink_open,Does the lower amount alone establish the ranking decision?,The summary supplies no individual evaluation.,"Both confirmed quotations, timestamps and recorded evaluation"
+check_ink_end,66037298094,ink_end,"Is 2,450 a recorded price concession?",The figures describe different stages. No concession follows.,"Both original offers, agreement and any subsequent price decision"
+check_ink_index,66037298094,ink_index,Can a listing date settle which terms applied?,Any earlier publication or invitation needs its own record.,Complete e-GP publication history and issued documents
+check_ink_draft,66037298094,ink_draft,Can the draft alone establish a change to the final clause?,It needs a version comparison.,Issued terms and subsequent revisions
+check_ink_terms,66037298094,ink_terms,Does the small difference prove a preference should have changed the outcome?,Size alone cannot satisfy either set of conditions.,Dated eligibility evidence for both bids and the recorded comparison
+check_ink_change,66037298094,ink_change,Would the April software transition settle the February condition?,Publication history must be tested against the separate start dates.,"Operative terms, earlier publication records and amendments"
+check_ink_total,66037298094,ink_total,Would a registration entry alone establish the price preference?,The calculation also needs the current offer and qualifying annual contracts.,"Dated registration, sector, annual contract summary, exclusions and actual quotation"
+check_ink_screen,66037298094,ink_screen,Can the example amount replace the classification table?,The displayed class and ceiling disagree.,Actual dated registration and applicable income band
+check_ink_add,66037298094,ink_add,Can the displayed prior total alone decide the comparison?,The training requires the current offer as a separate input.,Actual dated comparison sheet with the current bid included once

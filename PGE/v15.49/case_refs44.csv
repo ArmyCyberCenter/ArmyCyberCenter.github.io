@@ -1,0 +1,6 @@
+id,location,fy,format_class,literal_retained,record,literal,normalized,same_day,agency_day,office,office_day,day_any,agency_day_any,office_day_any,short_year_only,short_retained,other_office_dga,other_office_print,dga_satang,print_satang,gap_satang,opening_gap_satang
+61067298418,Phimai,2561,month,0,day and amount agree,0,33994,23,1,1,1,2541,4,1,33118,0,0,0,633248100,633248100,0,0
+61077369414,Bua Yai,2561,month,0,day and amount agree,0,19533,45,1,1,1,3349,2,1,19041,1,0,0,988133000,979540317,8592683,0
+62087576777,Sa Kaeo,2562,month,0,day and amount agree,0,11427,29,1,1,1,4329,1,1,11147,1,0,0,147660000,147660000,0,7140000
+63107292670,Ban Phue,2564,padding,0,day and amount agree,0,23,1,1,1,1,2746,4,1,23,1,0,0,1416549965,1359088593,57461372,0
+66037298094,Toner,2566,literal,1,day and amount agree,354,357,4,1,1,1,1828,1,1,357,1,0,0,1572880000,1572880000,0,245000

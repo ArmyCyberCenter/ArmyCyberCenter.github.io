@@ -1,0 +1,13 @@
+part,rows,branch,distinct_ids,with_list,events,changed_price,same_price,price_missing,prior_matches,shared_ids,same_day,same_supplier_text,shared_with_list,shared_changed_price
+2015_split_68,1,CoST,1,1,1,0,1,0,0,0,0,0,0,0
+2016_split_103,4,CoST,4,4,4,1,3,0,0,0,0,0,0,0
+2017_split_112,5,CoST,5,2,2,0,2,0,0,0,0,0,0,0
+2018_split_16,11884,procurement,11884,0,0,0,0,0,1002,10,10,9,0,0
+2018_split_173,125,CoST,125,41,42,15,26,1,6,22,22,19,2,1
+2018_split_48,40306,procurement,40306,0,0,0,0,0,211,11,11,9,0,0
+2019_split_155,118,CoST,118,40,45,25,15,5,1,4,4,4,2,1
+2019_split_30,15773,procurement,15773,0,0,0,0,0,1746,5,5,5,0,0
+2020_split_177,488,CoST,488,112,115,29,83,3,1,6,6,6,0,0
+2021_split_141,39296,procurement,39296,0,0,0,0,0,2361,87,87,84,0,0
+2021_split_191,587,CoST,587,76,76,23,53,0,31,81,81,78,9,5
+2022_split_103,74,CoST,74,0,0,0,0,0,0,0,0,0,0,0
